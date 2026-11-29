@@ -311,6 +311,9 @@ entries:
   - iot-hardware
   asgeirtj_system_prompts_leaks:
   - uncategorized
+  ashhart_tensorfold:
+  - llm-inference
+  - model-foundation
   aspen-cloud_triplit:
   - database
   - protocol-spec
