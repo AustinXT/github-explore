@@ -13,11 +13,11 @@
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 320686,
-    "forks": 26896,
+    "stars": 339372,
+    "forks": 28657,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-11-10",
-    "trending_days": 53
+    "last_seen": "2026-12-04",
+    "trending_days": 54
   },
   {
     "name": "affaan-m/ECC",
@@ -133,11 +133,11 @@
     "name": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "language": "TypeScript",
-    "stars": 21258,
-    "forks": 2521,
+    "stars": 21611,
+    "forks": 2608,
     "description": "Cursor plugin specification and official plugins",
-    "last_seen": "2026-12-03",
-    "trending_days": 29
+    "last_seen": "2026-12-04",
+    "trending_days": 30
   },
   {
     "name": "HKUDS/CLI-Anything",
@@ -160,6 +160,16 @@
     "trending_days": 28
   },
   {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
+    "language": "TypeScript",
+    "stars": 60547,
+    "forks": 4878,
+    "description": "Chrome DevTools for coding agents",
+    "last_seen": "2026-12-04",
+    "trending_days": 27
+  },
+  {
     "name": "sansan0/TrendRadar",
     "url": "https://github.com/sansan0/trendradar",
     "language": "Python",
@@ -178,16 +188,6 @@
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "last_seen": "2026-09-12",
     "trending_days": 27
-  },
-  {
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
-    "language": "TypeScript",
-    "stars": 57621,
-    "forks": 4846,
-    "description": "Chrome DevTools for coding agents",
-    "last_seen": "2026-11-16",
-    "trending_days": 26
   },
   {
     "name": "ruvnet/RuView",
@@ -420,6 +420,16 @@
     "trending_days": 20
   },
   {
+    "name": "TauricResearch/TradingAgents",
+    "url": "https://github.com/tauricresearch/tradingagents",
+    "language": "TypeScript",
+    "stars": 124979,
+    "forks": 23887,
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "last_seen": "2026-12-04",
+    "trending_days": 20
+  },
+  {
     "name": "virattt/ai-hedge-fund",
     "url": "https://github.com/virattt/ai-hedge-fund",
     "language": "Python",
@@ -457,16 +467,6 @@
     "forks": 55175,
     "description": "A collective list of free APIs",
     "last_seen": "2026-11-01",
-    "trending_days": 19
-  },
-  {
-    "name": "TauricResearch/TradingAgents",
-    "url": "https://github.com/tauricresearch/tradingagents",
-    "language": "Python",
-    "stars": 115680,
-    "forks": 22227,
-    "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-    "last_seen": "2026-10-26",
     "trending_days": 19
   },
   {
@@ -2120,6 +2120,16 @@
     "trending_days": 7
   },
   {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/infisical/infisical",
+    "language": "TypeScript",
+    "stars": 31254,
+    "forks": 2541,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "last_seen": "2026-12-04",
+    "trending_days": 7
+  },
+  {
     "name": "microsoft/AI-For-Beginners",
     "url": "https://github.com/microsoft/ai-for-beginners",
     "language": "JupyterNotebook",
@@ -2677,16 +2687,6 @@
     "forks": 6561,
     "description": "High performance self-hosted photo and video management solution.",
     "last_seen": "2026-08-17",
-    "trending_days": 6
-  },
-  {
-    "name": "Infisical/infisical",
-    "url": "https://github.com/infisical/infisical",
-    "language": "TypeScript",
-    "stars": 22163,
-    "forks": 1495,
-    "description": "Infisical is the open-source platform for secrets management, PKI, and SSH access.",
-    "last_seen": "2025-10-08",
     "trending_days": 6
   },
   {
@@ -10330,6 +10330,16 @@
     "trending_days": 1
   },
   {
+    "name": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "language": "Python",
+    "stars": 20331,
+    "forks": 2930,
+    "description": "None",
+    "last_seen": "2026-12-04",
+    "trending_days": 1
+  },
+  {
     "name": "androoAGI/starnet",
     "url": "https://github.com/androoagi/starnet",
     "language": "JavaScript",
@@ -10567,6 +10577,16 @@
     "forks": 626,
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "last_seen": "2026-11-01",
+    "trending_days": 1
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "language": "C++",
+    "stars": 90971,
+    "forks": 39491,
+    "description": "Bitcoin Core integration/staging tree",
+    "last_seen": "2026-12-04",
     "trending_days": 1
   },
   {
@@ -13400,6 +13420,16 @@
     "trending_days": 1
   },
   {
+    "name": "ravindu644/Droidspaces-OSS",
+    "url": "https://github.com/ravindu644/droidspaces-oss",
+    "language": "Kotlin",
+    "stars": 3015,
+    "forks": 333,
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "last_seen": "2026-12-04",
+    "trending_days": 1
+  },
+  {
     "name": "react/react",
     "url": "https://github.com/react/react",
     "language": "JavaScript",
@@ -13930,6 +13960,16 @@
     "trending_days": 1
   },
   {
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "language": "TypeScript",
+    "stars": 17038,
+    "forks": 1169,
+    "description": "The Open Standard for Generative UI",
+    "last_seen": "2026-12-04",
+    "trending_days": 1
+  },
+  {
     "name": "thingsboard/thingsboard",
     "url": "https://github.com/thingsboard/thingsboard",
     "language": "Java",
@@ -14097,6 +14137,16 @@
     "forks": 339,
     "description": "Specification and documentation for the Universal Commerce Protocol (UCP)",
     "last_seen": "2026-04-25",
+    "trending_days": 1
+  },
+  {
+    "name": "Universidade-Livre/ciencia-da-computacao",
+    "url": "https://github.com/universidade-livre/ciencia-da-computacao",
+    "language": "Unknown",
+    "stars": 21271,
+    "forks": 1717,
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "last_seen": "2026-12-04",
     "trending_days": 1
   },
   {
