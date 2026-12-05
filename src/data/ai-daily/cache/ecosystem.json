@@ -1,57 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-04",
+    "last_run": "2026-12-05",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/spotify/portal-ai-plugins",
-      "canonical_url": "https://github.com/spotify/portal-ai-plugins",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/usagi-org/ai-goofish-monitor",
-      "canonical_url": "https://github.com/Usagi-org/ai-goofish-monitor",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/anomalyco/hex",
-      "canonical_url": "https://github.com/anomalyco/hex",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/vllm-project/vllm-torchtpu",
-      "canonical_url": "https://github.com/vllm-project/vllm-torchtpu/releases/tag/v0.32.0",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/balanov/uncut",
-      "canonical_url": "https://github.com/Balanov/uncut",
-      "event_date": "2026-11-01",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/kkkkhazix/agent-autoloop",
-      "canonical_url": "https://github.com/KKKKhazix/agent-autoloop",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/wquguru/cicada",
-      "canonical_url": "https://github.com/wquguru/cicada",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
-    {
-      "key": "github.com/caru-ini/stack-diagram",
-      "canonical_url": "https://github.com/caru-ini/stack-diagram",
-      "event_date": "2026-11-03",
-      "date_seen": "2026-11-04"
-    },
     {
       "key": "github.com/nvidia/auto-ontology",
       "canonical_url": "https://github.com/NVIDIA/auto-ontology",
@@ -1641,6 +1593,90 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/leonxlnx_taste-skill/",
       "event_date": "2026-12-04",
       "date_seen": "2026-12-04"
+    },
+    {
+      "key": "github.com/infisical/infisical",
+      "canonical_url": "https://github.com/Infisical/infisical",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/tauricresearch/tradingagents",
+      "canonical_url": "https://github.com/TauricResearch/TradingAgents",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/prime-radiant-inc/evener",
+      "canonical_url": "https://github.com/prime-radiant-inc/evener",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/sansan0/trendradar",
+      "canonical_url": "https://github.com/sansan0/trendradar",
+      "event_date": "2026-04-22",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/google/adk-go",
+      "canonical_url": "https://github.com/google/adk-go",
+      "event_date": "2025-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/microsoft/call-center-ai",
+      "canonical_url": "https://github.com/microsoft/call-center-ai",
+      "event_date": "2025-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "hf:multiversecomputingcai/ash-droid",
+      "canonical_url": "https://huggingface.co/MultiverseComputingCAI/Ash-DROID",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "hf:black-forest-labs/flung-8b",
+      "canonical_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/sgl-project/sglang",
+      "canonical_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "github.com/r0k1e/perdura-agent",
+      "canonical_url": "https://github.com/R0k1e/perdura-agent/releases/tag/v0.1.0",
+      "event_date": "2026-12-04",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/daytonaio_daytona",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/daytonaio_daytona",
+      "event_date": "2026-12-05",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/aider-ai_aider",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/aider-ai_aider",
+      "event_date": "2026-12-05",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/block_goose",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/block_goose",
+      "event_date": "2026-12-05",
+      "date_seen": "2026-12-05"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/openbb-finance_openbb",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/openbb-finance_openbb",
+      "event_date": "2026-12-05",
+      "date_seen": "2026-12-05"
     }
   ]
 }
