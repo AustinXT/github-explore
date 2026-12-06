@@ -2621,6 +2621,8 @@ entries:
   - ai-agent
   - ai-coding
   - llm-framework
+  thesysdev_openui:
+  - protocol-spec
   thinking-machines-lab_tinker-cookbook:
   - ai-coding
   - llm-training

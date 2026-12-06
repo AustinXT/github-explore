@@ -13,11 +13,11 @@
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 339372,
-    "forks": 28657,
+    "stars": 340313,
+    "forks": 28854,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-04",
-    "trending_days": 54
+    "last_seen": "2026-12-05",
+    "trending_days": 55
   },
   {
     "name": "affaan-m/ECC",
@@ -110,6 +110,16 @@
     "trending_days": 32
   },
   {
+    "name": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "language": "TypeScript",
+    "stars": 21856,
+    "forks": 2722,
+    "description": "Cursor plugin specification and official plugins",
+    "last_seen": "2026-12-05",
+    "trending_days": 31
+  },
+  {
     "name": "msitarzewski/agency-agents",
     "url": "https://github.com/msitarzewski/agency-agents",
     "language": "Shell",
@@ -130,14 +140,14 @@
     "trending_days": 31
   },
   {
-    "name": "cursor/plugins",
-    "url": "https://github.com/cursor/plugins",
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
     "language": "TypeScript",
-    "stars": 21611,
-    "forks": 2608,
-    "description": "Cursor plugin specification and official plugins",
-    "last_seen": "2026-12-04",
-    "trending_days": 30
+    "stars": 60910,
+    "forks": 5009,
+    "description": "Chrome DevTools for coding agents",
+    "last_seen": "2026-12-05",
+    "trending_days": 28
   },
   {
     "name": "HKUDS/CLI-Anything",
@@ -158,16 +168,6 @@
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
     "last_seen": "2026-11-03",
     "trending_days": 28
-  },
-  {
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
-    "language": "TypeScript",
-    "stars": 60547,
-    "forks": 4878,
-    "description": "Chrome DevTools for coding agents",
-    "last_seen": "2026-12-04",
-    "trending_days": 27
   },
   {
     "name": "sansan0/TrendRadar",
@@ -670,6 +670,16 @@
     "trending_days": 14
   },
   {
+    "name": "Alishahryar1/free-claude-code",
+    "url": "https://github.com/alishahryar1/free-claude-code",
+    "language": "Python",
+    "stars": 77109,
+    "forks": 12040,
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "last_seen": "2026-12-05",
+    "trending_days": 14
+  },
+  {
     "name": "anthropics/claude-cookbooks",
     "url": "https://github.com/anthropics/claude-cookbooks",
     "language": "JupyterNotebook",
@@ -838,16 +848,6 @@
     "description": "The only downloader you need. 下载器的集大成者。",
     "last_seen": "2026-12-03",
     "trending_days": 14
-  },
-  {
-    "name": "Alishahryar1/free-claude-code",
-    "url": "https://github.com/alishahryar1/free-claude-code",
-    "language": "Python",
-    "stars": 69108,
-    "forks": 10740,
-    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-    "last_seen": "2026-11-12",
-    "trending_days": 13
   },
   {
     "name": "D4Vinci/Scrapling",
@@ -1790,6 +1790,16 @@
     "trending_days": 8
   },
   {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/infisical/infisical",
+    "language": "TypeScript",
+    "stars": 31819,
+    "forks": 2682,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "last_seen": "2026-12-05",
+    "trending_days": 8
+  },
+  {
     "name": "jellyfin/jellyfin",
     "url": "https://github.com/jellyfin/jellyfin",
     "language": "C#",
@@ -1940,6 +1950,16 @@
     "trending_days": 8
   },
   {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "language": "Python",
+    "stars": 81105,
+    "forks": 7639,
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "last_seen": "2026-12-05",
+    "trending_days": 8
+  },
+  {
     "name": "vectorize-io/hindsight",
     "url": "https://github.com/vectorize-io/hindsight",
     "language": "Python",
@@ -2070,6 +2090,16 @@
     "trending_days": 7
   },
   {
+    "name": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "language": "C++",
+    "stars": 137551,
+    "forks": 26623,
+    "description": "LLM inference in C/C++",
+    "last_seen": "2026-12-05",
+    "trending_days": 7
+  },
+  {
     "name": "google/googletest",
     "url": "https://github.com/google/googletest",
     "language": "C++",
@@ -2117,16 +2147,6 @@
     "forks": 1929,
     "description": "An evolving how-to guide for securing a Linux server.",
     "last_seen": "2026-07-09",
-    "trending_days": 7
-  },
-  {
-    "name": "Infisical/infisical",
-    "url": "https://github.com/infisical/infisical",
-    "language": "TypeScript",
-    "stars": 31254,
-    "forks": 2541,
-    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "last_seen": "2026-12-04",
     "trending_days": 7
   },
   {
@@ -2337,16 +2357,6 @@
     "forks": 13159,
     "description": "Source code for the X Recommendation Algorithm",
     "last_seen": "2026-01-23",
-    "trending_days": 7
-  },
-  {
-    "name": "unslothai/unsloth",
-    "url": "https://github.com/unslothai/unsloth",
-    "language": "Python",
-    "stars": 72243,
-    "forks": 6505,
-    "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
-    "last_seen": "2026-08-16",
     "trending_days": 7
   },
   {
@@ -2597,16 +2607,6 @@
     "forks": 3037,
     "description": "A modern formatting library",
     "last_seen": "2026-09-05",
-    "trending_days": 6
-  },
-  {
-    "name": "ggml-org/llama.cpp",
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "language": "C++",
-    "stars": 134428,
-    "forks": 25491,
-    "description": "LLM inference in C/C++",
-    "last_seen": "2026-11-12",
     "trending_days": 6
   },
   {
@@ -3307,6 +3307,16 @@
     "forks": 2673,
     "description": "Invidious is an alternative front-end to YouTube",
     "last_seen": "2026-09-01",
+    "trending_days": 5
+  },
+  {
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "language": "Python",
+    "stars": 24408,
+    "forks": 2322,
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "last_seen": "2026-12-05",
     "trending_days": 5
   },
   {
@@ -4407,16 +4417,6 @@
     "forks": 9714,
     "description": "Jenkins automation server",
     "last_seen": "2026-07-30",
-    "trending_days": 4
-  },
-  {
-    "name": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "language": "Python",
-    "stars": 19641,
-    "forks": 1682,
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "last_seen": "2026-08-19",
     "trending_days": 4
   },
   {
@@ -6800,6 +6800,16 @@
     "trending_days": 3
   },
   {
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/voltagent/awesome-design-md",
+    "language": "Unknown",
+    "stars": 134529,
+    "forks": 14768,
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "last_seen": "2026-12-05",
+    "trending_days": 3
+  },
+  {
     "name": "warpdotdev/warp",
     "url": "https://github.com/warpdotdev/warp",
     "language": "Rust",
@@ -7277,6 +7287,16 @@
     "forks": 314,
     "description": "None",
     "last_seen": "2026-05-30",
+    "trending_days": 2
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "language": "C++",
+    "stars": 91256,
+    "forks": 39622,
+    "description": "Bitcoin Core integration/staging tree",
+    "last_seen": "2026-12-05",
     "trending_days": 2
   },
   {
@@ -9660,6 +9680,16 @@
     "trending_days": 2
   },
   {
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "language": "TypeScript",
+    "stars": 18013,
+    "forks": 1303,
+    "description": "The Open Standard for Generative UI",
+    "last_seen": "2026-12-05",
+    "trending_days": 2
+  },
+  {
     "name": "ThinkInAIXYZ/deepchat",
     "url": "https://github.com/thinkinaixyz/deepchat",
     "language": "TypeScript",
@@ -9857,16 +9887,6 @@
     "forks": 69,
     "description": "Vite+ is the unified toolchain and entry point for web development. It manages your runtime, package manager, and frontend toolchain in one place.",
     "last_seen": "2026-03-16",
-    "trending_days": 2
-  },
-  {
-    "name": "VoltAgent/awesome-design-md",
-    "url": "https://github.com/voltagent/awesome-design-md",
-    "language": "Unknown",
-    "stars": 112405,
-    "forks": 12758,
-    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "last_seen": "2026-09-01",
     "trending_days": 2
   },
   {
@@ -10450,6 +10470,16 @@
     "trending_days": 1
   },
   {
+    "name": "ArnasDon/wacrm",
+    "url": "https://github.com/arnasdon/wacrm",
+    "language": "TypeScript",
+    "stars": 3196,
+    "forks": 7317,
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "last_seen": "2026-12-05",
+    "trending_days": 1
+  },
+  {
     "name": "ArthurBrussee/brush",
     "url": "https://github.com/arthurbrussee/brush",
     "language": "Rust",
@@ -10577,16 +10607,6 @@
     "forks": 626,
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "last_seen": "2026-11-01",
-    "trending_days": 1
-  },
-  {
-    "name": "bitcoin/bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "language": "C++",
-    "stars": 90971,
-    "forks": 39491,
-    "description": "Bitcoin Core integration/staging tree",
-    "last_seen": "2026-12-04",
     "trending_days": 1
   },
   {
@@ -11257,6 +11277,16 @@
     "forks": 1271,
     "description": "A cross-platform desktop All-in-One assistant tool for Claude Code, Codex, OpenCode & Gemini CLI.",
     "last_seen": "2026-02-26",
+    "trending_days": 1
+  },
+  {
+    "name": "figma/mcp-server-guide",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "language": "Python",
+    "stars": 2350,
+    "forks": 264,
+    "description": "A guide on how to use the Figma MCP server",
+    "last_seen": "2026-12-05",
     "trending_days": 1
   },
   {
@@ -12900,6 +12930,16 @@
     "trending_days": 1
   },
   {
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/niko1221/strata",
+    "language": "C++",
+    "stars": 51827,
+    "forks": 5968,
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "last_seen": "2026-12-05",
+    "trending_days": 1
+  },
+  {
     "name": "NirDiamant/agents-towards-production",
     "url": "https://github.com/nirdiamant/agents-towards-production",
     "language": "JupyterNotebook",
@@ -13957,16 +13997,6 @@
     "forks": 331,
     "description": "Standard Open Arm 100",
     "last_seen": "2025-10-27",
-    "trending_days": 1
-  },
-  {
-    "name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "language": "TypeScript",
-    "stars": 17038,
-    "forks": 1169,
-    "description": "The Open Standard for Generative UI",
-    "last_seen": "2026-12-04",
     "trending_days": 1
   },
   {
