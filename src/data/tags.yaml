@@ -2864,6 +2864,9 @@ entries:
   voltagent_awesome-agent-skills:
   - ai-agent
   - ai-coding
+  voltagent_awesome-design-md:
+  - ai-agent
+  - design-ui
   voltagent_awesome-openclaw-skills:
   - ai-agent
   - security

@@ -143,11 +143,11 @@
     "name": "ChromeDevTools/chrome-devtools-mcp",
     "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
     "language": "TypeScript",
-    "stars": 60910,
-    "forks": 5009,
+    "stars": 61274,
+    "forks": 5073,
     "description": "Chrome DevTools for coding agents",
-    "last_seen": "2026-12-05",
-    "trending_days": 28
+    "last_seen": "2026-12-06",
+    "trending_days": 29
   },
   {
     "name": "HKUDS/CLI-Anything",
@@ -390,6 +390,16 @@
     "trending_days": 21
   },
   {
+    "name": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/voicestudio",
+    "language": "Python",
+    "stars": 124278,
+    "forks": 13937,
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "last_seen": "2026-12-06",
+    "trending_days": 20
+  },
+  {
     "name": "GibsonAI/Memori",
     "url": "https://github.com/gibsonai/memori",
     "language": "Python",
@@ -447,16 +457,6 @@
     "forks": 50516,
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "last_seen": "2026-08-02",
-    "trending_days": 19
-  },
-  {
-    "name": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/voicestudio",
-    "language": "Python",
-    "stars": 88556,
-    "forks": 9763,
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "last_seen": "2026-10-26",
     "trending_days": 19
   },
   {
@@ -1500,6 +1500,16 @@
     "trending_days": 9
   },
   {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/infisical/infisical",
+    "language": "TypeScript",
+    "stars": 32466,
+    "forks": 2760,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "last_seen": "2026-12-06",
+    "trending_days": 9
+  },
+  {
     "name": "jwasham/coding-interview-university",
     "url": "https://github.com/jwasham/coding-interview-university",
     "language": "Unknown",
@@ -1670,6 +1680,16 @@
     "trending_days": 9
   },
   {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "language": "Python",
+    "stars": 81583,
+    "forks": 7707,
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "last_seen": "2026-12-06",
+    "trending_days": 9
+  },
+  {
     "name": "vxcontrol/pentagi",
     "url": "https://github.com/vxcontrol/pentagi",
     "language": "Go",
@@ -1787,16 +1807,6 @@
     "forks": 13208,
     "description": "💫 Toolkit to help you get started with SDD or any other process!",
     "last_seen": "2026-11-04",
-    "trending_days": 8
-  },
-  {
-    "name": "Infisical/infisical",
-    "url": "https://github.com/infisical/infisical",
-    "language": "TypeScript",
-    "stars": 31819,
-    "forks": 2682,
-    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "last_seen": "2026-12-05",
     "trending_days": 8
   },
   {
@@ -1947,16 +1957,6 @@
     "forks": 1419,
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
     "last_seen": "2026-08-06",
-    "trending_days": 8
-  },
-  {
-    "name": "unslothai/unsloth",
-    "url": "https://github.com/unslothai/unsloth",
-    "language": "Python",
-    "stars": 81105,
-    "forks": 7639,
-    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "last_seen": "2026-12-05",
     "trending_days": 8
   },
   {
@@ -2730,6 +2730,16 @@
     "trending_days": 6
   },
   {
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "language": "Python",
+    "stars": 24692,
+    "forks": 2400,
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "last_seen": "2026-12-06",
+    "trending_days": 6
+  },
+  {
     "name": "juspay/hyperswitch",
     "url": "https://github.com/juspay/hyperswitch",
     "language": "Rust",
@@ -3307,16 +3317,6 @@
     "forks": 2673,
     "description": "Invidious is an alternative front-end to YouTube",
     "last_seen": "2026-09-01",
-    "trending_days": 5
-  },
-  {
-    "name": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "language": "Python",
-    "stars": 24408,
-    "forks": 2322,
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "last_seen": "2026-12-05",
     "trending_days": 5
   },
   {
@@ -5260,6 +5260,16 @@
     "trending_days": 3
   },
   {
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "language": "C++",
+    "stars": 91597,
+    "forks": 39699,
+    "description": "Bitcoin Core integration/staging tree",
+    "last_seen": "2026-12-06",
+    "trending_days": 3
+  },
+  {
     "name": "BraveOPotato/FckSignups",
     "url": "https://github.com/braveopotato/fcksignups",
     "language": "TypeScript",
@@ -6640,6 +6650,16 @@
     "trending_days": 3
   },
   {
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "language": "TypeScript",
+    "stars": 19066,
+    "forks": 1390,
+    "description": "The Open Standard for Generative UI",
+    "last_seen": "2026-12-06",
+    "trending_days": 3
+  },
+  {
     "name": "tldraw/tldraw",
     "url": "https://github.com/tldraw/tldraw",
     "language": "TypeScript",
@@ -7040,6 +7060,16 @@
     "trending_days": 2
   },
   {
+    "name": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "language": "Python",
+    "stars": 21267,
+    "forks": 3097,
+    "description": "None",
+    "last_seen": "2026-12-06",
+    "trending_days": 2
+  },
+  {
     "name": "Andyyyy64/whichllm",
     "url": "https://github.com/andyyyy64/whichllm",
     "language": "Python",
@@ -7137,6 +7167,16 @@
     "forks": 577,
     "description": "AI-Powered Dark Web OSINT Tool",
     "last_seen": "2025-12-26",
+    "trending_days": 2
+  },
+  {
+    "name": "ArnasDon/wacrm",
+    "url": "https://github.com/arnasdon/wacrm",
+    "language": "TypeScript",
+    "stars": 3522,
+    "forks": 7422,
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "last_seen": "2026-12-06",
     "trending_days": 2
   },
   {
@@ -7287,16 +7327,6 @@
     "forks": 314,
     "description": "None",
     "last_seen": "2026-05-30",
-    "trending_days": 2
-  },
-  {
-    "name": "bitcoin/bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "language": "C++",
-    "stars": 91256,
-    "forks": 39622,
-    "description": "Bitcoin Core integration/staging tree",
-    "last_seen": "2026-12-05",
     "trending_days": 2
   },
   {
@@ -8930,6 +8960,16 @@
     "trending_days": 2
   },
   {
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/niko1221/strata",
+    "language": "C++",
+    "stars": 53432,
+    "forks": 6157,
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "last_seen": "2026-12-06",
+    "trending_days": 2
+  },
+  {
     "name": "NomaDamas/k-skill",
     "url": "https://github.com/nomadamas/k-skill",
     "language": "JavaScript",
@@ -9680,16 +9720,6 @@
     "trending_days": 2
   },
   {
-    "name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "language": "TypeScript",
-    "stars": 18013,
-    "forks": 1303,
-    "description": "The Open Standard for Generative UI",
-    "last_seen": "2026-12-05",
-    "trending_days": 2
-  },
-  {
     "name": "ThinkInAIXYZ/deepchat",
     "url": "https://github.com/thinkinaixyz/deepchat",
     "language": "TypeScript",
@@ -10350,16 +10380,6 @@
     "trending_days": 1
   },
   {
-    "name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "language": "Python",
-    "stars": 20331,
-    "forks": 2930,
-    "description": "None",
-    "last_seen": "2026-12-04",
-    "trending_days": 1
-  },
-  {
     "name": "androoAGI/starnet",
     "url": "https://github.com/androoagi/starnet",
     "language": "JavaScript",
@@ -10467,16 +10487,6 @@
     "forks": 1452,
     "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
     "last_seen": "2026-05-05",
-    "trending_days": 1
-  },
-  {
-    "name": "ArnasDon/wacrm",
-    "url": "https://github.com/arnasdon/wacrm",
-    "language": "TypeScript",
-    "stars": 3196,
-    "forks": 7317,
-    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "last_seen": "2026-12-05",
     "trending_days": 1
   },
   {
@@ -10607,6 +10617,16 @@
     "forks": 626,
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "last_seen": "2026-11-01",
+    "trending_days": 1
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 7661,
+    "forks": 1536,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-06",
     "trending_days": 1
   },
   {
@@ -12930,16 +12950,6 @@
     "trending_days": 1
   },
   {
-    "name": "Niko1221/Strata",
-    "url": "https://github.com/niko1221/strata",
-    "language": "C++",
-    "stars": 51827,
-    "forks": 5968,
-    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "last_seen": "2026-12-05",
-    "trending_days": 1
-  },
-  {
     "name": "NirDiamant/agents-towards-production",
     "url": "https://github.com/nirdiamant/agents-towards-production",
     "language": "JupyterNotebook",
@@ -13507,6 +13517,16 @@
     "forks": 160,
     "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
     "last_seen": "2026-02-21",
+    "trending_days": 1
+  },
+  {
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/rindig/icm-architect",
+    "language": "Python",
+    "stars": 7051,
+    "forks": 606,
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "last_seen": "2026-12-06",
     "trending_days": 1
   },
   {
