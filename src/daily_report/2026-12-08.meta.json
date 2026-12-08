@@ -1,0 +1,6 @@
+{
+  "title": "开源 AI 日报 12.08：16 席里 4 个本地推理引擎，大牛 star 了单卡 DGX Spark",
+  "digest": "12-08 榜 16 席里挤了 4 个本地推理引擎，三个都指向 Blackwell / DGX Spark；欧阳志平 star 了一个 21★ 一天大的仓库，给出单卡 Spark 上 Qwen4-35B 单流 193 tok/s 实测。",
+  "author": "NightVoyager",
+  "theme": "stars,universe,dark"
+}
