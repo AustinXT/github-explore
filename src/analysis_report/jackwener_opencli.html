@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 行内代码 / 强调 / 链接 */
+code { background: #f4f4f4 !important; color: #c7254e !important; padding: 2px 4px !important;
+    border-radius: 3px !important; font-size: 90% !important; }
+pre code { background: transparent !important; color: inherit !important; padding: 0 !important; }
+strong { font-weight: bold !important; color: #3e3e3e !important; }
+a { color: rgb(0,122,170) !important; text-decoration: none !important; }
+
+/* 图片 */
+img { max-width: 100% !important; height: auto !important; display: block !important;
+    margin: 1em auto !important; border-radius: 4px !important; }
+
+/* 表格 */
+table { border-collapse: collapse !important; width: 100% !important; margin: 1em 0 !important;
+    font-size: 14px !important; }
+th, td { border: 1px solid #ddd !important; padding: 6px 10px !important; text-align: left !important; }
+th { background: #f4f4f4 !important; font-weight: bold !important; }
+
+hr { border: none !important; border-top: 1px solid #ddd !important; margin: 1.5em 0 !important; }
+</style>
+</head>
+<body>
+<blockquote><p>GitHub: <a href="https://github.com/jackwener/opencli">https://github.com/jackwener/opencli</a></p></blockquote>
+<h2>一句话总结</h2>
+<p>一个把「已登录的网站」编译成「Agent 可确定性调用的命令行」的开源项目——Chrome 扩展复用登录态、本地 daemon 桥接、编译期生成站点适配器，运行期零 LLM token。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>它不是又一个浏览器 Agent 框架，而是把「网站」变成「命令」的编译器</strong>：171 个站点（微博、小红书、抖音、B 站、知乎、Twitter、LinkedIn……）被封装成 1,226 条确定性命令，AI 编码 Agent 一次调用直接拿到结构化 JSON，不必看截图、不必推理、不烧 token。</li><li><strong>作者把数据库查询引擎的方法论整套搬了过来</strong>：列式快照投影、查询计划式 YAML pipeline、单写者租约、连接池 + 令牌桶准入、编译期生成 + manifest 同步门禁——这是全项目最值得抄的部分。</li><li><strong>「命令即规格」的自愈协议值得单独研究</strong>：网站改版导致适配器失效时，它导出结构化 trace 证据包、锁定可改文件范围、用 fixture 做验证 oracle、最多重试 3 轮，并明确禁止「为了让测试通过而放宽断言」。</li></ol>
+<h2>项目展示</h2>
+<p><img src="https://star-history.dera.page/svg?repos=jackwener/opencli&amp;type=Date" alt="OpenCLI Star History"/></p>
+<p>OpenCLI 的 star 增长曲线：3 月底约 9.1k，4 月中 15.6k，8 月初 23.5k，12 月初 32.7k——8 个月从 0 到 32k，是浏览器自动化赛道近一年增长最快的中文项目。</p>
+<blockquote><p>本项目几乎没有视觉素材：README 唯一的图片就是上面这张 star 曲线（另有 NiuProxy 赞助商 logo）。这是 CLI 工具的典型调性——所有说服力都放在文字、命令和代码上，官网 <a href="https://opencli.info/">opencli.info</a> 同样以文本为主。</p></blockquote>
+<h2>项目画像</h2>
+<table><thead><tr><th>维度</th><th>数据</th></tr></thead><tbody><tr><td>GitHub</td><td><a href="https://github.com/jackwener/opencli">https://github.com/jackwener/opencli</a></td></tr><tr><td>Star / Fork</td><td>32,740 / 3,295（open issues 370）</td></tr><tr><td>代码行数</td><td>328,902（JavaScript 64.9%, JSON 18.2%, TypeScript 16.3%）</td></tr><tr><td>项目年龄</td><td>8.8 个月（2026-03-14 创建）</td></tr><tr><td>开发阶段</td><td>密集开发（近 30 天 25 commits，近 90 天 121 commits）</td></tr><tr><td>贡献模式</td><td>独立开发为主（321 位贡献者，但 <code>jackwener</code> + <code>jakevin</code> 是同一人两个身份，实际自产占比约 96%）</td></tr><tr><td>热度定位</td><td>大众热门（browser automation 赛道头部，star 数在 browser-use / agent-browser / playwright-mcp 之后位列第四）</td></tr><tr><td>质量评级</td><td>代码[优秀] 文档[优秀] 测试[充分]</td></tr></tbody></table>
+<p><strong>代码量的真实构成</strong>（容易被 328,902 这个数字误导）：站点适配器 <code>clis/</code> 约 22 万行（占 67%，含 443 个测试文件），真正的手写内核只有约 5.8 万行——<code>src/</code> 2.76 万行实现 + 2.23 万行测试、<code>extension/</code> 0.4 万行实现 + 0.37 万行测试。<strong>这是一个「宽度」而非「深度」的项目</strong>，评估它该问的是「接一个新站点要多久」，而不是「代码有多少行」。</p>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>jackwener（另一个身份 jakevin），杭州，GitHub 账号 9.4 年，Apache 顶级项目 <strong>Arrow / DataFusion / Doris 的 PMC 与 Committer</strong>——这是一个标准的<strong>列式查询引擎 / 分布式查询引擎</strong>背景。个人主页写着 "AI Agent Engineer"，Twitter 25.9K 粉丝，单条推文报价 $250，产品发布贴拿到过 12 万+自然流量。</p>
+<p>更关键的是他的<strong>前作序列</strong>：twitter-cli（3,054 star）→ xiaohongshu-cli（2,769）→ bilibili-cli（1,184）→ opencli（32.7k）。每一个都是「单站点 CLI 封装」，每个都要重写一遍认证、DOM 解析、输出格式化。OpenCLI 本质上是<strong>把这三个脚本的公共部分抽出来，再乘以 174 个站点</strong>——这解释了一切：为什么 <code>clis/</code> 有 1,322 个实现文件而内核只有 27,610 行 TS。</p>
+<h3>问题判断</h3>
+<p>作者看到的是一个被整个行业忽略的错位：<strong>Web 的价值绝大部分沉淀在登录态里</strong>（小红书的个性化推荐、Twitter 的时间线、LinkedIn 的招聘数据），但所有主流工具都假设「操作网站 = 从零登录」。</p>
+<p>现有方案的代价被作者写进了 <code>docs/guide/agent-browser-alternative.md</code>：</p>
+<table><thead><tr><th>现有方案</th><th>代价</th></tr></thead><tbody><tr><td>browser-use（123k star）</td><td>每步动作都烧 token，且 LLM-per-action 不确定性让结果无法复现</td></tr><tr><td>Playwright MCP（40.8k）</td><td>要么手动导出 <code>storage_state</code>，要么把账号密码塞进 MCP server</td></tr><tr><td>agent-browser（55.9k）</td><td>能浏览，但没有站点知识，每次都要 Agent 现场推理「这个页面哪些字段值得抓」</td></tr><tr><td>firecrawl / crawl4ai（218k / 88.7k）</td><td>云端爬取，只能碰公开页，完全触达不到登录态</td></tr></tbody></table>
+<p><strong>时机</strong>：三个条件同时成立——Chrome MV3 的 <code>chrome.debugger</code> API 稳定了（不必自建 CDP 客户端）；Claude Code / Cursor 这类 Agent 工具让「给 Agent 提供 CLI」成为一个独立品类；作者自带的 25.9K 粉丝渠道提供了冷启动分发。</p>
+<h3>解法哲学</h3>
+<p>核心一句话：<strong>确定性优于智能</strong>。</p>
+<p><code>docs/design/browser-agent-runtime.md</code> 反复强调 "Both browser primitives and adapter commands execute without built-in LLM inference."，以及一条很少有人敢写的原则："Prefer one reliable primitive over three brittle workarounds."</p>
+<p>更罕见的是他<strong>明确写下了「不做什么」</strong>，这在同质化竞争中极少见：</p>
+<ul><li><strong>不抄</strong> Playwright 的 test runner / assertion DSL / trace viewer / route-HAR</li><li><strong>不抄</strong> agent-browser 的命令泛滥（broad command sprawl）</li><li><strong>不把</strong>自由文本的自然语言 <code>act</code> 作为主接口</li><li><strong>不做</strong>一次性的 <code>browser choose</code> magic 命令（推迟，且要求做成「thin deterministic helper for common combobox/listbox/menu patterns」）</li></ul>
+<p>这是<strong>混合模型而非纯 Agent</strong>：已知站点零成本，未知站点有原语兜底。第三方评测也给出同样判断（"混合模型而非纯 agent"）。</p>
+<h3>战略图景</h3>
+<p><strong>genuinely open + 边缘变现，不是 open-core 分层。</strong></p>
+<ul><li>无付费墙、无企业版、无 API key 体系，npm 包完整 Apache-2.0</li><li><code>publishConfig.provenance: true</code>，v2.0.2 起走 GitHub Actions OIDC 的 <strong>npm Trusted Publishing</strong>，发布流程校验 tarball、签名与 provenance</li><li>变现方式：README 顶部的 NiuProxy 赞助位、独立的 <strong>OpenCLIApp</strong> 桌面应用（托盘 UI，负责安装/诊断/更新/browser-login keepalive/Web→Markdown）、以及作者个人的流量变现</li><li>4 个 Agent skill（<code>npx skills add jackwener/opencli</code>）随 npm 包一起发布，保证用户装的 CLI 版本与 Agent 读到的 skill 文档永远一致</li></ul>
+<p><strong>一个值得注意的战略回撤</strong>：2026 年 9 月几乎只有 1 个 commit，sitemap 知识库和 CLI Hub 被战略撤回（v2.0.0 changelog 明确列出移除），10 月 v2.0.0 才回归主线，11-12 月落到 25-27 commits/月 的稳定维护。这既说明作者有「砍功能求聚焦」的决断力，也暴露了单人主导项目的规划不确定性。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<p>按「新颖度 × 实用性 × 可迁移性」排序：</p>
+<ol><li><strong>级联 stale-ref 三级瀑布（exact → stable → reidentified）</strong> — 新颖度 4/5 | 实用性 5/5 | 可迁移性 5/5<br/><code>src/browser/target-resolver.ts</code>（714 行）把元素指纹拆成<strong>强信号</strong>（tag / id / testId）和<strong>软信号</strong>（role / aria-label / text），走三级匹配瀑布：<code>EXACT</code>（所有非空字段全等）→ <code>STABLE</code>（至少一个强信号仍在，软信号漂移也接受，返回 <code>stable</code> 警告但动作照做）→ <code>REIDENTIFIED</code>（原 ref 消失但指纹能<strong>唯一</strong>定位到另一个活元素，重新打上旧 ref 并上报 <code>match_level</code>）。三级全败才报 <code>stale_ref</code>。<br/>关键约束是<strong>唯一性是硬性的</strong>——"if two candidates match equally well, we refuse rather than silently pick the wrong one"。命中的层级通过 <code>match_level</code> 暴露给调用方，Agent 能知道「页面变了但动作成功了」。<br/>作者自承这是借鉴 browser-use 并<strong>改进</strong>了它（browser-use 的严格指纹相等会拒掉大量活页面，因为 SPA 重渲染会换文本和 role 却保留 id + testId）。</li><li><strong>Self-Repair 协议：命令即规格 + trace 证据通道</strong> — 新颖度 4/5 | 实用性 5/5 | 可迁移性 5/5<br/><code>designs/self-repair-protocol.md</code> 开篇是全项目方法论价值最高的一段："From first principles, the agent needs five things: 1. The failing command it just ran. 2. The structured error envelope from stderr. 3. The adapter source path. 4. Browser runtime evidence. 5. A verify oracle: re-run the same command. <strong>The command itself is the spec. The trace artifact is the evidence channel.</strong>"<br/>流程：失败 → <code>--trace retain-on-failure</code> 导出证据包 → 读 <code>summary.md</code> 的 front matter（带 <code>adapterSourcePath</code>）→ 改适配器 → 重跑验证 → 最多 3 轮 → 通过后经人工确认回流上游 issue。<br/><strong>范围锁定</strong>：只允许改 <code>adapterSourcePath</code> 指向的文件，绝不碰 <code>src/</code>、<code>extension/</code>、<code>tests/</code>、<code>package.json</code>。</li><li><strong>「静默失败」静态审计 + baseline 增量门禁</strong> — 新颖度 3/5 | 实用性 5/5 | 可迁移性 5/5<br/><code>src/convention-audit.ts</code>（614 行）用 7 条规则扫适配器源码：<code>silent-column-drop</code>（返回了 <code>columns</code> 里没声明的字段）、<code>silent-clamp</code>（<code>Math.min(args.limit || 20, 50)</code> 这类静默截断）、<code>silent-empty-fallback</code>、<code>silent-sentinel</code>、<code>write-without-delete-pair</code>（<code>like</code> 没配 <code>unlike</code>）等。CI 用 baseline 模式：<strong>只拒绝新增违规</strong>，存量记在 <code>scripts/typed-error-lint-baseline.json</code> 里，并提示「Resolved baseline entries detected. Consider shrinking the baseline」。<br/>这实际上把<strong>数据正确性检查从运行时前移到了静态检查</strong>，成本降一个数量级。</li><li><strong>能力清单分页契约（<code>opencli list</code>）</strong> — 新颖度 2/5 | 实用性 5/5 | 可迁移性 5/5<br/>171 个站点、1,226 条命令，怎么让 Agent 知道有什么？答案是把它做成 <strong>API 而不是 CLI 惯例</strong>：<code>opencli list [query] --site --limit --offset</code> 返回 <code>{ commands, total, nextOffset }</code>，细节用 <code>opencli &lt;cmd&gt; --help -f json</code> 单独取。分页游标 + 总数是 MCP / 工具目录设计的标准范式。</li><li><strong>跨进程统一 deadline 预算</strong> — 新颖度 4/5 | 实用性 4/5 | 可迁移性 4/5<br/><code>extension/src/protocol.ts</code>：<code>deadlineAt</code>（epoch 毫秒绝对时间）贯穿 CLI → daemon → 扩展三层，每层算自己的剩余预算 <code>deadlineAt - Date.now()</code>。注释解释了为什么不用相对 timeout："All hops run on the same machine, so every layer derives its remaining budget as <code>deadlineAt - Date.now()</code> — queueing and service-worker wake latency are absorbed instead of silently shrinking the innermost budget." 扩展的 CDP deadline 被刻意设得比 daemon 稍早，让<strong>更具体的错误胜出</strong>。</li><li><strong>站点 slot pool：连接池 + 令牌桶用于反风控</strong> — 新颖度 4/5 | 实用性 5/5 | 可迁移性 4/5<br/><code>src/site-slots.ts</code>：每个站点 N 个<strong>预热 tab</strong>，命令运行期间独占一个 slot（读操作也算占用），admission 时还要满足距上次 grant 的抖动间隔。调度器是<strong>纯状态、无 timer、无 I/O</strong>，注入了 <code>random</code> 和 <code>now</code> 依赖，因此可完全单测。环境变量形如 <code>OPENCLI_SITE_SLOTS="xiaohongshu:1:1500-3000,weibo:2"</code>。</li><li><strong>观测双源并存 + 量化晋升门槛</strong> — 新颖度 4/5 | 实用性 4/5 | 可迁移性 4/5<br/>DOM 剪枝引擎（<code>dom-snapshot.ts</code> 936 行，13 层剪枝：可见性剪枝 / SVG 折叠 / Shadow DOM 遍历 / iframe 提取 / bbox 父子去重 / paint-order 遮挡检测 / 属性白名单 / 表格 Markdown 化 / 增量 diff）与 AX 树快照（<code>ax-snapshot.ts</code>）并存，<code>--source dom|ax</code> 切换。作者不是靠感觉决定谁当默认，而是定义了判据："fixture pass rate, stale-ref recovery rate, manual SaaS results, adapter compatibility, and snapshot token size versus the current DOM snapshot"。</li><li><strong>鸭子类型跨副本错误识别</strong> — 新颖度 3/5 | 实用性 4/5 | 可迁移性 4/5<br/><code>src/errors.ts</code> 的 <code>toEnvelope</code> 用三特征鸭子类型判定 CliError-like，而非 <code>instanceof</code>："<code>instanceof</code> fails when the throwing module resolves a different copy of @jackwener/opencli (e.g. a plugin with its own node_modules) — those errors used to degrade to UNKNOWN and lose <code>hint</code>." 同时用 <code>exitCode</code> 是否为 number 排除 Node 系统错误（ENOENT 等 string code）。</li><li><strong>合成事件 vs 可信事件的默认反转</strong> — 新颖度 3/5 | 实用性 5/5 | 可迁移性 5/5<br/><code>src/browser/base-page.ts</code>（1,357 行）：默认走 CDP <code>Input.dispatchMouseEvent</code>（可信事件），DOM <code>el.click()</code> 降级为 fallback。返回值带三个诊断字段——<code>click_method</code>（<code>cdp</code> / <code>js</code> / <code>ax</code>，让 Agent 知道是不是不可信的 JS fallback）、<code>hit</code>（落点命中检测）、<code>retargeted</code>（从 <code>&lt;svg&gt;</code> 重定向到包裹 <code>&lt;div&gt;</code>）。作者在设计文档里自承了这个反转的来由：<code>el.click()</code> 会报成功但 UI 没变。</li><li><strong>「Empty ≠ Broken」的反误修判据</strong> — 新颖度 4/5 | 实用性 5/5 | 可迁移性 5/5<br/>这是 Self-Repair 里最容易被忽略但最关键的一段。<code>skills/opencli-autofix/SKILL.md</code> 明确列出「反自动化伪装成 bug」的情形："<code>EMPTY_RESULT</code> — and sometimes a structurally-valid <code>SELECTOR</code> that returns nothing — is often <strong>not an adapter bug</strong>. Platforms actively degrade results under anti-scrape heuristics…… '0 results' from a search <strong>is an answer</strong>…… Only proceed if the empty result is reproducible across retries and alternative entry points."<br/>配套铁律："<strong>Never relax <code>verify/&lt;cmd&gt;.json</code> fixtures to silence a failure.</strong>…… Tighten the adapter so it produces correct values; do not loosen the fixture to accept the broken values." 唯一合法改 fixture 的理由是<strong>站点自身变了形状</strong>。</li></ol>
+<h3>可复用的模式与技巧</h3>
+<p>按迁移价值排序（这些都可以直接搬到自己项目里）：</p>
+<ol><li><strong>命令即规格（Command as Spec）</strong> — 把「要执行的命令 + 结构化错误 + 运行时证据 + 验证 oracle」四件套作为自愈 Agent 的输入 — 适用：[爬虫自愈， E2E 测试自愈， API 集成自愈， 配置生成器]</li><li><strong>有界自愈 + 范围锁定 + 验证不放水</strong> — 最多 N 轮、只改指定文件、禁止为了让测试通过而放宽断言 — 适用：[AI 修代码类系统的安全边界]</li><li><strong>级联弱匹配（exact → stable → reidentified）</strong> — 指纹拆强/软信号，多级瀑布 + 唯一性硬约束 + 命中层级对外可见 — 适用：[UI 自动化， 元素引用， RPA, 缓存失效重定位]</li><li><strong>纯状态仲裁器 + 依赖注入</strong> — 并发正确性逻辑写成无 I/O 无 timer 的纯类，注入 <code>now</code>/<code>random</code> 做确定性测试 — 适用：[调度器， 锁， 限流器， 队列]</li><li><strong>写操作单写者租约（Single-Writer Lease）</strong> — 按 （context, surface, session） 键的排他租约 + 活动 TTL 自过期 + 快速失败语义（可重试错误码）— 适用：[共享浏览器 tab, 共享文件， 共享外部账号]</li><li><strong>预热连接池 + 令牌桶准入</strong> — N 个预热资源独占借用 + grant 间隔抖动 + 纯调度器 — 适用：[反风控 API 调用， 大规模爬取， 共享账号采集]</li><li><strong>静默失败静态审计 + Baseline 增量门禁</strong> — 先记录存量，只阻断新增，并主动提示收缩 — 适用：[大规模同构实现， 遗留系统治理]</li><li><strong>证据包导出（Trace Artifact）</strong> — 失败时导出「人/LLM 可读的 summary.md + 机器可读的 jsonl + 原始素材」三件套，summary.md 带 front matter 指向可修改的文件 — 适用：[任何自动化失败诊断]</li><li><strong>分级脱敏（Redaction by Structure）</strong> — 按 header 名 / 字段名正则 / URL 参数 / 文本模式 / 深度与条目上限多层脱敏，而非单个大正则 — 适用：[日志系统， 调试包导出， LLM 上下文注入]</li><li><strong>绝对 deadline 跨跳预算</strong> — 多跳链用绝对时间戳，各层算剩余预算，最内层 deadline 略短以便更具体的错误胜出 — 适用：[多跳 RPC, 事件驱动消费链]</li><li><strong>能力清单分页契约</strong> — 目录查询返回 <code>{items, total, nextOffset}</code> 而非全量 — 适用：[agent 工具发现， 大型 CLI, MCP server 目录]</li><li><strong>两级观察源 + 量化晋升门槛</strong> — 新旧观察实现并存，靠 fixture pass rate / token 成本 / 兼容性等量化指标决定是否切换默认 — 适用：[任何观察/渲染层的替换决策]</li><li><strong>可执行配置 + 就地指南（Adapter as Executable Config）</strong> — 站点适配器是约 50 行的 <code>cli({...})</code> 声明 + 一个 <code>func</code>，注释里写清「为什么是这个选择」而非只写「做了什么」— 适用：[多站点集成， 领域适配层]</li></ol>
+<h3>关键设计决策</h3>
+<h4>1. 三层进程架构：CLI → daemon → Chrome 扩展</h4>
+<ul><li><strong>问题</strong>：Chrome 扩展不能被 CLI 直接调用（MV3 service worker 生命周期不持久、无 socket 能力）；而 Playwright 类工具要接管浏览器就意味着用户交出登录态或导出 cookie</li><li><strong>方案</strong>：CLI 通过 HTTP POST 到本地 daemon（<code>127.0.0.1:19825</code>），daemon 通过 WebSocket 把 <code>Command</code> 转发给扩展，扩展用 <code>chrome.debugger</code> 在用户的<strong>日常 Chrome</strong> 上执行</li><li><strong>Trade-off</strong>：牺牲了浏览器隔离（用户真实浏览器会被自动化动作影响，站点风控能识别出非常规浏览）、牺牲了 headless 便利性；换来的是<strong>零凭证导出</strong>——登录态根本没离开过浏览器</li><li><strong>可迁移性</strong>：<strong>高</strong>。任何「复用用户已有会话」的场景（企业内网 SaaS、银行、后台系统）都适用这套三段式</li></ul>
+<p><code>src/daemon.ts</code>（776 行）的头注释里写了一份<strong>五层纵深防御</strong>，这是本仓库安全设计的核心：</p>
+<pre><code>1. Origin check — 拒绝非 chrome-extension:// 来源的 HTTP/WS
+2. Custom header — 要求 X-OpenCLI 头（浏览器无法发送，除非走 CORS preflight，而 preflight 被拒）
+3. Command 端点不发 CORS 头（只有 /ping 对扩展 origin 可读）
+4. Body size limit — 1 MB 上限防 OOM
+5. WebSocket verifyClient — 在连接建立前拒绝升级</code></pre>
+<p>并且绑 <code>127.0.0.1</code> 而非 <code>localhost</code>——注释点名「IPv6-preferring hosts （notably Windows） 会把 localhost 解析成 ::1，导致 ping 和 WebSocket 都打空（#2690, #2762）」。这种「踩过坑之后写进注释」的知识密度，是项目成熟度的强信号。</p>
+<h4>2. CDP 方法白名单（21 个）</h4>
+<ul><li><strong>问题</strong>：<code>chrome.debugger</code> 给了扩展完整的 CDP 能力。如果 <code>opencli browser cdp &lt;method&gt;</code> 透传任意方法，整个浏览器就是一个开放的 RPC</li><li><strong>方案</strong>：<code>extension/src/background.ts:2083</code> 的 <code>CDP_ALLOWLIST</code> 显式列出 21 个方法，分五组——Agent DOM context（11 个）、Native input（3 个）、Page metrics（4 个）、<code>Runtime.enable</code>（1 个，attach 所需）、Emulation（2 个）。特别注明 <strong><code>Runtime.evaluate</code> 不在白名单</strong>，JS 执行走独立的 <code>exec</code> action</li><li><strong>Trade-off</strong>：新 CDP 能力需要改扩展（已发布扩展不能立即获得），换来可审计的攻击面</li><li><strong>可迁移性</strong>：<strong>高</strong>。所有「把浏览器自动化包成 CLI」的项目都该有这一层</li><li><strong>已知技术债（作者自己记在文档里）</strong>："It does not currently allow <code>DOM.describeNode</code>; AX subtree/iframe work must add that allowlist entry before depending on it."</li></ul>
+<h4>3. 统一 JSON 契约 + sysexits.h 退出码</h4>
+<ul><li><strong>成功</strong>：<code>{ "ok": true, "data": ... }</code></li><li><strong>失败</strong>：<code>{ "ok": false, "error": { "code", "message", "hint", "exitCode" } }</code> + 非零退出码</li><li><strong>退出码遵循 sysexits.h</strong>：<code>0</code> 成功 / <code>66</code> 空结果 / <code>69</code> 服务不可用 / <code>75</code> 超时 / <code>77</code> 需认证 / <code>78</code> 配置错误 / <code>130</code> 中断</li><li>日志走 stderr，stdout 只有机器可读结果（follow 模式用 JSON Lines）；<code>src/errors.ts</code> 定义 12 个类型化错误子类</li><li><strong>一个细节值得学</strong>：「空结果」是一等错误（exit 66），不是「成功但数据为空」——从 Agent 视角这是正确选择，因为「空」通常意味着站点形状变了</li><li><strong>Trade-off</strong>：牺牲一点人类友好（默认输出是 JSON 不是表格），换来 Agent 零解析成本</li></ul>
+<h4>4. 依赖选择：为什么只有 9 个运行时依赖</h4>
+<pre><code>@mozilla/readability  — 文章正文提取
+acorn                 — AST 解析（browser network 的静态端点发现）
+cli-table3            — 表格输出
+commander             — CLI 框架
+js-yaml               — YAML（pipeline / 配置）
+turndown + gfm        — HTML → Markdown
+undici                — HTTP 客户端（精确 pin 到 7.30.1）
+ws                    — WebSocket（daemon ↔ 扩展）</code></pre>
+<p>没有 puppeteer、没有 playwright、没有 zod、没有 axios、没有 lodash、没有框架。<strong>这不是省依赖洁癖，是架构约束的结果</strong>：不能有 puppeteer/playwright，因为它们会接管浏览器，破坏「复用用户日常 Chrome + 登录态」这一核心前提；不能有 zod，验证逻辑要么手写要么用类型系统。</p>
+<p><code>undici</code> 被<strong>精确</strong> pin 到 <code>7.30.1</code>（不是 <code>^7.30.1</code>），注明 "Updated undici to 7.30.1 for published security advisories"——全仓唯一被精确锁版本的依赖，说明这里踩过安全坑。</p>
+<p><code>acorn</code> 值得单说：它用于 <code>opencli browser network --static</code> 的 <strong>AST 端点发现</strong>——从 bundle JS 里静态提取 API 端点，与抓到的网络请求交叉验证。这是「源码级发现 + 运行时证据」的双通道设计，比单纯 runtime capture 覆盖更多（尤其页面还没触发那个请求时）。</p>
+<h4>5. <code>package.json</code> 的 14 个子路径 exports 说明什么</h4>
+<p>三层含义：<strong>插件 API 面</strong>（<code>/registry</code> 是适配器作者唯一需要的入口，<code>src/registry-api.ts</code> 是专门为动态 import 场景设计的防循环依赖薄 facade）、<strong>能力面</strong>（<code>/browser/cdp</code>、<code>/browser/page</code> 让第三方能复用底层原语而不必走 CLI 进程）、<strong>内核可拆</strong>（<code>/pipeline</code> 单独导出，说明 pipeline 被定位为独立可嵌入的引擎）。</p>
+<h3>作者视角的迁移：数据库背景如何塑造了 OpenCLI</h3>
+<p>这是整个项目最值得研究的部分——<strong>把列式查询引擎 / 分布式查询引擎的方法论迁移到「把网站变 CLI」问题上</strong>。至少五条明确的迁移：</p>
+<table><thead><tr><th>数据库 / 引擎概念</th><th>OpenCLI 的对应物</th><th>具体位置</th></tr></thead><tbody><tr><td><strong>查询计划</strong></td><td>YAML pipeline 算子流（<code>fetch</code>/<code>select</code>/<code>map</code>/<code>filter</code>/<code>sort</code>/<code>limit</code>/<code>intercept</code>/<code>tap</code>/<code>transform</code>/<code>download</code>）</td><td><code>src/pipeline/executor.ts</code></td></tr><tr><td><strong>零拷贝 / 列式投影</strong></td><td>「一次快照，多次查询」的 13 层剪枝引擎 + <code>inferShape</code> 响应形状推断（≈ schema inference）</td><td><code>src/browser/dom-snapshot.ts</code>、<code>shape.ts</code></td></tr><tr><td><strong>事务隔离 → 单写者租约</strong></td><td>写命令独占租约，键 <code>${contextId}␟${surface}␟${session}</code>，TTL 45s 活动自过期</td><td><code>src/session-lease.ts</code></td></tr><tr><td><strong>连接池 + 令牌桶</strong></td><td>站点预热 tab 池，admission 检查 slot 空闲 + 距上次 grant 的抖动间隔</td><td><code>src/site-slots.ts</code></td></tr><tr><td><strong>编译期生成 + 零拷贝传输</strong></td><td>build 期生成 1MB / 1,226 条目的 <code>cli-manifest.json</code>，CI 有 diff gate 保证同步；运行期不扫描目录，按 manifest 索引 + lazy load</td><td><code>cli-manifest.json</code> + <code>ci.yml</code></td></tr></tbody></table>
+<p><code>session-lease.ts</code> 的注释把动机写得很清楚：</p>
+<blockquote><p>"A long adapter write command (e.g. <code>chatgpt ask</code>, 10-20 min) is hundreds of short 'exec' round-trips against ONE persistent site session. When an outer agent times out and retries while the first process is still alive, both processes drive the same Chrome tab, multiplying renderer load"</p></blockquote>
+<p>解法是<strong>单写者 + 租约过期</strong>的数据库锁语义，租约键含 <code>contextId</code> 是因为同一站点名在两个 Chrome profile 下是两个不同浏览器，绝不能自我阻塞。第二个并发者快速失败（<code>SessionBusyError</code> → exit 75 TEMPFAIL），让脚本「稍后重试」而不是永久失败。</p>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table><thead><tr><th>维度</th><th><strong>OpenCLI</strong></th><th>agent-browser</th><th>browser-use</th><th>playwright-mcp</th><th>firecrawl</th></tr></thead><tbody><tr><td>Star 数</td><td>32.7k</td><td>55.9k</td><td>123k</td><td>40.8k</td><td>218k</td></tr><tr><td>核心路径</td><td>站点适配器 + 浏览器原语</td><td>纯浏览器原语</td><td>LLM-per-action</td><td>MCP 原生控制</td><td>云端异步爬取</td></tr><tr><td>复用登录态</td><td>✅ 扩展直连日常 Chrome</td><td>⚠️ 需 <code>storage_state</code></td><td>❌ 独立浏览器</td><td>⚠️ 需自行维护 profile</td><td>❌ 只能公开页</td></tr><tr><td>运行期 LLM 开销</td><td>零</td><td>零</td><td>每步都烧</td><td>每步都烧</td><td>零</td></tr><tr><td>站点知识层</td><td>✅ 171 个站点 / 1,226 命令</td><td>❌ 无</td><td>❌ 无</td><td>❌ 无</td><td>❌ 无</td></tr><tr><td>输出确定性</td><td>✅ 固定 JSON + sysexits 退出码</td><td>✅</td><td>❌ 非确定性</td><td>⚠️</td><td>✅</td></tr><tr><td>协议标准</td><td>CLI + skill（自建）</td><td>CLI（自建）</td><td>Python API</td><td>✅ MCP</td><td>HTTP API</td></tr><tr><td>无头 CI</td><td>⚠️ 需配 remote CDP</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr><tr><td>反风控工程</td><td>✅ slot pool + 租约 + stealth</td><td>✅ stealth</td><td>✅ stealth + 隔离</td><td>❌</td><td>—</td></tr><tr><td>中文平台覆盖</td><td>✅ 40+ 本土站点</td><td>❌</td><td>❌</td><td>❌</td><td>❌</td></tr></tbody></table>
+<h3>差异化护城河</h3>
+<ol><li><strong>生态（最强，也最脆）</strong>：171 个注册站点 / 174 个适配器目录、1,322 个实现文件、22 万行站点代码、443 个适配器测试文件。这是<strong>时间和人力堆出来的资产</strong>，不是技术壁垒——agent-browser / playwright-mcp 从零追平需要年级别的社区贡献。反过来说它极脆：核心作者一旦停止投入，站点改版会让它迅速腐坏。<strong>Self-Repair 协议真正的价值就在这里——它把护城河的维护成本摊薄了。</strong></li><li><strong>架构与契约（中等）</strong>：统一 <code>{ok, data}</code> 契约、sysexits 退出码、trace 证据系统、纯状态仲裁器、baseline 增量 lint。这些是好工程，但<strong>都不是别人做不出来的</strong>——playwright-mcp 完全可以补上。</li><li><strong>信任与安全（弱，且是最明显的短板）</strong>：见下节。</li></ol>
+<h3>竞争风险</h3>
+<ul><li><strong>最可能被替代的方向</strong>：<strong>Playwright MCP 若补上「复用日常 Chrome 登录态」</strong>（Chrome 扩展 + MCP 协议本身不难做），会同时拿走 OpenCLI 的两大卖点，而 MCP 生态的分发能力是 OpenCLI 不具备的</li><li><strong>agent-browser 若补上站点知识层</strong>：作者已逐行读过其 Rust 源码并明确列了要借鉴的机制（AX 树观察、role/name stale-ref 重查、iframe-aware refs），说明它技术吸收能力很强</li><li><strong>最不容易被替代的部分</strong>：<strong>中文本土站点覆盖</strong>。小红书 / 抖音 / B 站 / 闲鱼 / 雪球 / 脉脉 / BOSS 直聘 的适配需要本地团队，海外项目不太可能投入</li><li><strong>结构性风险（无法靠工程解决）</strong>：站点风控。#1024（Boss 直聘调用一次即强制下线）、#610、#2553、#2445 同根因。OpenCLI 的核心前提「复用登录态」与「站点反自动化」是<strong>根本对立</strong>的，只能靠 slot pool + 抖动把触发概率压低</li></ul>
+<h3>生态定位</h3>
+<p>OpenCLI 在整个技术生态中扮演的是<strong>「Web 的 CLI 化层」</strong>——位于「原始 Web」与「Agent 运行时」之间，把人类长期积累在浏览器里的两类资产（<strong>登录态</strong> 和 <strong>领域知识</strong>）转化成 Agent 可确定性消费的结构化接口。</p>
+<p>它同时占据两个位置：<strong>agent-browser 的替代路径</strong>（自述，向下提供通用浏览器原语）和<strong>爬虫的升级形态</strong>（firecrawl + login，向上提供结构化站点命令）。</p>
+<p>一句话概括它的位置：<strong>「把人在浏览器里的操作知识，编译成 Agent 可执行的命令」</strong>——这也正好回扣它「编译期生成 adapter、运行期确定性解释执行」的技术叙事。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差</strong>：star 数已经不是信息差了（32.7k，在赛道内属头部），真正的信息差在<strong>方法论层</strong>——「把查询引擎模式迁移到 CLI 工具」「命令即规格的自愈协议」「静默失败静态审计」这三件事在中文技术圈几乎没人系统讲过，但都有很强的可迁移性</li><li><strong>技术借鉴</strong>：<code>target-resolver.ts</code> 的级联 stale-ref、<code>session-lease.ts</code> 的单写者租约、<code>site-slots.ts</code> 的连接池 + 令牌桶、<code>convention-audit.ts</code> 的 baseline 增量 lint、<code>errors.ts</code> 的 sysexits + 三特征鸭子类型——<strong>这五处可以原样搬进任何项目</strong></li><li><strong>生态位</strong>：填补了「AI Agent 操作登录态网站」这个空白——MCP 标准管的是「Agent 怎么调工具」，没人解决「Agent 怎么用你已有的登录态且不烧 token」</li><li><strong>趋势判断</strong>：npm 月下载量从 6 月 76k → 9 月 81k → 10 月 178k → 11 月 188k，<strong>增速在 star 曲线放缓的同时反而在加速</strong>——说明它从「被围观」进入了「被使用」阶段，这是好信号。风险在于作者是单人主导（实际自产占比约 96%），且 2026-09 的路线回撤说明规划存在不确定性</li></ul>
+<h2>风险与不足</h2>
+<ol><li><strong>安全故事整体缺章（最严重）</strong>：daemon 那部分的纵深防御写得比多数同类项目都好，CDP / Chrome API 都有白名单、插件路径有包含性校验、trace 有结构化脱敏、npm 有 provenance——但<strong>没有把「AI Agent 驱动高权限浏览器」当成独立威胁模型来处理</strong>。具体缺口：<ul><li><code>opencli browser eval &lt;任意 JS&gt;</code>（<code>src/commands/browser.ts:1979</code>）<strong>无任何确认门</strong>。它等价于「以你当前全部登录态执行任意代码」——可读其他站点 DOM、发起任意网络请求、修改持久化状态。<strong>这是整个攻击面最大的单点</strong></li><li><code>opencli browser chrome call</code> 同样直通（方法在 18 个白名单内，但 <code>tabs.remove</code>、<code>windows.remove</code> 这类不可逆操作照样执行）</li><li><strong>308 个 <code>access: 'write'</code> 的适配器命令</strong>（发推、发帖、关注、点赞、删除；按 <code>cli-manifest.json</code> 口径，另有 918 个只读命令）没有统一的破坏性操作确认机制</li><li>无操作审计日志——trace 是<strong>失败时才导出</strong>的，成功的写操作不留痕</li><li>扩展权限是 <code>debugger</code> + <code>tabs</code> + <code>cookies</code> + <code>host_permissions: &lt;all_urls&gt;</code>，等价于「这个扩展能读你所有站点的 cookie」，但没有最小权限论证文档；仓库里也<strong>没有 <code>SECURITY.md</code></strong></li><li>没有域名白名单/黑名单机制，无法限制 Agent 只在允许的站点操作</li></ul>第三方评测（thetesserapress.com，2026-12-08）的核心批评「the safety story is missing」<strong>在代码层面基本属实</strong>：有防护但没有「故事」。对一个定位为「给 Agent 用的工具」的项目，这个缺口是结构性的——<strong>它的正常使用者就是 Agent，而 Agent 是最容易被 prompt injection 驱动的执行者</strong>。</li><li><strong>护城河极脆</strong>：174 个适配器里没有一个是技术壁垒，全是时间堆的。作者一旦转向，站点改版会让它迅速腐坏（#2487、#31、#924 都是同一根因的变体）</li><li><strong>单人主导 + 规划不确定性</strong>：321 位贡献者但实际自产约 96%；2026-09 几乎停摆一月、v2.0.0 一次性砍掉三个大 feature</li><li><strong>稳定性债后置</strong>：fix 56% / feature 19% / refactor 2.5% / test 2.5%，近 200 条 commit 的 fix:feat ≈ 3.3:1。典型的「广度优先、稳定性债后置」</li><li><strong>仓库卫生瑕疵</strong>：<code>extension/dist/background.js</code> 被误纳入版本控制（80 次修改）、<code>cli-manifest.json</code> 有 1MB 进 git、根目录有 <code>node_modules</code> 残留迹象</li><li><strong>无 eslint / prettier</strong>：风格靠约定而非工具强制。取而代之的是三个领域特定的自研 lint——取舍本身合理（把 lint 从通用风格检查升级为领域正确性检查），但对外部贡献者是门槛</li><li><strong>对 Python 团队不友好</strong>：Node 21+ 依赖 + 纯 CLI 心智模型，第三方评测点名了这个门槛</li><li><strong>无头 CI 场景弱</strong>：Playwright MCP 在 CI 里跑 headless browser 是标准姿势，OpenCLI 需要装了扩展的图形 Chrome（虽有 <code>OPENCLI_CDP_ENDPOINT</code> 支持 remote/headless Chrome，但需自己配）</li></ol>
+<h2>行动建议</h2>
+<ul><li><strong>如果你要用它</strong>：适合「让 Agent 稳定地跑重复性的站点任务」——尤其是<strong>你已经在那个站点登录了</strong>、且任务需要<strong>可复现的结构化输出</strong>（进 CI 做回归断言）时。对比 browser-use，选 OpenCLI 的理由是成本结构和确定性；对比 playwright-mcp，选它的理由是零凭证接触和开箱即用的 171 个站点命令；对比 firecrawl，选它的理由是<strong>能碰登录态</strong>。<br/>但要记住它的天花板：<strong>它解决不了站点风控</strong>。#1024 那类「调用一次即强制下线」的问题属于结构性矛盾，slot pool 只是把概率压低。</li><li><strong>如果你要学它</strong>：重点看这七个文件——<ul><li><code>src/browser/target-resolver.ts</code>（级联 stale-ref 三级瀑布 + 唯一性硬约束）</li><li><code>designs/self-repair-protocol.md</code> + <code>skills/opencli-autofix/SKILL.md</code>（命令即规格 + Empty≠Broken 判据 + fixture 禁放宽铁律）</li><li><code>src/convention-audit.ts</code> + <code>scripts/typed-error-lint-baseline.json</code>（静默失败静态审计 + baseline 增量门禁）</li><li><code>src/session-lease.ts</code> + <code>src/site-slots.ts</code>（纯状态仲裁器 + 依赖注入，可完全单测）</li><li><code>src/errors.ts</code>（sysexits 退出码 + 三特征鸭子类型跨副本识别）</li><li><code>src/observation/artifact.ts</code> + <code>redaction.ts</code>（证据包导出 + 分级脱敏）</li><li><code>docs/design/browser-agent-runtime.md</code>（<strong>逐行引用 agent-browser 的 Rust 源码行号</strong>，示范了如何用读别人源码的方式指导自身架构演进）</li></ul></li><li><strong>如果你要 fork 它</strong>：优先级最高的三个改进方向是——<ol><li><strong>补安全故事</strong>：给 <code>eval</code> / <code>chrome call</code> / <code>access:'write'</code> 命令加统一的破坏性操作确认门 + 域名白名单 + 成功写操作的审计日志 + 一份 <code>SECURITY.md</code> 威胁模型</li><li><strong>把适配器生产线开放出去</strong>：现在 174 个适配器全是作者一个人的产物，#1758 暴露了「本地 clis / plugin / adapter eject / sites 四条扩展路径并存且缺统一组织化抽象」的问题——补一个统一的「站点包」抽象层，才能让社区真正接手</li><li><strong>收敛适配器腐坏的维护成本</strong>：Self-Repair 已经解决了一半（Agent 能自愈），另一半是 fixture 的规模化——为 <code>verify/&lt;cmd&gt;.json</code> 建立跨站点的公共断言库，让新适配器复用而不是从零手写</li></ol></li></ul>
+<h3>知识入口</h3>
+<table><thead><tr><th>资源</th><th>链接</th></tr></thead><tbody><tr><td>DeepWiki</td><td><a href="https://deepwiki.com/jackwener/opencli">deepwiki.com/jackwener/opencli</a>（已收录，含 Overview / 安装 / 快速上手多页，基于 4475d4ef 提交，略滞后于 v2.0.3）</td></tr><tr><td>Zread.ai</td><td>未收录（403 + Cloudflare CAPTCHA）</td></tr><tr><td>关联论文</td><td>无（<code>site:arxiv.org</code> 零命中；有趣的反向事实：项目自带 arXiv / dblp / HuggingFace 适配器）</td></tr><tr><td>在线 Demo</td><td>无（架构 local-first，依赖本地 Chrome + daemon + 本人登录态，天然无法提供共享沙箱；注意同名干扰：OpenCLI.co 是 Khosla Lab 的 CLI 目录，与本项目无关）</td></tr><tr><td>官方文档</td><td><a href="https://opencli.info/">opencli.info</a> · <a href="https://opencli.info/docs/">VitePress 文档站</a> · <a href="https://opencli.info/llms.txt">llms.txt</a></td></tr><tr><td>竞品迁移指南</td><td><a href="https://github.com/jackwener/opencli/blob/main/docs/guide/agent-browser-alternative.md">agent-browser-alternative.md</a>（含逐条命令对照表）</td></tr><tr><td>设计文档</td><td><a href="https://github.com/jackwener/opencli/blob/main/docs/design/browser-agent-runtime.md">browser-agent-runtime.md</a> · <a href="https://github.com/jackwener/opencli/blob/main/designs/self-repair-protocol.md">self-repair-protocol.md</a></td></tr><tr><td>独立评测</td><td><a href="https://guancyxx.cn/en/blog/opencli-deep-dive-comparison">OpenCLI Deep Dive</a>（2026-05-02）· <a href="https://thetesserapress.com/articles/jackweneropencli">the safety story is missing</a>（2026-12-08）</td></tr></tbody></table>
+</body>
+</html>
