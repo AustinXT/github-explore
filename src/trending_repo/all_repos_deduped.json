@@ -143,8 +143,8 @@
     "name": "ChromeDevTools/chrome-devtools-mcp",
     "url": "https://github.com/chromedevtools/chrome-devtools-mcp",
     "language": "TypeScript",
-    "stars": 61757,
-    "forks": 5192,
+    "stars": 62199,
+    "forks": 5247,
     "description": "Chrome DevTools for coding agents",
     "last_seen": "2026-12-08",
     "trending_days": 30
@@ -220,6 +220,16 @@
     "trending_days": 25
   },
   {
+    "name": "rohitg00/ai-engineering-from-scratch",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "language": "Python",
+    "stars": 82348,
+    "forks": 14891,
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "last_seen": "2026-12-08",
+    "trending_days": 25
+  },
+  {
     "name": "yangshun/tech-interview-handbook",
     "url": "https://github.com/yangshun/tech-interview-handbook",
     "language": "TypeScript",
@@ -237,16 +247,6 @@
     "forks": 762,
     "description": "A list of open source games.",
     "last_seen": "2025-12-04",
-    "trending_days": 24
-  },
-  {
-    "name": "rohitg00/ai-engineering-from-scratch",
-    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-    "language": "Python",
-    "stars": 61071,
-    "forks": 10504,
-    "description": "Learn it. Build it. Ship it for others.",
-    "last_seen": "2026-09-29",
     "trending_days": 24
   },
   {
@@ -340,6 +340,16 @@
     "trending_days": 22
   },
   {
+    "name": "ruvnet/ruflo",
+    "url": "https://github.com/ruvnet/ruflo",
+    "language": "TypeScript",
+    "stars": 83362,
+    "forks": 9856,
+    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "last_seen": "2026-12-08",
+    "trending_days": 22
+  },
+  {
     "name": "traefik/traefik",
     "url": "https://github.com/traefik/traefik",
     "language": "Go",
@@ -377,16 +387,6 @@
     "forks": 5774,
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "last_seen": "2026-10-31",
-    "trending_days": 21
-  },
-  {
-    "name": "ruvnet/ruflo",
-    "url": "https://github.com/ruvnet/ruflo",
-    "language": "TypeScript",
-    "stars": 77621,
-    "forks": 9134,
-    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-    "last_seen": "2026-10-20",
     "trending_days": 21
   },
   {
@@ -1290,16 +1290,6 @@
     "trending_days": 10
   },
   {
-    "name": "Infisical/infisical",
-    "url": "https://github.com/infisical/infisical",
-    "language": "TypeScript",
-    "stars": 33070,
-    "forks": 2912,
-    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "last_seen": "2026-12-08",
-    "trending_days": 10
-  },
-  {
     "name": "lyogavin/airllm",
     "url": "https://github.com/lyogavin/airllm",
     "language": "JupyterNotebook",
@@ -1373,8 +1363,8 @@
     "name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "language": "Python",
-    "stars": 82117,
-    "forks": 7851,
+    "stars": 82507,
+    "forks": 7943,
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "last_seen": "2026-12-08",
     "trending_days": 10
@@ -1517,6 +1507,16 @@
     "forks": 13103,
     "description": "real time face swap and one-click video deepfake with only a single image",
     "last_seen": "2026-04-13",
+    "trending_days": 9
+  },
+  {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/infisical/infisical",
+    "language": "TypeScript",
+    "stars": 32466,
+    "forks": 2760,
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "last_seen": "2026-12-06",
     "trending_days": 9
   },
   {
@@ -2150,16 +2150,6 @@
     "trending_days": 7
   },
   {
-    "name": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "language": "Python",
-    "stars": 25011,
-    "forks": 2540,
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "last_seen": "2026-12-08",
-    "trending_days": 7
-  },
-  {
     "name": "microsoft/AI-For-Beginners",
     "url": "https://github.com/microsoft/ai-for-beginners",
     "language": "JupyterNotebook",
@@ -2590,6 +2580,16 @@
     "trending_days": 6
   },
   {
+    "name": "elastic/elasticsearch",
+    "url": "https://github.com/elastic/elasticsearch",
+    "language": "Java",
+    "stars": 79078,
+    "forks": 26174,
+    "description": "Free and Open Source, Distributed, RESTful Search Engine",
+    "last_seen": "2026-12-08",
+    "trending_days": 6
+  },
+  {
     "name": "exo-explore/exo",
     "url": "https://github.com/exo-explore/exo",
     "language": "Python",
@@ -2737,6 +2737,16 @@
     "forks": 352,
     "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
     "last_seen": "2026-10-30",
+    "trending_days": 6
+  },
+  {
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "language": "Python",
+    "stars": 24692,
+    "forks": 2400,
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "last_seen": "2026-12-06",
     "trending_days": 6
   },
   {
@@ -2937,16 +2947,6 @@
     "forks": 3927,
     "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
     "last_seen": "2026-10-13",
-    "trending_days": 6
-  },
-  {
-    "name": "tt-a1i/archify",
-    "url": "https://github.com/tt-a1i/archify",
-    "language": "JavaScript",
-    "stars": 105414,
-    "forks": 7257,
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "last_seen": "2026-12-08",
     "trending_days": 6
   },
   {
@@ -3200,16 +3200,6 @@
     "trending_days": 5
   },
   {
-    "name": "elastic/elasticsearch",
-    "url": "https://github.com/elastic/elasticsearch",
-    "language": "Java",
-    "stars": 77236,
-    "forks": 25921,
-    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-    "last_seen": "2026-07-03",
-    "trending_days": 5
-  },
-  {
     "name": "esengine/DeepSeek-Reasonix",
     "url": "https://github.com/esengine/deepseek-reasonix",
     "language": "Go",
@@ -3383,8 +3373,8 @@
     "name": "magnitudedev/magnitude",
     "url": "https://github.com/magnitudedev/magnitude",
     "language": "Rust",
-    "stars": 11739,
-    "forks": 936,
+    "stars": 12962,
+    "forks": 1090,
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "last_seen": "2026-12-08",
     "trending_days": 5
@@ -3750,6 +3740,16 @@
     "trending_days": 5
   },
   {
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "language": "JavaScript",
+    "stars": 37943,
+    "forks": 2442,
+    "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.",
+    "last_seen": "2026-08-31",
+    "trending_days": 5
+  },
+  {
     "name": "usekaneo/kaneo",
     "url": "https://github.com/usekaneo/kaneo",
     "language": "TypeScript",
@@ -3957,16 +3957,6 @@
     "forks": 1746,
     "description": "AI that sees your screen, listens to your conversations and tells you what to do",
     "last_seen": "2026-04-19",
-    "trending_days": 4
-  },
-  {
-    "name": "bitcoin/bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "language": "C++",
-    "stars": 92058,
-    "forks": 39848,
-    "description": "Bitcoin Core integration/staging tree",
-    "last_seen": "2026-12-08",
     "trending_days": 4
   },
   {
@@ -4690,6 +4680,16 @@
     "trending_days": 4
   },
   {
+    "name": "nodejs/node",
+    "url": "https://github.com/nodejs/node",
+    "language": "JavaScript",
+    "stars": 123732,
+    "forks": 37996,
+    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "last_seen": "2026-12-08",
+    "trending_days": 4
+  },
+  {
     "name": "oblien/openship",
     "url": "https://github.com/oblien/openship",
     "language": "TypeScript",
@@ -4893,8 +4893,8 @@
     "name": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "language": "TypeScript",
-    "stars": 20573,
-    "forks": 1594,
+    "stars": 21472,
+    "forks": 1683,
     "description": "The Open Standard for Generative UI",
     "last_seen": "2026-12-08",
     "trending_days": 4
@@ -5160,6 +5160,16 @@
     "trending_days": 3
   },
   {
+    "name": "andrewyng/openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "language": "Python",
+    "stars": 22139,
+    "forks": 3280,
+    "description": "None",
+    "last_seen": "2026-12-08",
+    "trending_days": 3
+  },
+  {
     "name": "android/skills",
     "url": "https://github.com/android/skills",
     "language": "Kotlin",
@@ -5277,6 +5287,16 @@
     "forks": 696,
     "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
     "last_seen": "2025-10-08",
+    "trending_days": 3
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "language": "C++",
+    "stars": 91597,
+    "forks": 39699,
+    "description": "Bitcoin Core integration/staging tree",
+    "last_seen": "2026-12-06",
     "trending_days": 3
   },
   {
@@ -5760,6 +5780,16 @@
     "trending_days": 3
   },
   {
+    "name": "helm/helm",
+    "url": "https://github.com/helm/helm",
+    "language": "Go",
+    "stars": 30711,
+    "forks": 7990,
+    "description": "The Kubernetes Package Manager",
+    "last_seen": "2026-12-08",
+    "trending_days": 3
+  },
+  {
     "name": "HenryNdubuaku/maths-cs-ai-compendium",
     "url": "https://github.com/henryndubuaku/maths-cs-ai-compendium",
     "language": "TypeScript",
@@ -6000,16 +6030,6 @@
     "trending_days": 3
   },
   {
-    "name": "lukasz-madon/awesome-remote-job",
-    "url": "https://github.com/lukasz-madon/awesome-remote-job",
-    "language": "Unknown",
-    "stars": 54239,
-    "forks": 5248,
-    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-    "last_seen": "2026-12-08",
-    "trending_days": 3
-  },
-  {
     "name": "lukilabs/craft-agents-oss",
     "url": "https://github.com/lukilabs/craft-agents-oss",
     "language": "TypeScript",
@@ -6170,16 +6190,6 @@
     "trending_days": 3
   },
   {
-    "name": "Niko1221/Strata",
-    "url": "https://github.com/niko1221/strata",
-    "language": "C++",
-    "stars": 56187,
-    "forks": 6519,
-    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "last_seen": "2026-12-08",
-    "trending_days": 3
-  },
-  {
     "name": "nitrojs/nitro",
     "url": "https://github.com/nitrojs/nitro",
     "language": "TypeScript",
@@ -6197,16 +6207,6 @@
     "forks": 4496,
     "description": "🔥 🔥 🔥 Open Source Airtable Alternative",
     "last_seen": "2026-01-04",
-    "trending_days": 3
-  },
-  {
-    "name": "nodejs/node",
-    "url": "https://github.com/nodejs/node",
-    "language": "JavaScript",
-    "stars": 123553,
-    "forks": 38052,
-    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "last_seen": "2026-11-12",
     "trending_days": 3
   },
   {
@@ -6387,6 +6387,16 @@
     "forks": 3204,
     "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
     "last_seen": "2025-12-06",
+    "trending_days": 3
+  },
+  {
+    "name": "prometheus/prometheus",
+    "url": "https://github.com/prometheus/prometheus",
+    "language": "Go",
+    "stars": 68383,
+    "forks": 11152,
+    "description": "The Prometheus monitoring system and time series database.",
+    "last_seen": "2026-12-08",
     "trending_days": 3
   },
   {
@@ -6900,6 +6910,16 @@
     "trending_days": 3
   },
   {
+    "name": "zeux/meshoptimizer",
+    "url": "https://github.com/zeux/meshoptimizer",
+    "language": "C++",
+    "stars": 9292,
+    "forks": 824,
+    "description": "Mesh optimization library that makes meshes smaller and faster to render",
+    "last_seen": "2026-12-08",
+    "trending_days": 3
+  },
+  {
     "name": "ziglang/zig",
     "url": "https://github.com/ziglang/zig",
     "language": "Zig",
@@ -7077,16 +7097,6 @@
     "forks": 1018,
     "description": "Amnezia VPN Client (Desktop+Mobile)",
     "last_seen": "2026-07-27",
-    "trending_days": 2
-  },
-  {
-    "name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "language": "Python",
-    "stars": 21267,
-    "forks": 3097,
-    "description": "None",
-    "last_seen": "2026-12-06",
     "trending_days": 2
   },
   {
@@ -7353,8 +7363,8 @@
     "name": "BitterSecurity/Decepticon",
     "url": "https://github.com/bittersecurity/decepticon",
     "language": "Python",
-    "stars": 8517,
-    "forks": 1712,
+    "stars": 9157,
+    "forks": 1825,
     "description": "Autonomous Hacking Agent for Red Team",
     "last_seen": "2026-12-08",
     "trending_days": 2
@@ -8060,6 +8070,16 @@
     "trending_days": 2
   },
   {
+    "name": "goharbor/harbor",
+    "url": "https://github.com/goharbor/harbor",
+    "language": "Go",
+    "stars": 30004,
+    "forks": 5497,
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "last_seen": "2026-12-08",
+    "trending_days": 2
+  },
+  {
     "name": "google-ai-edge/LiteRT",
     "url": "https://github.com/google-ai-edge/litert",
     "language": "C++",
@@ -8157,16 +8177,6 @@
     "forks": 190,
     "description": "A benchmark built to evaluate and improve agent capabilities for supporting legal work.",
     "last_seen": "2026-08-11",
-    "trending_days": 2
-  },
-  {
-    "name": "helm/helm",
-    "url": "https://github.com/helm/helm",
-    "language": "Go",
-    "stars": 28741,
-    "forks": 7370,
-    "description": "The Kubernetes Package Manager",
-    "last_seen": "2025-10-30",
     "trending_days": 2
   },
   {
@@ -8690,6 +8700,16 @@
     "trending_days": 2
   },
   {
+    "name": "lukasz-madon/awesome-remote-job",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "language": "Unknown",
+    "stars": 42838,
+    "forks": 4437,
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "last_seen": "2026-01-21",
+    "trending_days": 2
+  },
+  {
     "name": "lz4/lz4",
     "url": "https://github.com/lz4/lz4",
     "language": "C",
@@ -8977,6 +8997,16 @@
     "forks": 2119,
     "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
     "last_seen": "2026-09-11",
+    "trending_days": 2
+  },
+  {
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/niko1221/strata",
+    "language": "C++",
+    "stars": 53432,
+    "forks": 6157,
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "last_seen": "2026-12-06",
     "trending_days": 2
   },
   {
@@ -9340,16 +9370,6 @@
     "trending_days": 2
   },
   {
-    "name": "prometheus/prometheus",
-    "url": "https://github.com/prometheus/prometheus",
-    "language": "Go",
-    "stars": 67354,
-    "forks": 10998,
-    "description": "The Prometheus monitoring system and time series database.",
-    "last_seen": "2026-11-07",
-    "trending_days": 2
-  },
-  {
     "name": "punkpeye/awesome-mcp-servers",
     "url": "https://github.com/punkpeye/awesome-mcp-servers",
     "language": "Unknown",
@@ -9423,8 +9443,8 @@
     "name": "RinDig/icm-architect",
     "url": "https://github.com/rindig/icm-architect",
     "language": "Python",
-    "stars": 8778,
-    "forks": 814,
+    "stars": 9961,
+    "forks": 966,
     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "last_seen": "2026-12-08",
     "trending_days": 2
@@ -10110,16 +10130,6 @@
     "trending_days": 2
   },
   {
-    "name": "zeux/meshoptimizer",
-    "url": "https://github.com/zeux/meshoptimizer",
-    "language": "C++",
-    "stars": 8075,
-    "forks": 788,
-    "description": "Mesh optimization library that makes meshes smaller and faster to render",
-    "last_seen": "2026-07-11",
-    "trending_days": 2
-  },
-  {
     "name": "0xk1h0/ChatGPT_DAN",
     "url": "https://github.com/0xk1h0/chatgpt_dan",
     "language": "Unknown",
@@ -10567,16 +10577,6 @@
     "forks": 74,
     "description": "A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers.",
     "last_seen": "2026-02-02",
-    "trending_days": 1
-  },
-  {
-    "name": "avelino/awesome-go",
-    "url": "https://github.com/avelino/awesome-go",
-    "language": "Go",
-    "stars": 198196,
-    "forks": 13880,
-    "description": "A curated list of awesome Go frameworks, libraries and software",
-    "last_seen": "2026-12-08",
     "trending_days": 1
   },
   {
@@ -11330,16 +11330,6 @@
     "trending_days": 1
   },
   {
-    "name": "flectar/mail",
-    "url": "https://github.com/flectar/mail",
-    "language": "Rust",
-    "stars": 2988,
-    "forks": 242,
-    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-    "last_seen": "2026-12-08",
-    "trending_days": 1
-  },
-  {
     "name": "florinpop17/app-ideas",
     "url": "https://github.com/florinpop17/app-ideas",
     "language": "Unknown",
@@ -11367,6 +11357,16 @@
     "forks": 86,
     "description": "None",
     "last_seen": "2026-05-08",
+    "trending_days": 1
+  },
+  {
+    "name": "fluxcd/flux2",
+    "url": "https://github.com/fluxcd/flux2",
+    "language": "Go",
+    "stars": 8674,
+    "forks": 865,
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "last_seen": "2026-12-08",
     "trending_days": 1
   },
   {
@@ -11560,16 +11560,6 @@
     "trending_days": 1
   },
   {
-    "name": "goharbor/harbor",
-    "url": "https://github.com/goharbor/harbor",
-    "language": "Go",
-    "stars": 27965,
-    "forks": 5165,
-    "description": "An open source trusted cloud native registry project that stores, signs, and scans content.",
-    "last_seen": "2026-04-08",
-    "trending_days": 1
-  },
-  {
     "name": "golang/go",
     "url": "https://github.com/golang/go",
     "language": "Go",
@@ -11707,6 +11697,16 @@
     "forks": 14115,
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
     "last_seen": "2026-06-26",
+    "trending_days": 1
+  },
+  {
+    "name": "grafana/loki",
+    "url": "https://github.com/grafana/loki",
+    "language": "Go",
+    "stars": 29497,
+    "forks": 4265,
+    "description": "Like Prometheus, but for logs.",
+    "last_seen": "2026-12-08",
     "trending_days": 1
   },
   {
@@ -12023,9 +12023,9 @@
     "name": "jackwener/OpenCLI",
     "url": "https://github.com/jackwener/opencli",
     "language": "JavaScript",
-    "stars": 32186,
-    "forks": 3194,
-    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+    "stars": 32729,
+    "forks": 3294,
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
     "last_seen": "2026-12-08",
     "trending_days": 1
   },
@@ -12083,8 +12083,8 @@
     "name": "jesdga95/basalt",
     "url": "https://github.com/jesdga95/basalt",
     "language": "C++",
-    "stars": 4009,
-    "forks": 776,
+    "stars": 4554,
+    "forks": 912,
     "description": "Local inference engine optimized for NVIDIA Blackwell",
     "last_seen": "2026-12-08",
     "trending_days": 1
@@ -13420,6 +13420,16 @@
     "trending_days": 1
   },
   {
+    "name": "prettier/prettier",
+    "url": "https://github.com/prettier/prettier",
+    "language": "JavaScript",
+    "stars": 52644,
+    "forks": 5119,
+    "description": "Prettier is an opinionated code formatter.",
+    "last_seen": "2026-12-08",
+    "trending_days": 1
+  },
+  {
     "name": "Project-MONAI/MONAI",
     "url": "https://github.com/project-monai/monai",
     "language": "Python",
@@ -13507,6 +13517,16 @@
     "forks": 1310,
     "description": "HTTP load generator, ApacheBench (ab) replacement",
     "last_seen": "2026-09-29",
+    "trending_days": 1
+  },
+  {
+    "name": "rancher/rancher",
+    "url": "https://github.com/rancher/rancher",
+    "language": "Go",
+    "stars": 26192,
+    "forks": 3276,
+    "description": "Complete container management platform",
+    "last_seen": "2026-12-08",
     "trending_days": 1
   },
   {
