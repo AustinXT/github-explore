@@ -1,39 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-08",
+    "last_run": "2026-12-09",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/meta/astryx",
-      "canonical_url": "https://github.com/meta/astryx",
-      "event_date": "2026-11-07",
-      "date_seen": "2026-11-08"
-    },
-    {
-      "key": "github.com/ranxianglei/billion-context",
-      "canonical_url": "https://github.com/ranxianglei/billion-context",
-      "event_date": "2026-11-07",
-      "date_seen": "2026-11-08"
-    },
-    {
-      "key": "github.com/google/adk-python",
-      "canonical_url": "https://github.com/google/adk-python/releases/tag/v2.14.0",
-      "event_date": "2026-11-07",
-      "date_seen": "2026-11-08"
-    },
-    {
-      "key": "github.com/crewaiinc/crewai",
-      "canonical_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.37",
-      "event_date": "2026-11-07",
-      "date_seen": "2026-11-08"
-    },
-    {
-      "key": "github.com/vercel/ai",
-      "canonical_url": "https://github.com/vercel/ai/releases/tag/ai%407.0.165",
-      "event_date": "2026-11-07",
-      "date_seen": "2026-11-08"
-    },
     {
       "key": "github.com/anthropics/claude-quickstarts",
       "canonical_url": "https://github.com/anthropics/claude-quickstarts",
@@ -1683,6 +1653,54 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/nvidia_skillevaluator",
       "event_date": "2026-12-08",
       "date_seen": "2026-12-08"
+    },
+    {
+      "key": "github.com/luce-org/lucebox",
+      "canonical_url": "https://github.com/luce-org/lucebox",
+      "event_date": "2026-12-08",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "github.com/asg017/dbshare.town",
+      "canonical_url": "https://github.com/asg017/dbshare.town",
+      "event_date": "2026-12-08",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "github.com/erkamyaman/sleepytoken",
+      "canonical_url": "https://github.com/erkamyaman/sleepytoken",
+      "event_date": "2026-12-08",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "github.com/vllm-project/vllm",
+      "canonical_url": "https://github.com/vllm-project/vllm",
+      "event_date": "2026-12-08",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "github.com/googleapis/python-genai",
+      "canonical_url": "https://github.com/googleapis/python-genai",
+      "event_date": "2026-12-08",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/sst_opencode",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/sst_opencode",
+      "event_date": "2026-12-09",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/ml-explore_mlx",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/ml-explore_mlx",
+      "event_date": "2026-12-09",
+      "date_seen": "2026-12-09"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/katanemo_plano",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/katanemo_plano",
+      "event_date": "2026-12-09",
+      "date_seen": "2026-12-09"
     }
   ]
 }
