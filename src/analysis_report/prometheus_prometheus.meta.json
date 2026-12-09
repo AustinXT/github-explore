@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：68K star、14 年：Prometheus 把账单写进代码",
+  "digest": "Prometheus 用「单节点自治 + 主动不做分布式」定义了全行业的监控数据标准，把长期存储、多租户、高基数三个最难的活儿全部推给生态层，长成监控领域唯一的事实标准。14 年不退休，代码里连「不做什么、能省多少」都记着账。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}

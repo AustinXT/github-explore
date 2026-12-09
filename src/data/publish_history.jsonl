@@ -437,3 +437,4 @@
 {"recorded_at": "2026-12-06T03:13:46.481861+00:00", "slug": "voltagent_awesome-design-md", "title": null, "state": "published", "published_at": "2026-12-06", "reason": "自动生成", "ci_run_id": "47600377182"}
 {"recorded_at": "2026-12-07T11:12:10.253423+00:00", "slug": "bitcoin_bitcoin", "title": null, "state": "published", "published_at": "2026-12-07", "reason": "自动生成", "ci_run_id": "47803011087"}
 {"recorded_at": "2026-12-08T23:04:11.277356+00:00", "slug": "jackwener_opencli", "title": null, "state": "published", "published_at": "2026-12-08", "reason": "自动生成", "ci_run_id": "48180047054"}
+{"recorded_at": "2026-12-09T23:18:18.204681+00:00", "slug": "prometheus_prometheus", "title": null, "state": "published", "published_at": "2026-12-09", "reason": "自动生成", "ci_run_id": "48425184739"}
