@@ -2223,6 +2223,8 @@ entries:
   - security
   prometheus_alertmanager:
   - uncategorized
+  prometheus_prometheus:
+  - uncategorized
   promptfoo_promptfoo:
   - workflow-automation
   - security
