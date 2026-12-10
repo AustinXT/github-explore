@@ -1,51 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-09",
+    "last_run": "2026-12-10",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/anthropics/claude-quickstarts",
-      "canonical_url": "https://github.com/anthropics/claude-quickstarts",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/google-deepmind/mujoco",
-      "canonical_url": "https://github.com/google-deepmind/mujoco",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/ultralytics/ultralytics",
-      "canonical_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.208",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/docling-project/docling",
-      "canonical_url": "https://github.com/docling-project/docling/releases/tag/v2.149.0",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/emcie-co/parlant",
-      "canonical_url": "https://github.com/emcie-co/parlant/releases/tag/v4.0.4",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/vitali87/code-graph-rag",
-      "canonical_url": "https://github.com/vitali87/code-graph-rag/releases/tag/v0.6.0",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
-    {
-      "key": "github.com/kraxen72/genanki-web",
-      "canonical_url": "https://github.com/KraXen72/genanki-web",
-      "event_date": "2026-11-08",
-      "date_seen": "2026-11-09"
-    },
     {
       "key": "github.com/garrytan/gbrain",
       "canonical_url": "https://github.com/garrytan/gbrain",
@@ -1701,6 +1659,84 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/katanemo_plano",
       "event_date": "2026-12-09",
       "date_seen": "2026-12-09"
+    },
+    {
+      "key": "github.com/hindsightai/hindsight",
+      "canonical_url": "https://github.com/hindsightai/hindsight",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/mksglu/context-mode",
+      "canonical_url": "https://github.com/mksglu/context-mode",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/purpledoubled/locally-uncensored",
+      "canonical_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/langbot-app/langbot",
+      "canonical_url": "https://github.com/langbot-app/LangBot",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/ethanplusai/sellbird",
+      "canonical_url": "https://github.com/ethanplusai/sellbird",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/xiaomingx/ai-money-maker-handbook",
+      "canonical_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/tencent-hunyuan/hy3",
+      "canonical_url": "https://github.com/tencent-hunyuan/hy3",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/cglab-public/warpgrid",
+      "canonical_url": "https://github.com/cglab-public/warpgrid",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/joyzhang14-14/stblarge",
+      "canonical_url": "https://github.com/joyzhang14-14/stblarge",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/exo-explore_exo",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/exo-explore_exo",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/memvid_memvid",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/memvid_memvid",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/jarrodwatts_claude-hud",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/jarrodwatts_claude-hud",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/agentscope-ai_agentscope",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/agentscope-ai_agentscope",
+      "event_date": "2026-12-10",
+      "date_seen": "2026-12-10"
     }
   ]
 }
