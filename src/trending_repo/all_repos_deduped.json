@@ -110,6 +110,16 @@
     "trending_days": 32
   },
   {
+    "name": "NousResearch/hermes-agent",
+    "url": "https://github.com/nousresearch/hermes-agent",
+    "language": "Python",
+    "stars": 270337,
+    "forks": 61760,
+    "description": "The agent that grows with you",
+    "last_seen": "2026-12-11",
+    "trending_days": 32
+  },
+  {
     "name": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "language": "TypeScript",
@@ -127,16 +137,6 @@
     "forks": 26235,
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
     "last_seen": "2026-10-20",
-    "trending_days": 31
-  },
-  {
-    "name": "NousResearch/hermes-agent",
-    "url": "https://github.com/nousresearch/hermes-agent",
-    "language": "Python",
-    "stars": 242296,
-    "forks": 49804,
-    "description": "The agent that grows with you",
-    "last_seen": "2026-09-06",
     "trending_days": 31
   },
   {
@@ -590,6 +590,16 @@
     "trending_days": 16
   },
   {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 35941,
+    "forks": 2454,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-11",
+    "trending_days": 16
+  },
+  {
     "name": "moeru-ai/airi",
     "url": "https://github.com/moeru-ai/airi",
     "language": "TypeScript",
@@ -617,16 +627,6 @@
     "forks": 449,
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "last_seen": "2026-06-06",
-    "trending_days": 15
-  },
-  {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 35407,
-    "forks": 2440,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-10",
     "trending_days": 15
   },
   {
@@ -1300,6 +1300,16 @@
     "trending_days": 10
   },
   {
+    "name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "language": "TypeScript",
+    "stars": 92404,
+    "forks": 14490,
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "last_seen": "2026-12-11",
+    "trending_days": 10
+  },
+  {
     "name": "lyogavin/airllm",
     "url": "https://github.com/lyogavin/airllm",
     "language": "JupyterNotebook",
@@ -1540,16 +1550,6 @@
     "trending_days": 9
   },
   {
-    "name": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "language": "TypeScript",
-    "stars": 72747,
-    "forks": 10912,
-    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
-    "last_seen": "2026-07-24",
-    "trending_days": 9
-  },
-  {
     "name": "LadybirdBrowser/ladybird",
     "url": "https://github.com/ladybirdbrowser/ladybird",
     "language": "C++",
@@ -1777,6 +1777,16 @@
     "forks": 4579,
     "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
     "last_seen": "2026-11-03",
+    "trending_days": 8
+  },
+  {
+    "name": "elastic/elasticsearch",
+    "url": "https://github.com/elastic/elasticsearch",
+    "language": "Java",
+    "stars": 79450,
+    "forks": 26239,
+    "description": "Free and Open Source, Distributed, RESTful Search Engine",
+    "last_seen": "2026-12-11",
     "trending_days": 8
   },
   {
@@ -2050,16 +2060,6 @@
     "trending_days": 7
   },
   {
-    "name": "elastic/elasticsearch",
-    "url": "https://github.com/elastic/elasticsearch",
-    "language": "Java",
-    "stars": 79231,
-    "forks": 26186,
-    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-    "last_seen": "2026-12-10",
-    "trending_days": 7
-  },
-  {
     "name": "Fincept-Corporation/FinceptTerminal",
     "url": "https://github.com/fincept-corporation/finceptterminal",
     "language": "Python",
@@ -2157,6 +2157,16 @@
     "forks": 1929,
     "description": "An evolving how-to guide for securing a Linux server.",
     "last_seen": "2026-07-09",
+    "trending_days": 7
+  },
+  {
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "language": "Rust",
+    "stars": 16705,
+    "forks": 1416,
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "last_seen": "2026-12-11",
     "trending_days": 7
   },
   {
@@ -2797,16 +2807,6 @@
     "forks": 15599,
     "description": "🤯 LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring, scheduling, and reporting on your entire AI team.",
     "last_seen": "2026-07-16",
-    "trending_days": 6
-  },
-  {
-    "name": "magnitudedev/magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "language": "Rust",
-    "stars": 14855,
-    "forks": 1248,
-    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "last_seen": "2026-12-10",
     "trending_days": 6
   },
   {
@@ -8190,6 +8190,16 @@
     "trending_days": 2
   },
   {
+    "name": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "language": "Python",
+    "stars": 69803,
+    "forks": 8469,
+    "description": "Hindsight: Agent Memory That Learns",
+    "last_seen": "2026-12-11",
+    "trending_days": 2
+  },
+  {
     "name": "HKUDS/VideoRAG",
     "url": "https://github.com/hkuds/videorag",
     "language": "Python",
@@ -8547,6 +8557,16 @@
     "forks": 1579,
     "description": "None",
     "last_seen": "2026-09-16",
+    "trending_days": 2
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/langbot",
+    "language": "Python",
+    "stars": 22082,
+    "forks": 2083,
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "last_seen": "2026-12-11",
     "trending_days": 2
   },
   {
@@ -9390,6 +9410,16 @@
     "trending_days": 2
   },
   {
+    "name": "PurpleDoubleD/locally-uncensored",
+    "url": "https://github.com/purpledoubled/locally-uncensored",
+    "language": "TypeScript",
+    "stars": 7543,
+    "forks": 1076,
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "last_seen": "2026-12-11",
+    "trending_days": 2
+  },
+  {
     "name": "pydantic/monty",
     "url": "https://github.com/pydantic/monty",
     "language": "Rust",
@@ -10027,6 +10057,16 @@
     "forks": 8471,
     "description": "Grok open release",
     "last_seen": "2026-01-23",
+    "trending_days": 2
+  },
+  {
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "url": "https://github.com/xiaomingx/ai-money-maker-handbook",
+    "language": "CSS",
+    "stars": 11279,
+    "forks": 1048,
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "last_seen": "2026-12-11",
     "trending_days": 2
   },
   {
@@ -11390,6 +11430,16 @@
     "trending_days": 1
   },
   {
+    "name": "forcedotcom/sf-skills",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "language": "Python",
+    "stars": 1387,
+    "forks": 472,
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "last_seen": "2026-12-11",
+    "trending_days": 1
+  },
+  {
     "name": "ForrestKnight/open-source-cs",
     "url": "https://github.com/forrestknight/open-source-cs",
     "language": "Unknown",
@@ -11870,16 +11920,6 @@
     "trending_days": 1
   },
   {
-    "name": "hindsightai/hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "language": "Python",
-    "stars": 68377,
-    "forks": 8221,
-    "description": "Hindsight: Agent Memory That Learns",
-    "last_seen": "2026-12-10",
-    "trending_days": 1
-  },
-  {
     "name": "hiyouga/LLaMA-Factory",
     "url": "https://github.com/hiyouga/llama-factory",
     "language": "Python",
@@ -12327,16 +12367,6 @@
     "forks": 1879,
     "description": "Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨",
     "last_seen": "2026-01-02",
-    "trending_days": 1
-  },
-  {
-    "name": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/langbot",
-    "language": "Python",
-    "stars": 20640,
-    "forks": 1943,
-    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-    "last_seen": "2026-12-10",
     "trending_days": 1
   },
   {
@@ -12797,6 +12827,16 @@
     "forks": 462,
     "description": "b站会员购购票辅助工具",
     "last_seen": "2026-06-21",
+    "trending_days": 1
+  },
+  {
+    "name": "MiniMax-AI/minimax-code",
+    "url": "https://github.com/minimax-ai/minimax-code",
+    "language": "TypeScript",
+    "stars": 3074,
+    "forks": 414,
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "last_seen": "2026-12-11",
     "trending_days": 1
   },
   {
@@ -13487,16 +13527,6 @@
     "forks": 94,
     "description": "A lightweight tool for deploying and managing containerised applications across a network of Docker hosts. Bridging the gap between Docker and Kubernetes ✨",
     "last_seen": "2025-12-06",
-    "trending_days": 1
-  },
-  {
-    "name": "PurpleDoubleD/locally-uncensored",
-    "url": "https://github.com/purpledoubled/locally-uncensored",
-    "language": "TypeScript",
-    "stars": 6359,
-    "forks": 950,
-    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "last_seen": "2026-12-10",
     "trending_days": 1
   },
   {
@@ -14480,16 +14510,6 @@
     "trending_days": 1
   },
   {
-    "name": "XiaomingX/ai-money-maker-handbook",
-    "url": "https://github.com/xiaomingx/ai-money-maker-handbook",
-    "language": "CSS",
-    "stars": 9736,
-    "forks": 903,
-    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-    "last_seen": "2026-12-10",
-    "trending_days": 1
-  },
-  {
     "name": "xtekky/gpt4free",
     "url": "https://github.com/xtekky/gpt4free",
     "language": "Python",
@@ -14567,6 +14587,16 @@
     "forks": 1053,
     "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
     "last_seen": "2025-10-06",
+    "trending_days": 1
+  },
+  {
+    "name": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "language": "Rust",
+    "stars": 4736,
+    "forks": 161,
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "last_seen": "2026-12-11",
     "trending_days": 1
   },
   {
