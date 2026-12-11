@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：30K star、11 年：模板层被骂了十年，Helm 为何仍无人能替",
+  "digest": "Helm 用「砍掉 Tiller」的减法同时占住 K8s 的分发层与状态层：模板层被骂了十年，但 Argo CD 只渲染不产生 release、Flux 不做打包——没人同时吃这两层，30K star、11 年无人能替。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
