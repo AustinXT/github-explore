@@ -1,75 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/garrytan/gbrain",
-      "canonical_url": "https://github.com/garrytan/gbrain",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/zhulinsen/daily_stock_analysis",
-      "canonical_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/homeassistant-ai/ha-mcp",
-      "canonical_url": "https://github.com/homeassistant-ai/ha-mcp",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/fission-ai/openspec",
-      "canonical_url": "https://github.com/Fission-AI/OpenSpec",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/earendil-works/pi",
-      "canonical_url": "https://github.com/earendil-works/pi",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/anthropics/sandbox-runtime",
-      "canonical_url": "https://github.com/anthropics/sandbox-runtime",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/volcengine/openviking",
-      "canonical_url": "https://github.com/volcengine/OpenViking",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/microsoft/playwright-mcp",
-      "canonical_url": "https://github.com/microsoft/playwright-mcp",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/virattt/ai-hedge-fund",
-      "canonical_url": "https://github.com/virattt/ai-hedge-fund",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/rohitg00/ai-engineering-from-scratch",
-      "canonical_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
-    {
-      "key": "github.com/0sec-labs/0",
-      "canonical_url": "https://github.com/0sec-labs/0",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-10"
-    },
     {
       "key": "github.com/googlechrome/modern-web-guidance",
       "canonical_url": "https://github.com/GoogleChrome/modern-web-guidance",
@@ -1737,6 +1671,66 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/agentscope-ai_agentscope",
       "event_date": "2026-12-10",
       "date_seen": "2026-12-10"
+    },
+    {
+      "key": "github.com/forcedotcom/sf-skills",
+      "canonical_url": "https://github.com/forcedotcom/sf-skills",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "github.com/koala73/worldmonitor",
+      "canonical_url": "https://github.com/koala73/worldmonitor",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "github.com/minimax-ai/minimax-code",
+      "canonical_url": "https://github.com/MiniMax-AI/minimax-code",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "github.com/facebookresearch/universal-brain",
+      "canonical_url": "https://github.com/facebookresearch/universal-brain",
+      "event_date": "2026-12-09",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "github.com/sakanaai/autosim",
+      "canonical_url": "https://github.com/SakanaAI/AutoSim",
+      "event_date": "2026-12-09",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "github.com/hkuds/game-anything",
+      "canonical_url": "https://github.com/HKUDS/Game-Anything",
+      "event_date": "2026-12-06",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/anthropics_skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/anthropics_skills",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/android_skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/android_skills",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/agentskills_agentskills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/agentskills_agentskills",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/vercel-labs_skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/vercel-labs_skills",
+      "event_date": "2026-12-11",
+      "date_seen": "2026-12-11"
     }
   ]
 }
