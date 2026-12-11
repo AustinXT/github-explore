@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：OpenWorker 4 个月 23K 星：越权防线写进代码",
+  "digest": "吴恩达带队的 OpenWorker 不是又一个 agent 框架，而是治理密度远高于功能密度的 AI 员工操作系统：约 5900 行权限代码把「AI 干活需要谁点头」写进确定性代码。本文拆解自我保护硬底线、单向授权裁判与双列安全期望。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}

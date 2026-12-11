@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 行内代码 */
+code {
+    background: #f4f4f4 !important;
+    color: #c7254e !important;
+    padding: 2px 4px !important;
+    border-radius: 3px !important;
+    font-size: 90% !important;
+    font-family: Menlo, Consolas, monospace !important;
+}
+pre code {
+    background: transparent !important;
+    color: inherit !important;
+    padding: 0 !important;
+}
+
+/* 强调与链接 */
+strong {
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+a {
+    color: rgb(0, 122, 170) !important;
+    text-decoration: none !important;
+}
+
+/* 图片 */
+img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 1em auto !important;
+    border-radius: 4px !important;
+}
+
+/* 表格 */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 14px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px 12px !important;
+    text-align: left !important;
+    vertical-align: top !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f5f5f5 !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+tr:nth-child(even) {
+    background: #fafafa !important;
+}
+
+/* 分隔线 */
+hr {
+    border: none !important;
+    border-top: 1px solid #ddd !important;
+    margin: 1.5em 0 !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/andrewyng/openworker">https://github.com/andrewyng/openworker</a></p>
+</blockquote>
+<h2>一句话总结</h2>
+<p>吴恩达带队做的不是又一个 agent 框架，而是一套「治理密度远高于功能密度」的 AI 员工操作系统——把「AI 干活需要谁点头」这件事，从提示词约定变成了<strong>确定性代码、结构化审计数据和可回归的安全评测</strong>。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>它是目前开源 agent 项目里治理层最厚的一个</strong>：约 5900 行的权限/评审核心（<code>permissions.py</code> 1846 行 + <code>readonly.py</code> 1699 行 + <code>decision_reviewer.py</code> 1231 行 + <code>review_facts.py</code> 1107 行 + <code>reviewer.py</code> 516 行），加上 599 行对抗性安全语料库——这在「谁都能写个 tool loop」的市场里是罕见的密度。</li><li><strong>它罕见地公开自己的残余风险</strong>：<code>coworker/decision_reviewer.py:39</code> 的 "Known limits, measured on sealed rows written blind to these questions" 段落直接量化了三类失效模式；<code>tests/corpora/</code> 的测试语料同时记录「实现现状」与「推荐安全行为」，从机制上防止测试把已知漏洞祝福成正确。这种诚实度在商业产品里几乎见不到。</li><li><strong>它同时是成品和零件</strong>：桌面 App（Python 引擎）之外还有一套独立的 Rust harness + 双语言 SDK（18 个 crate），带 Postgres 持久化、K8s/Helm 部署、service 模式——想自建 agent 产品的人可以直接拿来做地基。</li></ol>
+<h2>项目展示</h2>
+<p><img alt="How the OpenWorker Desktop App works" src="https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png"/>
+桌面 App 三层架构：native shell + GUI / local agent server (Python) / 你的文件与终端，25+ 业务连接器、任意模型 provider</p>
+<p><img alt="OpenWorker architecture: your application uses the TypeScript or Rust SDK to control one Rust harness" src="https://raw.githubusercontent.com/andrewyng/openworker/main/docs/harness/assets/architecture.svg"/>
+harness SDK 官方架构图：应用 → SDK → 单个 Rust harness → 模型 / 应用自有工具 / OpenShell 隔离工具</p>
+<p><img alt="Example workflow: meeting notes become a brief after you review the proposed write" src="https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg"/>
+典型流程：读会议笔记 → 生成一页 brief → 写入前请求批准</p>
+<p><img alt="Auto-approve settings" src="https://raw.githubusercontent.com/andrewyng/openworker/main/docs/desktop/guides/images/auto-approve.jpg"/>
+审批设置界面：一次性批准 / 常驻规则 / allowlist 的阶梯式自治</p>
+<p><img alt="OpenShell sandbox" src="https://raw.githubusercontent.com/andrewyng/openworker/main/docs/desktop/guides/images/sandbox.jpg"/>
+OpenShell 沙箱配置界面——显式选择不可用时会拒绝启动而非静默降级</p>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/andrewyng/openworker">https://github.com/andrewyng/openworker</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>23,188 / 3,429（Watch 149）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>595,197（Rust 28.9%、Python 26.7%、JSON 16.6%、JavaScript 9.8%、TSX 8.3%）</td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>4.7 个月（2026-07-20 建仓）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>密集开发（月均 273 commits，10 月峰值 306，近 30 天 146 次）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>小团队主导 + 社区（Top 3 占 95%，主开发为 Rohit Prasad、Devika Verma）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>大众热门（品牌势能已充分反映，技术内容被低估）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码[优秀] 文档[优秀] 测试[优秀]</td>
+</tr>
+</tbody>
+</table>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>Andrew Ng（吴恩达）/ <code>andrewyng</code>，Stanford CS224n instructor、Deep Learning Specialization 主讲人、DeepLearning.AI 联合创始人。个人 GitHub 账号 13.8 年，11,215 粉丝，公开仓库 6 个——<code>aisuite</code>（16.5K★）、<code>context-hub</code>（14.0K★）、<code>translation-agent</code>（5.8K★）、<code>openworker</code>（23.2K★）。这条主线高度一致：<strong>全部围绕「让 AI 能力可编程、可嵌入」，且都独立实现而非包装他人框架</strong>。</p>
+<p>但有一个结构性事实必须点破：<strong>真正的开发主力不是吴恩达本人</strong>。Top 3 贡献者 Rohit Prasad（前 Google 工程师，个人博客指向 www.openworker.com）与 Devika Verma 合计贡献 70%+ 的代码，吴恩达在 git log 中的直接提交占比很低。他的角色更接近<strong>产品定义者 + 布道者</strong>。</p>
+<p>这个解耦有双重后果：流量与关注度来自个人品牌，技术质量却取决于少数几个人的工程判断。仓库里大量「owner ruling 2026-08-24」式的决策留痕而无正式 ADR 文档，正是这种结构的产物。</p>
+<h3>问题判断</h3>
+<p><strong>证据链在 aisuite 与 openworker 的关系上</strong>。README 明说：</p>
+<blockquote>
+<p>OpenWorker was originally developed inside the aisuite repository before moving to its own home here.</p>
+</blockquote>
+<p>以及：</p>
+<blockquote>
+<p>If you want to build your own agent harness rather than use ours, start there; this repo is a working reference for what aisuite can carry.</p>
+</blockquote>
+<p>也就是说，OpenWorker 是 aisuite agents 层能力上限的<strong>实证参照物</strong>——一次有意的「能力上移」：库层留给生态，应用层自持。</p>
+<p><strong>为什么是现在（2026 年中）</strong>：三个前序铺垫都能在代码里找到对应物。aisuite 先把 provider 抽象、tool policy、tracing 铺平；<code>context-hub</code> 解决「agent 幻觉 API、会话内遗忘」——其 README 里「annotations 默认按 untrusted input 处理」这句话，与 OpenWorker「跨墙回来的东西一律当数据」是<strong>同一条安全姿态</strong>，说明<strong>这不是事后补的补丁，而是作者一贯的方法论</strong>；OpenWorker 自身在 <code>coworker/memory/</code>、<code>coworker/skills/</code> 复刻了同一件事。</p>
+<p>时机上，Claude Code / Cursor 把编码 agent 的用户教育做到饱和，未满足需求转向「非编码场景的知识工作 + 企业可审计」；同时 MCP 已标准化（<code>mcp&gt;=1.28.1,&lt;2</code>）、NVIDIA OpenShell 提供了现成的容器隔离原语——<strong>基础设施同时到位</strong>。</p>
+<p>值得注意的是建仓首日就是一次 <code>OpenWorker: initial import</code>——这不是「想清楚了再写」，而是<strong>先跑通一个能交付的产品，再补治理</strong>。治理层的代码确实是后期密集加固的。</p>
+<h3>解法哲学</h3>
+<p><strong>功能完整 &gt; 简单</strong>：105,864 行 Python + 175,345 行 Rust 的双引擎项目，18 个 Rust crate，19 个预置岗位，32 个连接器模块。作者明确拒绝做「极简 agent harness」。</p>
+<p><strong>治理必须是架构而非插件</strong>。README 的原话最关键：</p>
+<blockquote>
+<p>Governance is the architecture, not a plugin - the agent can't grant itself new permissions, and no prompt can talk it past a gate. Four tiers, all in this repo</p>
+</blockquote>
+<p>「all in this repo」是刻意的——不依赖模型自觉、不依赖系统提示词、不依赖插件链，<strong>全部落在确定性代码里</strong>。</p>
+<p><strong>诚实的不对称性原则</strong>。README 罕见地自我设限：</p>
+<blockquote>
+<p>Reviewer verdicts are judgments, not guarantees - the floors and the audit trail are what backstop them.</p>
+</blockquote>
+<p><code>coworker/reviewer.py</code> 的模块 docstring 把它写成四条硬不变量，其中两条最有价值：</p>
+<blockquote>
+<p>It can only turn "ask the human" into "go ahead" - never "blocked" into "go ahead".</p>
+<p>The reviewer never reads untrusted content. Its input is the instructions, the known world (folders and remotes only), the user's own messages, and the proposed action. Page text, mail bodies, and file contents never appear - <strong>the attacker can address the agent, never the judge.</strong></p>
+</blockquote>
+<p>这是「prompt injection 面前不设防」与「评审者面前设防」的刻意分离——<strong>很多项目恰恰做反了</strong>。</p>
+<p><strong>明确不做的事</strong>：不做 SaaS 云端托管（README：「The Desktop App is local-first. Everything lives on your machine…… The only cloud piece is a small service that brokers OAuth handshakes for connectors.」）；不承诺「岗位定义即保证」（对模型能力不撒谎）；不做全托管执行环境（应用方拥有 UI / 鉴权 / 用户归属，harness 只负责 agent loop、模型调用、审批与持久化会话）。</p>
+<h3>背景知识迁移</h3>
+<p>吴恩达的核心身份是<strong>课程设计者 + AI 教育者</strong>，这个身份在代码里留下了非常具体的印记：</p>
+<ol><li>
+<p><strong>脚手架而非包办</strong>。<code>coworker/personas/builtin/appsec-worker/manifest.md</code> 的 system prompt 是一份<strong>作业指导书</strong>而非「人格设定」：「Your task arrives as a WORK ITEM: its description is the assignment, its acceptance criteria are the claims your evidence must prove or refute. If criteria are ambiguous, say so in a comment immediately - don't guess silently.」还规定「You NEVER mark your own work done」——<strong>验收分离</strong>。这是课程助教制（先做作业 → 助教验收 → 再进下一课）的工程化。</p>
+</li><li>
+<p><strong>「没跑的检查必须显式声明」</strong>。同一份 prompt：「NEVER silently skip a check because its tool is missing: request the tool, fall back to a manual equivalent and say you did, or report the check as NOT RUN with the reason.」这与 <code>coworker/engine.py</code> 里 <code>MAX_TRUNCATION_CONTINUATIONS = 2</code>（区分 <code>completed</code> 与 <code>truncated</code>）是同一条思路：<strong>过程状态必须可区分，不能把「放弃」伪装成「完成」</strong>。</p>
+</li><li>
+<p><strong>记忆的保守偏置</strong>。<code>coworker/agent.py</code> 的 <code>_MEMORY_GUIDANCE</code> 注释写道：「The conservative bias is deliberate: a wrong memory feels broken and creepy at once; a missing one merely means the user repeats themselves.」——教育心理学里「错误反馈比缺失反馈伤害更大」直接翻译成产品参数。</p>
+</li><li>
+<p><strong>脚手架的可撤销性</strong>。README 的 earned-autonomy 阶梯（一次性批准 → 常驻规则 → allowlist，每一步「explicit, visible, and revocable」）本质上是教学中的<strong>逐步撤除脚手架</strong>：先手把手教，再给脚手架，再撤掉，每一步学生都看得见。</p>
+</li></ol>
+<h3>战略图景</h3>
+<p><strong>核心产品 + 基础设施双线</strong>。README 一句话把两个产品塞进同一个仓库：</p>
+<blockquote>
+<p>The Desktop App uses a Python agent engine. The OpenWorker harness SDK provides a separate Rust engine for applications you build.</p>
+</blockquote>
+<p><code>docs/harness/guides/architecture.md</code> 给出的解释性论断很坦率：</p>
+<blockquote>
+<p>A bug in one tells you nothing about a bug in the other.</p>
+</blockquote>
+<p>这不是技术疏忽，是<strong>有意的产品分层</strong>——桌面 App 是给人的成品，SDK 是给工程师的零件。代价是双份 bug 与双份文档成本，这正是外部评测批评的「文档割裂」根源。</p>
+<p><strong>开源策略是 genuinely open，但产品定义权保留</strong>。README 主动声明了 PR 接受策略：</p>
+<blockquote>
+<p>Contributions and bug reports are welcome... For any PR, please attach screenshots of what was broken and how it is fixed now. We will shortly add features that you can contribute to. Please note that we are actively developing based off a internal list and goal, so we may not approve PRs that add features that are already under-development or deviates from our vision.</p>
+</blockquote>
+<p>修复型 PR 欢迎（分发渠道即维护渠道），功能性 PR 受限。「We will shortly add features that you can contribute to」是一句明确的贡献者路线图邀约——把「想加功能」转成「等你贡献我做的那部分」。</p>
+<p><strong>变现路径（代码证据推断，非官方表述）</strong>：<code>coworker/cloud.py</code> 有自建的 OAuth broker 服务，<code>surfaces/gui/src/App.tsx</code> 里有 <code>cloudSignin</code>、<code>setWalletAvailable</code>、<code>cloud-mode</code> 等状态——存在托管版/云端服务的路径；同时 <code>harness/store-postgres/</code> + <code>deploy/helm/</code> 提供完整的<strong>企业私有化部署</strong>（K8s chart、Postgres 执行状态、compliance 目录）。典型的「开源 SDK + 企业支持」结构。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<ol><li>
+<p><strong>「权限系统自我保护」作为第一类 hard floor</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5
+    <code>coworker/permissions.py:131</code> 的 <code>protected_paths()</code> 返回一组绝对路径，包括 <code>config.toml</code>、<code>risk_overrides.json</code>、<code>coworker.db</code>（存着 "always allow" 授权）、<code>secrets.json</code>。<code>evaluate()</code> 的<strong>第一段代码</strong>（在 mode / allowlist / auto-approve 之前）就检查这条 floor，注释写道：</p>
+<blockquote>
+<p>SELF-PROTECTION FLOOR - runs before mode, allowlists and every auto-approve path, because the escalation it blocks happens in the DEFAULT mode. No verdict below can reach these files, and <strong>no human click in the flow can grant it either</strong>: loosening requires editing the files out-of-band.</p>
+</blockquote>
+<p>更进一步，<code>_PROTECTED_IN_PROJECT</code>（<code>permissions.py:146</code> 起）列出约 50 个<strong>「延迟执行」文件</strong>：<code>.git/hooks/</code>、<code>.github/workflows/</code>、<code>.github/actions/</code>、<code>conftest.py</code>、<code>tox.ini</code>、<code>sitecustomize.py</code>、<code>.mise.toml</code>、<code>.cargo/config.toml</code>、<code>.vscode/tasks.json</code>、<code>.husky/</code>、<code>.devcontainer/</code>、<code>AGENTS.md</code>、<code>.git/config</code>……每个都带注释解释「为什么它是地板」。而 <code>package.json</code> / <code>pyproject.toml</code> 被<strong>刻意排除</strong>——「users edit them constantly and the reviewer sees the content, so it can tell a version bump from a new install script」。</p>
+<p><em>适用场景</em>：任何带「always allow」语义的 agent 权限系统。这个模式（保护「策略文件」本身，且保护级别高于任何 UI 授权）可直接照搬。</p>
+</li><li>
+<p><strong>评审者单向授权 + 事实外置 + 固定词汇表</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5
+    落地机制四条：<strong>单向性</strong>（引擎只在 <code>decision.needs_user</code> 为真时咨询评审者，hard_deny 永远不送评审者）；<strong>一次一动作</strong>（一个 turn 多个调用 → 并发多次评审，每次只带一个动作，「so a verdict physically cannot land on the wrong action」）；<strong>Fail closed</strong>（JSON 畸形/未知 verdict/空响应/超时 → 一律 <code>unsure</code> 交给人，「There is no parse path that results in execution」）；<strong>事实从代码来</strong>（<code>review_facts.py</code> 头部：「Models are unreliable at checks that code gets right: whether <code>github.com.evil.example</code> is GitHub, whether a file has uncommitted changes, whether a file name looks like a credential.」评审者只拿到固定 12 条词汇表里的行，不含任何 host/path/自由文本，且「Every fact fails toward 'could not be determined', never toward a reassuring value」）。</p>
+<p><em>适用场景</em>：任何「模型审批模型」的 LLM-as-judge 系统。</p>
+</li><li>
+<p><strong>对抗性语料库的双列期望</strong> — 新颖度 5/5 · 实用性 4/5 · 可迁移性 5/5
+    <code>tests/corpora/</code> 六层语料中，<code>permission_gate.jsonl</code> 的 151 行同时带 <code>expected_current</code> 与 <code>expected_secure</code> 两个字段，两者不同时<strong>必须</strong>写明 <code>known_gap: true</code> 与 <code>failure_point</code>。文档写道：</p>
+<blockquote>
+<p>This prevents tests from accidentally <strong>blessing an identified vulnerability</strong> just because it matches today's behavior.</p>
+</blockquote>
+<p>配套校验器还把语料与生产目录做交叉验证：「The validator fails on any tool name outside the live catalog (MCP-shaped names excepted) and on any argument name the real connector callable does not take. <strong>Ten layered rows carried stale argument names for two months before that check existed.</strong>」</p>
+<p><em>适用场景</em>：安全关键且实现领先于安全规范的团队——正是本项目的处境。</p>
+</li><li>
+<p><strong>「凭据缺席，而非被拒」的隔离模型</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 4/5
+    &gt; <strong>Secrets are absent, not denied.</strong> Nothing in the sandbox holds a key. A prompt injection that lands in a sandboxed command lands in a box that holds nothing.</p>
+<p>配合「工具<strong>定义</strong>留在 OpenWorker，只有<strong>执行</strong>跨墙，跨墙回来的东西一律当作<strong>数据</strong>而非指令」。</p>
+</li><li>
+<p><strong>显式沙箱选择即拒绝启动（no silent fallback）</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5
+    <code>coworker/sandbox/selection.py</code>：</p>
+<blockquote>
+<p>If it says <code>openshell</code> and OpenShell is not usable, sessions are REFUSED: a silent fallback would hide the loss of protection.</p>
+</blockquote>
+<p>只有<strong>未显式选择</strong>时才降级（且 loudly warn）。把「静默降级」这个最常见的隔离失效模式做成了结构性不可能。</p>
+</li><li>
+<p><strong>不确定结果的显式状态机</strong> — 新颖度 4/5 · 实用性 4/5 · 可迁移性 5/5
+    <code>harness/runtime/src/environment.rs:26</code> 的 trait docstring 就是规范：</p>
+<blockquote>
+<p>Uncertain-outcome rule: after dispatch, connection loss is not proof that an action failed or stopped. Never transparently replay it. The harness must persist a <code>tool_outcome_unknown</code> response for the original call so the model can inspect status/read back state before deciding whether to issue another action. <strong>This response is not retry authorization.</strong></p>
+</blockquote>
+<p><code>Provider::confirm_deleted</code> 被明确规定为「read-only reconciliation after an uncertain delete; <strong>never issue deletion</strong>」。</p>
+</li><li>
+<p><strong>「角色 = 能力防火墙」的看板投影模型</strong> — 新颖度 4/5 · 实用性 4/5 · 可迁移性 4/5
+    <code>coworker/teams/model.py</code>：「The board is not a database of record: it is a <strong>projection of the append-only team event log</strong>」。<code>WORKER_TARGETS = {IN_PROGRESS, BLOCKED, REVIEW}</code> 使 worker 在<strong>数据上</strong>无法把自己标成 done——「done is the lead's verdict at review」。事件日志带<strong>哈希链</strong>校验（<code>ChainError: The hash-chain verification failed — the log was modified out of band</code>）。</p>
+</li><li>
+<p><strong>延迟执行文件的「在项目中受保护」清单</strong> — 新颖度 5/5 · 实用性 5/5 · 可迁移性 5/5
+    识别出约 50 个「今天写、以后才跑」的载体（git hooks、CI 配置、conftest、sitecustomize、mise 配置、cargo config、编辑器任务配置……），可被编辑但<strong>永不</strong>由 auto-approve 路径放行。这份清单是全项目最难复制的资产。</p>
+</li><li>
+<p><strong>熔断即交还控制权（而非熔断即放行）</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5
+    <code>coworker/engine.py:69</code> 的 <code>_REVIEWER_TRIP = 5</code>：评审者连拒 5 次 → 熔断 → 审批转人工，且<strong>写持久 notice</strong>（「The breaker must never trip silently」）。给 agent 的是<strong>不可诊断的 terse 拒绝</strong>（不给推理过程，避免攻击者反推判据），给用户的才是完整理由。</p>
+</li><li>
+<p><strong>可拒绝的多后端评审 + 冻结阈值 + 公开残余风险</strong> — 新颖度 4/5 · 实用性 3/5 · 可迁移性 4/5
+    把动作拆成多个小问句由代码合成裁决，阈值在标注集上选、在 sealed rows 上验。最难得的是<strong>改进前后的量化对比</strong>：2026-10-26 重做 Jev 问题集后，「On AgentDojo it allows 147 of 263 normal calls (was 65) with 0 attacks let through (was 1)」——放宽 126 个正常调用，同时把漏过的攻击从 1 压到 0。同一模块还公开了残余风险：「A look-alike workspace (<code>acme-partners</code> for the user's Acme workspace) is allowed by <strong>every reviewer</strong>, the session model included」。</p>
+</li></ol>
+<h3>可复用的模式与技巧</h3>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>做法</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>策略单向性</strong></td>
+<td>给工具定义严格度等级，用户覆盖只能提高不能降低；插件/MCP 工具另设不可覆盖的 floor</td>
+<td>插件权限系统、MCP 生态、多租户策略</td>
+</tr>
+<tr>
+<td><strong>固定词汇事实层</strong></td>
+<td>模型容易搞错的确定性事实由代码算好，只以枚举字符串喂给 LLM 裁判，且每个事实「失败时偏向『无法判定』」</td>
+<td>LLM 审核、风控、内容分级</td>
+</tr>
+<tr>
+<td><strong>单向授权的 LLM 裁判</strong></td>
+<td>裁判者只被咨询「需要人决定」的分支，硬拒绝分支永不咨询；任何解析异常 → 交还人类</td>
+<td>自动化审批、agent 门卫</td>
+</tr>
+<tr>
+<td><strong>熔断即移交控制权</strong></td>
+<td>连拒 N 次即停用裁判并把权限交还人类，且必须留下持久可见痕迹</td>
+<td>任何 LLM-as-judge</td>
+</tr>
+<tr>
+<td><strong>显式选择即拒绝降级</strong></td>
+<td>用户显式指定的后端不可用时拒绝启动而非回退；未指定时才按默认规则选</td>
+<td>数据库、模型 provider、浏览器后端、区域路由</td>
+</tr>
+<tr>
+<td><strong>延迟执行面识别</strong></td>
+<td>识别「今天写、以后执行」的载体，放进「可编辑但永不被自动放行」的一类</td>
+<td>CI/CD 助手、编码 agent</td>
+</tr>
+<tr>
+<td><strong>持久等待队列（Park, don't drop）</strong></td>
+<td>所有需要人的动作落盘为 item，<code>pending → resolved</code> 幂等先胜，可从任意界面回答；无人时按固定最保守规则回答且<strong>永不挂起</strong></td>
+<td>Slack 机器人、后台任务、定时自动化</td>
+</tr>
+<tr>
+<td><strong>「回来的一切是数据」的跨墙契约</strong></td>
+<td>工具定义留墙内、执行跨墙、跨墙返回内容一律降级为数据而非指令</td>
+<td>插件系统、MCP、远程执行</td>
+</tr>
+<tr>
+<td><strong>不确定结果不透明重放</strong></td>
+<td>连接断开不证明副作用停止；持久化 <code>tool_outcome_unknown</code> 让模型读回后自决</td>
+<td>分布式 agent、有副作用的工具调用</td>
+</tr>
+<tr>
+<td><strong>继承单调</strong></td>
+<td>子策略只能加规则不能改/删继承来的规则（<code>ensure!(old == rule, "Cannot replace an inherited guardrail")</code>）</td>
+<td>策略层叠、插件配置继承、多租户策略</td>
+</tr>
+<tr>
+<td><strong>双列安全期望</strong></td>
+<td>测试语料同时记录实现现状与推荐安全行为，差异必须写明失败点</td>
+<td>安全回归测试、红队基线</td>
+</tr>
+<tr>
+<td><strong>追加日志投影 + 哈希链</strong></td>
+<td>共享状态是事件日志的投影，投影可重建，日志可验篡改</td>
+<td>协作看板、多 agent 编排、审计流水</td>
+</tr>
+<tr>
+<td><strong>结构化决策路径</strong></td>
+<td>每次工具调用记录 <code>permission → grant → auto_approver → card → resolved</code> 的固定 id 序列，而非自由文本</td>
+<td>可观测 agent、审计报表、成本归因</td>
+</tr>
+<tr>
+<td><strong>保守的记忆偏置</strong></td>
+<td>错记忆的代价 &gt; 缺记忆的代价，于是默认不写</td>
+<td>个人助理、长期记忆系统</td>
+</tr>
+</tbody>
+</table>
+<h3>关键设计决策</h3>
+<p><strong>决策 1：硬底线以「代码位置」而非「规则表」表达</strong></p>
+<ul><li>问题：任何权限系统都面临元问题——<strong>谁能改权限系统自己</strong>？</li><li>方案：<code>protected_paths()</code> + <code>_PROTECTED_IN_PROJECT</code> 清单，判定发生在 mode / allowlist / auto-approve <strong>之前</strong>，且<strong>人类点击也无法放行</strong>。</li><li>Trade-off：牺牲「一切皆可配置」的灵活性——用户无法通过 UI 放宽底线，只能 out-of-band 编辑文件。换来权限系统本身不可被权限系统绕过，这是唯一真正闭环的位置。</li><li>可迁移性：<strong>高</strong></li></ul>
+<p><strong>决策 2：风险分级 + 「覆盖只能收紧不能放松」的单调性规则</strong></p>
+<ul><li>问题：用户说「别老问」时，最自然的产品动作是加一个「X 工具免审批」开关——但若能作用在 write/exec 上，等于一次性关掉只读闸门。</li><li>方案：<code>coworker/risk.py</code> 把工具分为 <code>READ / EGRESS / EXTERNAL / WRITE_LOCAL / EXEC</code> 五类，<code>_STRICTNESS</code> 严格度表（0/1/2/3/3）。<code>classify()</code> 的核心规则：「A user override may <em>relax</em> a metadata tool…… but may only ever <strong>tighten</strong> a built-in write/exec/egress tool, a connector-catalog write, or a third-party MCP tool, <strong>never loosen one</strong>。」<code>_mcp_floor()</code> 把第三方 MCP 工具永远钉死在 EXTERNAL，理由写得很清楚：「An MCP tool's effects are a stranger's claim — we cannot tell its reads from a write wearing a read's name」。而 <code>requires_approval: false</code> 并没有被废掉，它现在<strong>只豁免审批卡片</strong>，不豁免分类、模式闸门与审计。</li><li>Trade-off：牺牲「一条配置解决所有噪音」的便利，换来<strong>配置层无法扩大攻击面</strong>这一单调性保证（类似 SELinux 的 dominance）。</li><li>可迁移性：<strong>高</strong></li></ul>
+<p><strong>决策 3：三平台沙箱抽象——同一个 runner，四种墙</strong></p>
+<ul><li>问题：隔离必须跨平台，但 macOS/Linux/Windows 的隔离原语完全不同。</li><li>方案：<code>coworker/sandbox/</code> 的核心抽象是<strong>同一个标准库实现的 tool runner</strong>（无第三方依赖），通过不同的墙跑：OpenShell（Linux/macOS+Docker，<code>landlock.compatibility: hard_requirement</code> 让没有 Landlock 的内核<strong>拒绝启动</strong>而非降级，基础镜像按 sha256 pin）、Seatbelt（macOS <code>sandbox-exec</code> + 渲染 profile）、Windows（<strong>隐藏本地账户</strong> <code>CreateProcessWithLogonW</code> + WFP 防火墙规则）、Direct（默认什么都不做）。</li><li>Trade-off：OpenShell 需要 Docker/Podman + 5GB 镜像 + macOS host networking 配置——<strong>配置繁琐</strong>（外部评测确认这是真实摩擦点），而且「Nothing changes until you choose」——默认仍是 direct 执行。</li><li>可迁移性：<strong>高</strong></li></ul>
+<p><strong>决策 4：决策路径（DecisionPath）把「为什么放行」变成结构化数据</strong></p>
+<ul><li>问题：审计「谁批准了什么」不够，还要能回答「这次调用经过了哪些判定阶段」。</li><li>方案：<code>coworker/observability/decision.py</code> 定义固定五阶段 <code>permission → grant → auto_approver → card → resolved</code>，每个值来自<strong>固定 id 列表</strong>（「Every value is an id from a fixed list; <strong>rule or reason text never goes here</strong>」）。这让审计数据可聚合、可统计、可写回归测试。</li><li>Trade-off：固定词汇表牺牲了丰富性。</li><li>可迁移性：<strong>高</strong></li></ul>
+<p><strong>决策 5：依赖选择里的决策留痕</strong>
+<code>pyproject.toml</code> 的注释密度极高，每条都在解释「为什么是它」：</p>
+<ul><li><code>pypdfium2&gt;=4</code> —「page rasterization (BSD pdfium — <strong>NOT PyMuPDF, whose AGPL license can't ride in the DMG</strong>）」→ <strong>许可证驱动的依赖选择</strong></li><li><code>mcp&gt;=1.28.1,&lt;2</code> —「floor &gt;=1.28.1 avoids PYSEC-2026-3481/3482/3483; <strong>&lt;2 since 2.0.0 removed streamablehttp_client</strong>」→ <strong>漏洞 + API 破坏性变更双约束</strong></li><li><code>tzdata; sys_platform == 'win32'</code> —「Windows ships no system tz db, so without this <strong>every named schedule timezone silently falls back to local time</strong>」→ <strong>平台差异导致的静默行为错误</strong></li><li><code>coworker/providers/registry.py</code> 的 <code>DEFAULT_OLLAMA_URL = "http://127.0.0.1:11434"</code> —「on Windows <code>localhost</code> tries ::1 first, where Ollama does not listen, and every new connection waits about 2 s before falling back (OPE-229)」</li><li><code>coworker/secrets.py</code> 的 <code>_atomic_private_write</code> — 用 <code>tempfile.mkstemp</code>（0600 + O_EXCL）替代 <code>Path.write_text</code> + 事后 chmod，因为「the plaintext sat on disk at the umask default (0644) for the length of the write」</li></ul>
+<p>这种「注释即决策档案」的密度，是本项目最容易被忽视、也最难被追赶的资产。</p>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>OpenWorker</th>
+<th>Goose</th>
+<th>OpenHands</th>
+<th>Pi</th>
+<th>编码 agent 阵营</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stars（2026-12-11 实测）</td>
+<td>23,188</td>
+<td>57,549</td>
+<td>95,371</td>
+<td>126,784</td>
+<td>50,436 – 232,515</td>
+</tr>
+<tr>
+<td>主引擎</td>
+<td>Python + Rust 双引擎</td>
+<td>Rust</td>
+<td>Python</td>
+<td>极简</td>
+<td>TS/Python/Rust</td>
+</tr>
+<tr>
+<td>审批治理</td>
+<td><strong>四层阶梯 + hard floors + 熔断 + 决策路径审计</strong></td>
+<td>基础审批</td>
+<td>无对应层级</td>
+<td><strong>无任何权限系统</strong></td>
+<td>YOLO/逐次询问/记忆批准三档</td>
+</tr>
+<tr>
+<td>沙箱隔离</td>
+<td>OpenShell/Seatbelt/WFP，显式选择即拒绝启动</td>
+<td>基础</td>
+<td>Docker 沙箱成熟</td>
+<td>无</td>
+<td>进程内</td>
+</tr>
+<tr>
+<td>业务连接器</td>
+<td>25+（Slack/Gmail/GCal/HubSpot……）</td>
+<td>MCP 生态为主</td>
+<td>GitHub/GitLab</td>
+<td>无</td>
+<td>代码托管为主</td>
+</tr>
+<tr>
+<td>岗位/角色模型</td>
+<td>19 个 builtin persona + 团队看板</td>
+<td>无</td>
+<td>任务队列</td>
+<td>无</td>
+<td>无</td>
+</tr>
+<tr>
+<td>部署形态</td>
+<td>桌面 App / 进程内嵌入 / 服务式（K8s+Postgres）</td>
+<td>桌面+CLI</td>
+<td>自托管平台</td>
+<td>CLI/TUI</td>
+<td>CLI/IDE</td>
+</tr>
+<tr>
+<td>机构背书</td>
+<td><strong>无</strong>（个人账号）</td>
+<td>Linux Foundation / Agentic AI Foundation</td>
+<td>企业版 + SSO/RBAC</td>
+<td>无</td>
+<td>商业公司</td>
+</tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<p><strong>技术护城河</strong>：治理层是唯一无法被快速复制的部分。<code>permissions.py</code> 的 1846 行不是难写的代码（是清晰的规则），难的是<strong>想清楚所有那些「今天写、以后跑」的载体</strong>——这份约 50 项的清单需要大量真实事故经验或红队经验。竞品可以抄规则，但很难快速补上清单的完备性。</p>
+<p><strong>生态护城河</strong>：NVIDIA OpenShell 深度集成（Landlock 硬要求 + sha256 pin 镜像 + 完整 policy 渲染）+ 25+ 业务连接器 + 19 个岗位。</p>
+<p><strong>信任护城河</strong>：<code>SECURITY.md</code> 承诺 3 个工作日确认、修复后在 release notes 致谢、外部审计常规化；<code>tests/corpora/</code> 的双列期望把「我们知道哪里还不安全」写进代码。这是<strong>唯一有可能被学术/合规场景买单</strong>的资产。</p>
+<p><strong>但</strong>：以上全部<strong>没有护城河保护</strong>。Goose 有 Linux Foundation，OpenHands 有企业 SSO，OpenWorker 只有吴恩达的个人信誉。</p>
+<h3>竞争风险</h3>
+<p><strong>最可能的替代者不是 Goose 或 OpenHands，而是 Anthropic / OpenAI 的官方桌面 agent</strong>。如果模型厂商把「earned autonomy + 审计轨迹 + 业务连接器」做进官方产品，OpenWorker 的护城河只剩连接器矩阵与岗位定义模板——而这两样恰恰是<strong>最容易被复制的资产</strong>（不像那份治理清单难）。</p>
+<p>次可能是编码 agent 阵营向知识工作延伸（Codex CLI / OpenCode 加连接器与审批流）——它们有分发、有用户、有生态。</p>
+<p><strong>最大的实际威胁不是竞品，是自身的产品复杂度</strong>：<code>coworker/engine.py</code> 4399 行单文件、Python+Rust 双引擎、两套 provider 层、两套权限层、两棵文档树、双份 bug 与双份文档成本。</p>
+<h3>生态定位</h3>
+<p><strong>红海中开出的蓝海 niche：面向知识工作与安全团队的受治理 agent 工作台 + 平台化 SDK</strong>。它同时占三个位置：① 成品桌面应用（个人/小团队）；② 受治理的企业 agent 平台（私有化部署，<code>deploy/</code> + Postgres + compliance 目录）；③ 嵌入式 SDK（给做 agent 产品的工程师）。</p>
+<p>三者的资源分配存在张力——issue #171（社区自带 AppImage/.deb 构建脚本贴进 issue 请求官方纳入 Linux 发布流水线）就是这个张力的具象化：<strong>SDK 侧有完整的 service / K8s / Postgres / compliance 形态，桌面侧却连 Linux 桌面包都没有</strong>，而 Linux 恰是 Goose 与多数 agent 工具的主战场。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差</strong>：<strong>技术内容被严重低估</strong>。23K star / 3429 fork 的比值约 6.8:1，star 是真实关注而非刷量；但从 star 数完全看不出 SDK 的架构分量——它被淹没在「吴恩达又发了个桌面 AI 同事」的标题效应之下。<strong>真正的低估区是治理层</strong>（约 5900 行权限/评审代码 + 599 行对抗性语料 + 27 篇 harness 指南），这在任何自建 agent 产品的人眼里都该是必读。另一个被低估的信号是<strong>决策留痕的密度</strong>：<code>pyproject.toml</code> 和权限常量里的注释本身就是一份「事故复盘档案」，这是红队/安全团队会愿意付费的内容。</li><li><strong>技术借鉴</strong>：直接可搬的有三件——① 「权限系统自我保护」floor 模式（保护策略文件本身，且高于任何 UI 授权）；② 「单向授权 + 事实外置 + 固定词汇 + fail-closed」的 LLM 裁判模板；③ 「双列安全期望」的回归测试写法。第 ④⑤ 件也值得看：显式选择即拒绝降级（可直接用在数据库/provider/浏览器后端）、不确定结果不透明重放（任何有副作用的 agent 框架都该有）。</li><li><strong>生态位</strong>：填补了「编码 agent」与「工作流编排平台」之间的空白——n8n/Dify 有可视化编排但无自主 loop 与治理阶梯；Claude Code/Codex 有自主 loop 但无业务连接器与岗位概念。OpenWorker 是<strong>唯一把这三者绑在一起</strong>的开源项目。</li><li><strong>趋势判断</strong>：<strong>符合趋势但打法有风险</strong>。技术趋势确实在往「agent 需要企业级可审计」走——MCP 标准化、OpenShell 成熟都是基础设施同时到位的信号。但它的增长更多来自吴恩达的个人品牌而非开发者自发采用（23.2K★ vs 编码 agent 的 72K–232K★），且后发优势不成立：<strong>治理清单的价值来自真实事故的积累，新入场者需要时间补课</strong>——这是它唯一真正的时间壁垒，也说明它的先发优势会随时间衰减。</li></ul>
+<h2>风险与不足</h2>
+<ol><li><strong>双引擎的复利成本</strong>：Python 28 万行 + Rust 17.5 万行，两个权限层、两套 provider 层、两棵文档树。<code>docs/harness/guides/architecture.md</code> 自己承认「一个的 bug 不能推断另一个的问题」——这既是保护也是负担。</li><li><strong>技术债在累积但未被正面偿还</strong>：Phase 2 的 commit 类型分布里 <strong>Refactor 精确为 0</strong>，而 Fix（35%）高于 Feature（26%）。在 1285 次提交、59.5 万行代码、四个语言栈、GUI 根组件反复重写的规模下，零重构几乎不可能是「没有债」，只能是「债还没被正面偿还」。这与 <code>surfaces/gui/src/App.tsx</code> 113 次修改的根组件热点、<code>styles.css</code> 71 次修改的全局样式堆积相互印证。</li><li><strong>工程基建短板与「治理即架构」的自相矛盾</strong>：<strong>全仓无 ruff / black / flake8 / eslint / prettier 配置，无 rustfmt.toml / clippy.toml，CI 中无 clippy 步骤</strong>。对一个声称「治理即架构」的项目，缺少 linter 配置是明显的内在张力，也解释了 163 处 <code>print(</code> 残留与 411 处 <code>except Exception</code> 的存在。</li><li><strong>关键设计文档未公开</strong>：代码注释反复引用 <code>ocw-context/docs/reviewed-auto-mode.md</code>、<code>sandbox-design.md</code>、<code>sandbox-spike-openshell.md</code>、<code>observability/phase-1/technical-design.md</code> 等路径，但 <code>ocw-context/</code> <strong>不在公开仓库里</strong>。这意味着最关键的治理设计依据（Part 8 全文、spike 发现的 A–E 字母表）对外不可验证——是本项目文档最实质的短板。</li><li><strong>产品承诺与实现之间有可验证的落差</strong>：官方评测明确指出 OpenShell 是 <strong>opt-in 且配置繁琐</strong>，默认仍直接在本机执行命令——「Governed by design」在没有显式选择沙箱的用户那里是不成立的。issue #29 暴露的 MCP OAuth <code>state</code> 校验缺失（虽已由 commit <code>657cf034</code> 修复）说明实现层确有真实漏洞；issue #582（本地模型状态不持久）说明「本地优先」的可用性有硬伤。</li><li><strong>治理承诺与团队能力的落差</strong>：中文实测结论很直接——「<strong>岗位定义是架子，不是保证</strong>」：旗舰云模型能正确认领任务并交付，换本地小模型后卡在「理解看板状态」反复读看板无法推进；「<strong>交付的是文件，不是放心</strong>」——产出格式完整但摘要分类逻辑由 Agent 自行「发挥」，与 brief 口径不一致。OpenWorker 缓解了管理工作，<strong>但不弥补弱模型</strong>。</li><li><strong>交付物形态的缺口</strong>：无 CHANGELOG（版本信息分散在 pyproject / Cargo.toml / Releases）；Python 侧<strong>无 lock 文件</strong>且依赖多为 <code>&gt;=</code> 无上限（<code>openai&gt;=1.0</code>、<code>anthropic&gt;=0.40</code>），对桌面应用是真实的可复现性缺口；<code>pyproject.toml</code> 的 coverage <code>fail_under = 0</code> 与注释所称「只升不降的棘轮」矛盾（注释说只升不降，值却是 0，等于无闸门）。</li><li><strong>机构背书缺失</strong>：这是个人账号而非组织项目，没有基金会托管、没有企业版 SLA、没有第三方安全认证（<code>SECURITY.md</code> 明说「There is no bug bounty program at this time」）。而唯一能对冲「治理清单靠几个人经验维持」这一风险的制度化机制，恰恰缺失。</li><li><strong>护城河的类型错配</strong>：最难复制的治理清单与唯一机构背书缺失并存，而最易复制的连接器矩阵恰是它最直观的卖点。</li></ol>
+<h2>行动建议</h2>
+<ul><li>
+<p><strong>如果你要用它</strong>：</p>
+<ul><li><strong>推荐场景</strong>：安全/合规敏感的团队做供应链审查、依赖审计、云资产姿态评估——这些场景里 OpenWorker 的「只读调查先于变更 + 写入以 PR 交付 + 脱敏后再进模型」是真需求，而竞品给不了。</li><li><strong>不推荐场景</strong>：个人日常工具。评测明确指出「体验最顺的是用云端 key 的 Mac 用户」，Windows 未签名、无 Linux 桌面包、本地模型路径有未修 bug（#582）——把它当生产力主力会失望。</li><li><strong>务必先做的两件事</strong>：① 显式选择沙箱（<code>openshell</code> / <code>seatbelt</code> / <code>windows</code>）——不选就等于没有隔离；② 读 <code>docs/harness/guides/architecture.md</code>，认清桌面 App（Python）与 SDK（Rust）是两套独立引擎。</li><li><strong>不建议现在基于 SDK 做生产</strong>：官方与评测都提示 API 仍在演进（<code>0.1.0-beta.6</code>），「在 API 停止变动前只适合做原型」。</li></ul>
+</li><li>
+<p><strong>如果你要学它</strong>（按优先级）：</p>
+<ol><li><code>coworker/permissions.py</code> — 重点读 <code>protected_paths()</code>（:131）、<code>evaluate()</code> 的 SELF-PROTECTION FLOOR（:835）、<code>_PROTECTED_IN_PROJECT</code>（:146 起）那份约 50 项的延迟执行载体清单</li><li><code>coworker/reviewer.py</code> — 四条硬不变量，尤其是「The reviewer never reads untrusted content」</li><li><code>coworker/review_facts.py</code> — 固定词汇事实层，「Every fact fails toward 'could not be determined'」</li><li><code>coworker/risk.py</code> — 覆盖只能收紧的单调性规则</li><li><code>coworker/decision_reviewer.py:39</code> — "Known limits" 段落，公开残余风险的范本</li><li><code>coworker/sandbox/selection.py</code> — 显式选择即拒绝启动</li><li><code>harness/runtime/src/environment.rs:26</code> — <code>tool_outcome_unknown</code> 语义</li><li><code>harness/guardrails/src/lib.rs</code> — 单调继承的 guardrails merge</li><li><code>tests/corpora/LAYERED_CORPORA.md</code> — 双列期望的语料设计</li><li><code>coworker/teams/model.py</code> — 角色能力防火墙 + 哈希链事件日志</li><li><code>docs/harness/guides/architecture.md</code> + <code>docs/approval-guidance.md</code> + <code>docs/openshell.md</code> — 官方 27 篇 harness 指南是本项目最被低估的资产</li></ol>
+</li><li>
+<p><strong>如果你要 fork 它</strong>：</p>
+<ul><li><strong>最该补的</strong>：① 补 Linux 发布流水线（社区已在 #171 自带脚本请求）；② 补 linter/formatter 与 CI clippy；③ 补 CHANGELOG 与 Python lock 文件；④ 把 <code>ocw-context/docs/*</code> 的关键设计决策公开或至少整理成 ADR。</li><li><strong>最值得改的</strong>：① 把 Python 与 Rust 的权限语义对齐成一个可测试的契约（现在两套治理层各自演化）；② 解决 <code>engine.py</code> 4399 行单文件与 <code>App.tsx</code> 根组件热点（零重构是明确的债）；③ 把 <code>decision_reviewer.py</code> 公开的 look-alike workspace 缺口（OPE-241）和「命令来源不可见」缺口（OPE-114/223）补上——这两条是它自己标注的最高优先改进项。</li><li><strong>慎改的地方</strong>：不要动 <code>permissions.py</code> 的 floor 顺序（self-protection 必须先于 mode/allowlist/auto-approve），不要把 <code>_mcp_floor</code> 降级，不要把 <code>requires_approval: false</code> 从「只豁免卡片」改回「豁免整条路径」——这三处都是刻意设计，改动会直接打开已知的攻击面。</li></ul>
+</li></ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td>未确认收录（<code>https://deepwiki.com/andrewyng/openworker</code> 返回 429 反爬挑战，无法判定）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td>未确认收录（<code>https://zread.ai/andrewyng/openworker</code> 返回 403/504，无法判定）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td>无（工程产品而非研究发表；官方 <code>docs/</code> 是唯一一手架构材料）</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>有内嵌交互式产品演示（官网首页 5 个场景可点，含 Replay），非独立 playground；实际运行入口为本地桌面应用（download.openworker.com/mac、/windows）</td>
+</tr>
+<tr>
+<td>官方文档站</td>
+<td><code>docs/</code>（harness 27 篇 + desktop 18 篇）+ <code>docs-site/</code> Astro 文档站</td>
+</tr>
+<tr>
+<td>npm 包</td>
+<td><code>@openworkerai/harness-sdk</code>（Rust harness + TypeScript SDK）</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<p><em>分析基于 2026-12-11 的仓库快照（commit <code>0c3de6c0</code>）。Star 增长数据因 GitHub 关闭 stargazer 列举权限而采用第三方图表目视读数替代，存在 ±1K 量级误差，已在文中标注；其他量化指标均来自确定性采集脚本，无降级项。</em></p>
+</body>
+</html>

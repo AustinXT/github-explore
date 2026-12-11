@@ -439,3 +439,4 @@
 {"recorded_at": "2026-12-08T23:04:11.277356+00:00", "slug": "jackwener_opencli", "title": null, "state": "published", "published_at": "2026-12-08", "reason": "自动生成", "ci_run_id": "48180047054"}
 {"recorded_at": "2026-12-09T23:18:18.204681+00:00", "slug": "prometheus_prometheus", "title": null, "state": "published", "published_at": "2026-12-09", "reason": "自动生成", "ci_run_id": "48425184739"}
 {"recorded_at": "2026-12-11T04:26:52.317861+00:00", "slug": "helm_helm", "title": null, "state": "published", "published_at": "2026-12-11", "reason": "自动生成", "ci_run_id": "48710588291"}
+{"recorded_at": "2026-12-11T21:51:56.361090+00:00", "slug": "andrewyng_openworker", "title": null, "state": "published", "published_at": "2026-12-11", "reason": "自动生成", "ci_run_id": "48880397567"}
