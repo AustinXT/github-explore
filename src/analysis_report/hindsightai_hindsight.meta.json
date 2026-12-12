@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：13 个月 71K star 追平 Mem0：Hindsight 把 Agent 记忆从检索做成了推理层",
+  "digest": "71K star 追平 Mem0。Hindsight 用 retain/recall/reflect 三操作 + 四路并行召回 + 证据支撑的信念层，把 Agent 记忆做成会自我演化的推理层；代价是一台要运维的 Postgres 服务。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
