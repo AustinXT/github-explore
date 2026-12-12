@@ -193,6 +193,12 @@ entries:
   andrewyng_aisuite:
   - ai-agent
   - protocol-spec
+  andrewyng_openworker:
+  - ai-agent
+  - llm-inference
+  - database
+  - trading-finance
+  - security
   android_skills:
   - ai-agent
   - ai-coding

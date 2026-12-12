@@ -460,6 +460,16 @@
     "trending_days": 19
   },
   {
+    "name": "DietrichGebert/ponytail",
+    "url": "https://github.com/dietrichgebert/ponytail",
+    "language": "JavaScript",
+    "stars": 209549,
+    "forks": 12226,
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "last_seen": "2026-12-12",
+    "trending_days": 19
+  },
+  {
     "name": "public-apis/public-apis",
     "url": "https://github.com/public-apis/public-apis",
     "language": "Python",
@@ -487,16 +497,6 @@
     "forks": 5121,
     "description": "GitNexus: The Zero-Server Code Intelligence Engine - GitNexus is a client-side knowledge graph creator that runs entirely in your browser. Drop in a git repository (Github, Gitlab, Azure, Local) or ZIP file, and get an interactive knowledge graph with a built in Graph RAG Agent. Perfect for code exploration",
     "last_seen": "2026-08-30",
-    "trending_days": 18
-  },
-  {
-    "name": "DietrichGebert/ponytail",
-    "url": "https://github.com/dietrichgebert/ponytail",
-    "language": "JavaScript",
-    "stars": 172913,
-    "forks": 9410,
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "last_seen": "2026-10-22",
     "trending_days": 18
   },
   {
@@ -537,6 +537,16 @@
     "forks": 11511,
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "last_seen": "2026-12-03",
+    "trending_days": 17
+  },
+  {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 36960,
+    "forks": 2498,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-12",
     "trending_days": 17
   },
   {
@@ -590,16 +600,6 @@
     "trending_days": 16
   },
   {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 35941,
-    "forks": 2454,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-11",
-    "trending_days": 16
-  },
-  {
     "name": "moeru-ai/airi",
     "url": "https://github.com/moeru-ai/airi",
     "language": "TypeScript",
@@ -627,6 +627,16 @@
     "forks": 449,
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "last_seen": "2026-06-06",
+    "trending_days": 15
+  },
+  {
+    "name": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "language": "JavaScript",
+    "stars": 85391,
+    "forks": 5886,
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "last_seen": "2026-12-12",
     "trending_days": 15
   },
   {
@@ -717,16 +727,6 @@
     "forks": 3216,
     "description": "Beautiful, Modern & Opinionated Linux",
     "last_seen": "2026-08-26",
-    "trending_days": 14
-  },
-  {
-    "name": "cloudflare/security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "language": "JavaScript",
-    "stars": 65208,
-    "forks": 4231,
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "last_seen": "2026-11-07",
     "trending_days": 14
   },
   {
@@ -1150,6 +1150,16 @@
     "trending_days": 11
   },
   {
+    "name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "language": "TypeScript",
+    "stars": 93030,
+    "forks": 14603,
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "last_seen": "2026-12-12",
+    "trending_days": 11
+  },
+  {
     "name": "microsoft/PowerToys",
     "url": "https://github.com/microsoft/powertoys",
     "language": "C",
@@ -1297,16 +1307,6 @@
     "forks": 4400,
     "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
     "last_seen": "2026-03-25",
-    "trending_days": 10
-  },
-  {
-    "name": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "language": "TypeScript",
-    "stars": 92404,
-    "forks": 14490,
-    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "last_seen": "2026-12-11",
     "trending_days": 10
   },
   {
@@ -5810,6 +5810,16 @@
     "trending_days": 3
   },
   {
+    "name": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "language": "Python",
+    "stars": 70911,
+    "forks": 8720,
+    "description": "Hindsight: Agent Memory That Learns",
+    "last_seen": "2026-12-12",
+    "trending_days": 3
+  },
+  {
     "name": "HKUDS/AI-Trader",
     "url": "https://github.com/hkuds/ai-trader",
     "language": "Python",
@@ -5967,6 +5977,16 @@
     "forks": 2317,
     "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
     "last_seen": "2026-06-20",
+    "trending_days": 3
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/langbot",
+    "language": "Python",
+    "stars": 23179,
+    "forks": 2230,
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "last_seen": "2026-12-12",
     "trending_days": 3
   },
   {
@@ -6910,6 +6930,16 @@
     "trending_days": 3
   },
   {
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "url": "https://github.com/xiaomingx/ai-money-maker-handbook",
+    "language": "CSS",
+    "stars": 12227,
+    "forks": 1146,
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "last_seen": "2026-12-12",
+    "trending_days": 3
+  },
+  {
     "name": "xpipe-io/xpipe",
     "url": "https://github.com/xpipe-io/xpipe",
     "language": "Java",
@@ -6917,6 +6947,16 @@
     "forks": 508,
     "description": "Access your entire server infrastructure from your local desktop",
     "last_seen": "2026-01-10",
+    "trending_days": 3
+  },
+  {
+    "name": "xtool-org/xtool",
+    "url": "https://github.com/xtool-org/xtool",
+    "language": "Swift",
+    "stars": 17546,
+    "forks": 1191,
+    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "last_seen": "2026-12-12",
     "trending_days": 3
   },
   {
@@ -7950,6 +7990,16 @@
     "trending_days": 2
   },
   {
+    "name": "forcedotcom/sf-skills",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "language": "Python",
+    "stars": 1536,
+    "forks": 549,
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "last_seen": "2026-12-12",
+    "trending_days": 2
+  },
+  {
     "name": "frankbria/ralph-claude-code",
     "url": "https://github.com/frankbria/ralph-claude-code",
     "language": "Shell",
@@ -8187,16 +8237,6 @@
     "forks": 934,
     "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
     "last_seen": "2026-09-20",
-    "trending_days": 2
-  },
-  {
-    "name": "hindsightai/hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "language": "Python",
-    "stars": 69803,
-    "forks": 8469,
-    "description": "Hindsight: Agent Memory That Learns",
-    "last_seen": "2026-12-11",
     "trending_days": 2
   },
   {
@@ -8560,16 +8600,6 @@
     "trending_days": 2
   },
   {
-    "name": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/langbot",
-    "language": "Python",
-    "stars": 22082,
-    "forks": 2083,
-    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "last_seen": "2026-12-11",
-    "trending_days": 2
-  },
-  {
     "name": "langchain-ai/deepagents",
     "url": "https://github.com/langchain-ai/deepagents",
     "language": "Python",
@@ -8917,6 +8947,16 @@
     "forks": 552,
     "description": "Minecraft AI with LLMs+Mineflayer",
     "last_seen": "2025-09-23",
+    "trending_days": 2
+  },
+  {
+    "name": "MiniMax-AI/minimax-code",
+    "url": "https://github.com/minimax-ai/minimax-code",
+    "language": "TypeScript",
+    "stars": 3376,
+    "forks": 497,
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "last_seen": "2026-12-12",
     "trending_days": 2
   },
   {
@@ -10060,26 +10100,6 @@
     "trending_days": 2
   },
   {
-    "name": "XiaomingX/ai-money-maker-handbook",
-    "url": "https://github.com/xiaomingx/ai-money-maker-handbook",
-    "language": "CSS",
-    "stars": 11279,
-    "forks": 1048,
-    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-    "last_seen": "2026-12-11",
-    "trending_days": 2
-  },
-  {
-    "name": "xtool-org/xtool",
-    "url": "https://github.com/xtool-org/xtool",
-    "language": "Swift",
-    "stars": 10293,
-    "forks": 446,
-    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-    "last_seen": "2026-10-14",
-    "trending_days": 2
-  },
-  {
     "name": "YaLTeR/niri",
     "url": "https://github.com/yalter/niri",
     "language": "Rust",
@@ -10157,6 +10177,16 @@
     "forks": 448,
     "description": "GLM-5: From Vibe Coding to Agentic Engineering",
     "last_seen": "2026-06-19",
+    "trending_days": 2
+  },
+  {
+    "name": "zed-industries/gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "language": "Rust",
+    "stars": 5497,
+    "forks": 261,
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "last_seen": "2026-12-12",
     "trending_days": 2
   },
   {
@@ -11430,16 +11460,6 @@
     "trending_days": 1
   },
   {
-    "name": "forcedotcom/sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "language": "Python",
-    "stars": 1387,
-    "forks": 472,
-    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "last_seen": "2026-12-11",
-    "trending_days": 1
-  },
-  {
     "name": "ForrestKnight/open-source-cs",
     "url": "https://github.com/forrestknight/open-source-cs",
     "language": "Unknown",
@@ -12340,6 +12360,16 @@
     "trending_days": 1
   },
   {
+    "name": "KKKKhazix/khazix-skills",
+    "url": "https://github.com/kkkkhazix/khazix-skills",
+    "language": "Python",
+    "stars": 23510,
+    "forks": 2481,
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "last_seen": "2026-12-12",
+    "trending_days": 1
+  },
+  {
     "name": "Kludex/uvicorn",
     "url": "https://github.com/kludex/uvicorn",
     "language": "Python",
@@ -12670,6 +12700,16 @@
     "trending_days": 1
   },
   {
+    "name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/mervinpraison/praisonai",
+    "language": "Python",
+    "stars": 10066,
+    "forks": 1752,
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "last_seen": "2026-12-12",
+    "trending_days": 1
+  },
+  {
     "name": "meshtastic/firmware",
     "url": "https://github.com/meshtastic/firmware",
     "language": "C++",
@@ -12827,16 +12867,6 @@
     "forks": 462,
     "description": "b站会员购购票辅助工具",
     "last_seen": "2026-06-21",
-    "trending_days": 1
-  },
-  {
-    "name": "MiniMax-AI/minimax-code",
-    "url": "https://github.com/minimax-ai/minimax-code",
-    "language": "TypeScript",
-    "stars": 3074,
-    "forks": 414,
-    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "last_seen": "2026-12-11",
     "trending_days": 1
   },
   {
@@ -13377,6 +13407,16 @@
     "forks": 1087,
     "description": "The Parity Polkadot Blockchain SDK",
     "last_seen": "2025-12-06",
+    "trending_days": 1
+  },
+  {
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "url": "https://github.com/pathofbuildingcommunity/pathofbuilding-poe2",
+    "language": "Lua",
+    "stars": 2114,
+    "forks": 616,
+    "description": "None",
+    "last_seen": "2026-12-12",
     "trending_days": 1
   },
   {
@@ -14420,6 +14460,16 @@
     "trending_days": 1
   },
   {
+    "name": "weave-os/router",
+    "url": "https://github.com/weave-os/router",
+    "language": "Go",
+    "stars": 6062,
+    "forks": 307,
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "last_seen": "2026-12-12",
+    "trending_days": 1
+  },
+  {
     "name": "webpack/webpack",
     "url": "https://github.com/webpack/webpack",
     "language": "JavaScript",
@@ -14587,16 +14637,6 @@
     "forks": 1053,
     "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
     "last_seen": "2025-10-06",
-    "trending_days": 1
-  },
-  {
-    "name": "zed-industries/gpui",
-    "url": "https://github.com/zed-industries/gpui",
-    "language": "Rust",
-    "stars": 4736,
-    "forks": 161,
-    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "last_seen": "2026-12-11",
     "trending_days": 1
   },
   {
