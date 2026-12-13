@@ -1,99 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-12",
+    "last_run": "2026-12-13",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/openai/codex-security",
-      "canonical_url": "https://github.com/openai/codex-security",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/shadcn/improve",
-      "canonical_url": "https://github.com/shadcn/improve",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/qwenlm/qwen-code",
-      "canonical_url": "https://github.com/qwenlm/qwen-code",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/a2ui-project/a2ui",
-      "canonical_url": "https://github.com/a2ui-project/a2ui",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/modelcontextprotocol/servers",
-      "canonical_url": "https://github.com/modelcontextprotocol/servers",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/diygod/pinky",
-      "canonical_url": "https://github.com/DIYgod/pinky",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/google/elephant-goldfish-model",
-      "canonical_url": "https://github.com/google/elephant-goldfish-model",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/googlechrome/modern-web-guidance-src",
-      "canonical_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/stanfordnlp/dspy",
-      "canonical_url": "https://github.com/stanfordnlp/dspy",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/chromedevtools/chrome-devtools-mcp",
-      "canonical_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/ruvnet/claude-flow",
-      "canonical_url": "https://github.com/ruvnet/claude-flow",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/prefecthq/fastmcp",
-      "canonical_url": "https://github.com/prefecthq/fastmcp",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/aws/aws-emulator",
-      "canonical_url": "https://github.com/aws/aws-emulator",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "github.com/affaan-m/ecc",
-      "canonical_url": "https://github.com/affaan-m/ECC",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/nvidia_openshell",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/nvidia_openshell/",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-12"
-    },
     {
       "key": "hf:thinkingmachines/inkling-2-small",
       "canonical_url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
@@ -1785,6 +1695,222 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/huggingface_transformers",
       "event_date": "2026-12-12",
       "date_seen": "2026-12-12"
+    },
+    {
+      "key": "github.com/baarai/artex",
+      "canonical_url": "https://github.com/BaaRai/ARTEX",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/ominit/baseline",
+      "canonical_url": "https://github.com/ominit/baseline",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "hf:zyphra/zaya1.5-8b-diffusion",
+      "canonical_url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/anomalyco/tear",
+      "canonical_url": "https://github.com/anomalyco/tear",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/ace-music/ace-music-v1-flash",
+      "canonical_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/hejingzhouai/geminidock",
+      "canonical_url": "https://github.com/hejingzhouai/geminidock",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "hf:steelmanlabs/dexter-1-0.8b",
+      "canonical_url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/future-agi/omega",
+      "canonical_url": "https://github.com/future-agi/omega",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "hf:aleph-alpha/bienenelfe-mini",
+      "canonical_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/affaan-m/ecc",
+      "canonical_url": "https://github.com/affaan-m/ecc",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/chromedevtools/chrome-devtools-mcp",
+      "canonical_url": "https://github.com/chromedevtools/chrome-devtools-mcp",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/rohitg00/ai-engineering-from-scratch",
+      "canonical_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/addyosmani_agent-skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/addyosmani_agent-skills",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/affaan-m_ecc",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/affaan-m_ecc",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/anthropics_claude-code",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/anthropics_claude-code",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/cathrynlavery_diagram-design",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/cathrynlavery_diagram-design",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/chromedevtools_chrome-devtools-mcp",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/chromedevtools_chrome-devtools-mcp",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/copilotkit_openbot",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/copilotkit_openbot",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/hkuds_cli-anything",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/hkuds_cli-anything",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/hkuds_lightrag",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/hkuds_lightrag",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/jingyaogong_minimind",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/jingyaogong_minimind",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/mattpocock_skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/mattpocock_skills",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/microsoft_call-center-ai",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/microsoft_call-center-ai",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/msitarzewski_agency-agents",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/msitarzewski_agency-agents",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/nousresearch_hermes-agent",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/nousresearch_hermes-agent",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/obra_superpowers",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/obra_superpowers",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/rightnow-ai_openfang",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/rightnow-ai_openfang",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/rivet-dev_secure-exec",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/rivet-dev_secure-exec",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/rohitg00_ai-engineering-from-scratch",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/rohitg00_ai-engineering-from-scratch",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/ruvnet_ruflo",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/ruvnet_ruflo",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/sansan0_trendradar",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/sansan0_trendradar",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/shiyu-coder_kronos",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/shiyu-coder_kronos",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/shubhamsaboo_awesome-llm-apps",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/shubhamsaboo_awesome-llm-apps",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/tencentcloud_cubesandbox",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/tencentcloud_cubesandbox",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/thedotmack_claude-mem",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/thedotmack_claude-mem",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/zhaoxuya520_reverse-skill",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/zhaoxuya520_reverse-skill",
+      "event_date": "2026-12-13",
+      "date_seen": "2026-12-13"
     }
   ]
 }
