@@ -1198,6 +1198,9 @@ entries:
   - ai-agent
   - ai-coding
   - video-audio
+  hindsightai_hindsight:
+  - ai-agent
+  - rag-search
   hkuds_ai-trader:
   - ai-agent
   - llm-framework
@@ -1519,6 +1522,11 @@ entries:
   - education
   ladybirdbrowser_ladybird:
   - uncategorized
+  langbot-app_langbot:
+  - ai-agent
+  - ai-coding
+  - devtools
+  - workflow-automation
   langchain-ai_open-swe:
   - ai-agent
   - ai-coding
