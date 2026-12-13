@@ -442,3 +442,4 @@
 {"recorded_at": "2026-12-11T21:51:56.361090+00:00", "slug": "andrewyng_openworker", "title": null, "state": "published", "published_at": "2026-12-11", "reason": "自动生成", "ci_run_id": "48880397567"}
 {"recorded_at": "2026-12-12T12:14:12.830064+00:00", "slug": "hindsightai_hindsight", "title": null, "state": "published", "published_at": "2026-12-12", "reason": "自动生成", "ci_run_id": "48969448587"}
 {"recorded_at": "2026-12-13T03:55:58.875283+00:00", "slug": "langbot-app_langbot", "title": null, "state": "published", "published_at": "2026-12-13", "reason": "自动生成", "ci_run_id": "49061941620"}
+{"recorded_at": "2026-12-13T19:02:11.928607+00:00", "slug": "xtool-org_xtool", "title": null, "state": "published", "published_at": "2026-12-13", "reason": "自动生成", "ci_run_id": "49148089618"}

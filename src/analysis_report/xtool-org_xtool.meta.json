@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：18K star 的 xtool：把闭源 Xcode 拆成开源工具链",
+  "digest": "xtool 把闭源 Xcode 拆成「SDK 可提取、构建可替换、服务协议可重实现」三块，用 Swift SDK + OpenAPI 在 Linux 上重做 iOS 构建签名链，并纯 Swift 复现了 GrandSlam 私有认证。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
