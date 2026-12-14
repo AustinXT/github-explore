@@ -93,11 +93,11 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/nousresearch/hermes-agent",
     "language": "Python",
-    "stars": 271160,
-    "forks": 62202,
+    "stars": 271708,
+    "forks": 62450,
     "description": "The agent that grows with you",
-    "last_seen": "2026-12-13",
-    "trending_days": 33
+    "last_seen": "2026-12-14",
+    "trending_days": 34
   },
   {
     "name": "cathrynlavery/diagram-design",
@@ -150,6 +150,16 @@
     "trending_days": 30
   },
   {
+    "name": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/kronos",
+    "language": "Python",
+    "stars": 49102,
+    "forks": 8204,
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "last_seen": "2026-12-14",
+    "trending_days": 29
+  },
+  {
     "name": "HKUDS/CLI-Anything",
     "url": "https://github.com/hkuds/cli-anything",
     "language": "Python",
@@ -157,16 +167,6 @@
     "forks": 6592,
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "last_seen": "2026-12-03",
-    "trending_days": 28
-  },
-  {
-    "name": "shiyu-coder/Kronos",
-    "url": "https://github.com/shiyu-coder/kronos",
-    "language": "Python",
-    "stars": 46407,
-    "forks": 7649,
-    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "last_seen": "2026-11-03",
     "trending_days": 28
   },
   {
@@ -380,6 +380,16 @@
     "trending_days": 22
   },
   {
+    "name": "DietrichGebert/ponytail",
+    "url": "https://github.com/dietrichgebert/ponytail",
+    "language": "JavaScript",
+    "stars": 212098,
+    "forks": 12791,
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "last_seen": "2026-12-14",
+    "trending_days": 21
+  },
+  {
     "name": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
     "language": "Rust",
@@ -397,16 +407,6 @@
     "forks": 13937,
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "last_seen": "2026-12-06",
-    "trending_days": 20
-  },
-  {
-    "name": "DietrichGebert/ponytail",
-    "url": "https://github.com/dietrichgebert/ponytail",
-    "language": "JavaScript",
-    "stars": 210706,
-    "forks": 12620,
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "last_seen": "2026-12-13",
     "trending_days": 20
   },
   {
@@ -470,6 +470,16 @@
     "trending_days": 19
   },
   {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 39191,
+    "forks": 2784,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-14",
+    "trending_days": 19
+  },
+  {
     "name": "public-apis/public-apis",
     "url": "https://github.com/public-apis/public-apis",
     "language": "Python",
@@ -510,16 +520,6 @@
     "trending_days": 18
   },
   {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 37980,
-    "forks": 2762,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-13",
-    "trending_days": 18
-  },
-  {
     "name": "alibaba/open-code-review",
     "url": "https://github.com/alibaba/open-code-review",
     "language": "Go",
@@ -537,6 +537,16 @@
     "forks": 11286,
     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
     "last_seen": "2026-09-07",
+    "trending_days": 17
+  },
+  {
+    "name": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "language": "JavaScript",
+    "stars": 87095,
+    "forks": 6392,
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "last_seen": "2026-12-14",
     "trending_days": 17
   },
   {
@@ -567,16 +577,6 @@
     "forks": 8117,
     "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
     "last_seen": "2026-10-05",
-    "trending_days": 16
-  },
-  {
-    "name": "cloudflare/security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "language": "JavaScript",
-    "stars": 86338,
-    "forks": 6271,
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "last_seen": "2026-12-13",
     "trending_days": 16
   },
   {
@@ -880,6 +880,16 @@
     "trending_days": 13
   },
   {
+    "name": "koala73/worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "language": "TypeScript",
+    "stars": 94238,
+    "forks": 14966,
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "last_seen": "2026-12-14",
+    "trending_days": 13
+  },
+  {
     "name": "lfnovo/open-notebook",
     "url": "https://github.com/lfnovo/open-notebook",
     "language": "TypeScript",
@@ -957,16 +967,6 @@
     "forks": 2537,
     "description": "None",
     "last_seen": "2026-09-12",
-    "trending_days": 12
-  },
-  {
-    "name": "koala73/worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "language": "TypeScript",
-    "stars": 93582,
-    "forks": 14895,
-    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "last_seen": "2026-12-13",
     "trending_days": 12
   },
   {
@@ -1310,6 +1310,16 @@
     "trending_days": 10
   },
   {
+    "name": "KeygraphHQ/shannon",
+    "url": "https://github.com/keygraphhq/shannon",
+    "language": "TypeScript",
+    "stars": 53466,
+    "forks": 6452,
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "last_seen": "2026-12-14",
+    "trending_days": 10
+  },
+  {
     "name": "lyogavin/airllm",
     "url": "https://github.com/lyogavin/airllm",
     "language": "JupyterNotebook",
@@ -1537,16 +1547,6 @@
     "forks": 83550,
     "description": "A complete computer science study plan to become a software engineer.",
     "last_seen": "2026-06-15",
-    "trending_days": 9
-  },
-  {
-    "name": "KeygraphHQ/shannon",
-    "url": "https://github.com/keygraphhq/shannon",
-    "language": "TypeScript",
-    "stars": 42473,
-    "forks": 4856,
-    "description": "Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "last_seen": "2026-05-17",
     "trending_days": 9
   },
   {
@@ -3890,6 +3890,16 @@
     "trending_days": 4
   },
   {
+    "name": "AlexsJones/llmfit",
+    "url": "https://github.com/alexsjones/llmfit",
+    "language": "Rust",
+    "stars": 40246,
+    "forks": 2777,
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "last_seen": "2026-12-14",
+    "trending_days": 4
+  },
+  {
     "name": "alirezarezvani/claude-skills",
     "url": "https://github.com/alirezarezvani/claude-skills",
     "language": "Python",
@@ -5137,16 +5147,6 @@
     "forks": 1743,
     "description": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
     "last_seen": "2026-05-05",
-    "trending_days": 3
-  },
-  {
-    "name": "AlexsJones/llmfit",
-    "url": "https://github.com/alexsjones/llmfit",
-    "language": "Rust",
-    "stars": 35572,
-    "forks": 2259,
-    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "last_seen": "2026-09-10",
     "trending_days": 3
   },
   {
@@ -8850,6 +8850,16 @@
     "trending_days": 2
   },
   {
+    "name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/mervinpraison/praisonai",
+    "language": "Python",
+    "stars": 10316,
+    "forks": 1910,
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "last_seen": "2026-12-14",
+    "trending_days": 2
+  },
+  {
     "name": "microsoft/Data-Science-For-Beginners",
     "url": "https://github.com/microsoft/data-science-for-beginners",
     "language": "JupyterNotebook",
@@ -9970,6 +9980,16 @@
     "trending_days": 2
   },
   {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/hentai-park",
+    "language": "TypeScript",
+    "stars": 11952,
+    "forks": 1541,
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "last_seen": "2026-12-14",
+    "trending_days": 2
+  },
+  {
     "name": "uber/ADR",
     "url": "https://github.com/uber/adr",
     "language": "Python",
@@ -10280,6 +10300,16 @@
     "trending_days": 1
   },
   {
+    "name": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "language": "Go",
+    "stars": 4261,
+    "forks": 544,
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "last_seen": "2026-12-14",
+    "trending_days": 1
+  },
+  {
     "name": "abus-aikorea/voice-pro",
     "url": "https://github.com/abus-aikorea/voice-pro",
     "language": "Python",
@@ -10567,6 +10597,16 @@
     "forks": 68,
     "description": "A Python framework for self-hosted LLM tool-calling and multi-step agentic workflows",
     "last_seen": "2026-05-21",
+    "trending_days": 1
+  },
+  {
+    "name": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "language": "Python",
+    "stars": 10914,
+    "forks": 1673,
+    "description": "An OSINT tool to search for accounts by username and email in social networks.",
+    "last_seen": "2026-12-14",
     "trending_days": 1
   },
   {
@@ -12730,16 +12770,6 @@
     "trending_days": 1
   },
   {
-    "name": "MervinPraison/PraisonAI",
-    "url": "https://github.com/mervinpraison/praisonai",
-    "language": "Python",
-    "stars": 10066,
-    "forks": 1752,
-    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "last_seen": "2026-12-12",
-    "trending_days": 1
-  },
-  {
     "name": "meshtastic/firmware",
     "url": "https://github.com/meshtastic/firmware",
     "language": "C++",
@@ -14357,16 +14387,6 @@
     "forks": 1904,
     "description": "Emoji for everyone. https://twemoji.twitter.com/",
     "last_seen": "2026-01-11",
-    "trending_days": 1
-  },
-  {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/hentai-park",
-    "language": "TypeScript",
-    "stars": 9940,
-    "forks": 1260,
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "last_seen": "2026-12-13",
     "trending_days": 1
   },
   {

@@ -2949,12 +2949,19 @@ entries:
   - ai-agent
   - llm-framework
   - workflow-automation
+  xiaomingx_ai-money-maker-handbook:
+  - ai-agent
+  - llm-inference
+  - education
+  - trading-finance
   xiaoyouchr_ghost-downloader-3:
   - ai-coding
   - protocol-spec
   xpipe-io_xpipe:
   - ai-agent
   - devtools
+  - protocol-spec
+  xtool-org_xtool:
   - protocol-spec
   y2z_monolith:
   - devtools
