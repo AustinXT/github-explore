@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 表格 */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 14px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px 12px !important;
+    text-align: left !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f5f5f5 !important;
+    font-weight: bold !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote><p>GitHub: <a href="https://github.com/XiaomingX/ai-money-maker-handbook">https://github.com/XiaomingX/ai-money-maker-handbook</a></p></blockquote>
+
+<h2>一句话总结</h2>
+
+<p>一个用 AI agent 提示词管线批量生产的 444 章中文「AI 副业方法论」内容仓库 —— 真正值得带走的不是这 444 章内容本身，而是它的<strong>内容生产 SOP</strong>（五段式商业假设审查模板 + 人设/技能提示词规约）和<strong>把公司财务模型下沉到个人账本</strong>的量化框架。</p>
+
+<h2>值得关注的理由</h2>
+
+<ol>
+<li><strong>中文圈几乎没有第二份「AI 副业 × 财务测算 × 中国平台合规」的交叉象限内容</strong>。 英文圈的 awesome-indie、awesome-passive-income 给的是资源链接表；中文圈的「AI 副业」九成是卖课与「月入 X 万」承诺。这个仓库给的是<strong>待验证的商业假设清单</strong> —— 每章固定写「这事有没有人买、要花多少钱、多久回本、哪里会封号」，这是它区别于所有同类 awesome-list 的核心。</li>
+<li><strong>它是一个罕见的「AI 内容工厂」公开样本</strong>。 根目录的 CLAUDE.md 就是一份内容生产合同：副业架构师人设 + 5 个可组合技能（财务测算 / MVP 定义 / 中国流量 / 风险评估 / 案例模拟）+ 3 条硬约束（¥ 具体数字 / 中国平台 / 合规红线）+ 「每章五技能全覆盖」的强制要求。444 章 / 3.1 万行的产能本身就是这套规约的规模证明 —— 对想用 LLM 批量生产垂类内容的团队，这份 CLAUDE.md 的写法比那 444 章更有参考价值。</li>
+<li><strong>它同时也是一份反面教材，反差值得警惕</strong>。 12,812 star、每天一个 commit 的「日更」表象下，最后一次人工内容提交停在 <strong>2026-06-13</strong>；611 次提交里 <strong>485 次（79%）</strong> 只是一个 cron 改写时间戳。而内容本身存在明显三档分层 —— 早期序言章与近期高技术密度章是真货，中段大批章节是带未清洗模型自纠错痕迹的模板填充。</li>
+</ol>
+
+<h2>项目画像</h2>
+
+<table>
+<thead>
+<tr><th>维度</th><th>数据</th></tr>
+</thead>
+<tbody>
+<tr><td>GitHub</td><td><a href="https://github.com/XiaomingX/ai-money-maker-handbook">https://github.com/XiaomingX/ai-money-maker-handbook</a></td></tr>
+<tr><td>Star / Fork / Watcher</td><td>12,812 / 1,211 / 57</td></tr>
+<tr><td>内容规模</td><td>521 个 Markdown、31,465 行（444 章副业宝典 + 70 篇创业者问答 + 4 语 README）</td></tr>
+<tr><td>代码行数</td><td><strong>8 行</strong>（唯一「代码」是 1 个 CSS 文件；GitHub 显示「CSS 100%」纯属误读）</td></tr>
+<tr><td>License</td><td>Apache-2.0（版权行仍是未填写的占位模板 Copyright [yyyy] [name of copyright owner]）</td></tr>
+<tr><td>项目年龄</td><td>25 个月（2024-11-12 创建，2026-12-13 最近推送）</td></tr>
+<tr><td>开发阶段</td><td><strong>表象日更 / 实质停更</strong>（人工内容提交止于 2026-06-13）</td></tr>
+<tr><td>贡献模式</td><td>单人主导 + bot（485/611 = 79.4% 提交来自 github-actions[bot]，真人 126 次）</td></tr>
+<tr><td>热点定位</td><td>大众热门（中文圈 AI 副业类第一梯队，2026-12-11 曾上腾讯云 GitHub 日榜，单日 +1053 star）</td></tr>
+<tr><td>版本策略</td><td>无 tag / 无 Release（内容型仓库用 ch####.md 文件编号表达版本）</td></tr>
+<tr><td>内容深度评级</td><td>良好（分层明显：真干货约 190–200 章 / 模板填充 / 薄内容各占一块）</td></tr>
+<tr><td>结构一致性</td><td>一般（五段式模板执行不完整，避坑指南覆盖 254/444 = 57%）</td></tr>
+<tr><td>文档质量</td><td>一般（README 索引只链了 4 章，70 篇问答零索引；CLAUDE.md 数字已过时）</td></tr>
+<tr><td>工程化程度</td><td>较差（.github/ 下只有 1 个只改时间戳的 workflow，无测试/无 lint/无 CHANGELOG/无 Issue 模板）</td></tr>
+</tbody>
+</table>
+
+<h2>作者视角：为什么存在这个项目</h2>
+
+<h3>创始人/作者背景</h3>
+
+<p>作者 GitHub ID <strong>XiaomingX</strong>（显示名 Y11），13.3 年账号，63 个公开仓库，11,412 粉丝。bio 写「Software Dev @ X」，现任 <strong>Jobleap.cn（简栗科技）</strong> 创始人，位置 Japan。技术栈横跨 Java/Spring、Python、Go、Next.js，标注 LLM Innovator，软件工程硕士。</p>
+
+<p>关键信号有三条：</p>
+
+<ul>
+<li><strong>这是一个矩阵运营者，不是孤立作者</strong>。 本 repo 在其 63 个仓库中活跃度排第 4，而 1000-chinese-independent-developer-plus（1,958★）、indie-hacker-tools-plus（2,057★）、jobleap-cn-ai-job-search（192★）三个兄弟仓库<strong>在同一时刻被推送</strong>。本 repo 的 README「常用资源清单」主动导流到其中 5 个 —— GitHub 只是他内容矩阵的一个节点。</li>
+<li><strong>他的本职是「技术内容 → 流量 → 商业化」闭环</strong>。 自营 Jobleap 求职平台 + 掘金「程序员小jobleap」专栏 + CSDN 专栏，README 里 31 篇「写给 0-1 岁初创公司合伙人」长文全部外链到掘金与 CSDN。</li>
+<li><strong>他有真实的创业实操背景</strong>。 那 31 篇的主题跨度本身就是证据：MAU/ARR/PMF → 融资轮次 → VIE 架构 → ODI 出境备案 → 董事会博弈 → 反稀释与 Down Round → 并购与 IPO。这不是二手知识，是从自家创业过程里倒推出来的选题。</li>
+</ul>
+
+<h3>问题判断</h3>
+
+<p>他看到的问题是：<strong>中文互联网在「AI 副业」这个话题上内容过剩，但决策依据稀缺</strong>。</p>
+
+<p>读者搜到的是「月入 3 万的 AI 变现方法」，但拿不到三个真正决定要不要做的答案：<strong>这事有没有人买、要花多少钱、多久回本、哪里会封号</strong>。所以他的处理方式是把每一个变现机会当作一个<strong>待验证的商业假设</strong>来写 —— 这就是五段式模板的由来。</p>
+
+<p>时机也讲得通：2024 年底到 2025 年初，AI 编程工具第一次让「一个人 + AI 就能做出能收钱的产品」从口号变成可验证的现实；同时 LLM 的能力边界刚好允许用提示词批量生产结构化长文 —— 内容供给与内容需求同时被 AI 放大，缺口第一次大到值得用机器填。</p>
+
+<h3>解法哲学</h3>
+
+<p>开篇就是一句反直觉的宣言：<strong>「凡是让你先掏钱听课的 AI 赚钱项目，默认它是坑」</strong>。</p>
+
+<p>他明确选择<strong>不做</strong>的事情很清楚：不卖课、不搞社群、不做「资源大全」、不承诺收入。ch0001 立下四条铁律 —— 做内容搞流量 / 卖铲子而非挖金子 / 不想花钱就花时间 / 做资产而不是卖时间 —— 并把「需求验证前置，严禁写一行代码」写成硬约束。</p>
+
+<p>这个「先泼冷水、再给账本」的选择，是他全部内容差异化的源头。</p>
+
+<h3>战略意图</h3>
+
+<p>这是矩阵里的一条支线，商业化路径是 <strong>内容 → 流量 → Jobleap 求职平台 → 知识星球 / 工具 SaaS</strong>。</p>
+
+<p>几个细节说明「漏斗」属性：</p>
+
+<ul>
+<li>homepage 指向 https://mp.jobleap4u.com/（作者自有的每日内容站，主打求职与热点，不是本 repo 的文档站）—— topic 里的 jobleap 是自有品牌标签。</li>
+<li>issue 区被当作自建目录站的免费收录位：#6（GrokTask 自荐）、#16（Hermes Agent 自荐）、#20（精选副业案例库自荐），作者回复极少但从不关闭。</li>
+<li>树洞 70 篇里有 <strong>58 篇正文最后一行</strong>是「若在…上有需求，可登录 jobleap.cn 解决」—— 软广写进了每篇内容的结尾。</li>
+</ul>
+
+<p><strong>Apache-2.0 是 genuinely open</strong>（无 copyleft 条款、无 CLA 附加限制、保留上游版权声明），派生 fork 也明确标注归属，这一点是干净的。但商业化并不依赖代码授权，而依赖流量管道与作者身份 —— 也就是说，<strong>这个仓库的价值对作者是获客渠道，不是产品</strong>。</p>
+
+<h2>核心价值提炼</h2>
+
+<h3>创新之处</h3>
+
+<p>按「新颖度 × 实用性」排序：</p>
+
+<h4>1. 五段式「商业假设审查」章节模板（新颖度 3/5 · 实用性 4/5 · 可迁移性 5/5）</h4>
+
+<p>每章固定五段：<strong>需求验证 → MVP 模式 → 💰财务测算 → 📈关键指标 → ⚠️避坑指南</strong>。</p>
+
+<p>高价值之处不在模板本身，而在<strong>顺序</strong>：需求验证排在最前，等于把「沉没成本陷阱」写成了阅读顺序 —— 读者在投入任何时间之前就被要求先证伪需求。这本质是<strong>「商业假设的最小完备审查清单」</strong>，可以原样用在立项评审、投资决策备忘录、产品优先级评估上。</p>
+
+<h4>2. 把 Unit Economics 移植到个人账本尺度（新颖度 4/5 · 实用性 4/5 · 可迁移性 5/5）</h4>
+
+<p>这是全仓库最硬的一层。ch0002 用「有效时薪 = 总净收入 ÷ 总投入时间」当北极星指标；ch0005 用 MRR + Churn &lt; 10%/月 + Free-to-Paid &gt; 3%；ch0446 用 Total Managed Ad Spend + Avg. ROAS + CPA 降幅。企业财务语言下沉到个人账本，不是比喻而是逐字套用 —— 包括把 Google Ads 的「Agent 熔断阈值」当成财务护城河写进避坑指南。</p>
+
+<h4>3. 提示词即产品：把 CLAUDE.md 当作内容生产合同（新颖度 4/5 · 实用性 4/5 · 可迁移性 5/5）</h4>
+
+<p>.prompt/agent.md 定义「副业架构师」人设（10 年经验技术创业者，任务是把技术思维翻译成生意思维，语气直白、数据驱动、不灌鸡汤）；.prompt/skill.md 定义 5 个可组合技能：generate_business_ledger（财务测算）、define_mvp_strategy（MVP）、china_local_traffic_hacking（中国平台流量）、risk_assessment（风险）、case_study_simulation（案例）。CLAUDE.md 强制「Apply all five skills from skill.md to each chapter」。</p>
+
+<p>这套「人设 + 技能组合 + 全覆盖约束」的组织法可以直接搬到任何垂直内容仓库（法律咨询、投资教育、行业 SOP 手册、合规解读库）。</p>
+
+<h4>4. 「合成观众 + 本地化平台 + 合规红线」三轴约束（新颖度 3/5 · 实用性 4/5 · 可迁移性 3/5）</h4>
+
+<p>每章必须落到具体中国平台（闲鱼/小红书/知识星球/1688），并标出平台封号风险（诱导分享红线、肖像权、封禁 API 滥用），把「灰色地带」显式处理而非回避。约束的<strong>形式</strong>通用，<strong>具体内容</strong>（中国平台清单）不可移植。</p>
+
+<h4>5. 内容新鲜度与元数据新鲜度的解耦 —— 想法对，实现错了（新颖度 2/5 · 实用性 1/5 · 可迁移性 2/5）</h4>
+
+<p>明确把「时间戳」与「内容」拆成两件事，cron 只驱动前者。想法本身合理（内容没更新就不必假装更新），但实现成了纯装饰。<strong>不建议直接复制</strong>；更优解法是让心跳去跑<strong>内容校验</strong>（检查每章是否有财务段、是否有硬编码的过时日期、README 索引是否与目录同步）。</p>
+
+<h3>可复用的模式与技巧</h3>
+
+<ol>
+<li><strong>五段式商业假设审查清单</strong> —— 适用场景：副业选题、立项评审、投资决策备忘录、产品优先级评估</li>
+<li><strong>提示词即产品（人设 + 技能 + 全覆盖约束）</strong> —— 适用场景：LLM 批量内容生产、行业手册、政策解读库</li>
+<li><strong>按读者角色分层的信息架构</strong> —— 适用场景：文档站、教程站、内容型仓库</li>
+<li><strong>量化降级到个人尺度</strong> —— 把 LTV/CAC、毛利率、Churn、MRR 改写成个人可算的版本（有效时薪、单客毛利、回本周期） —— 适用场景：个人商业规划、独立开发者定价</li>
+<li><strong>本地化平台 + 合规红线的成对呈现</strong> —— 每个变现点同时给「在哪个平台做」和「哪里会封号」 —— 适用场景：跨境电商攻略、本地生活副业、平台运营指南</li>
+<li><strong>内容 + 站外长文的双层拆解</strong> —— 仓库内短问答（树洞 70 篇）+ 掘金/CSDN 长文（31 篇），同一读者群的两级深度 —— 适用场景：内容矩阵运营、SEO 长文 + 站内索引组合</li>
+<li><strong>「提交 issue 投稿」的内容贡献通道</strong>（附条件）—— 好模式，但<strong>必须配模板 + 审核门槛</strong>，否则就是垃圾场（见下文风险）</li>
+</ol>
+
+<h3>关键设计决策</h3>
+
+<h4>决策 1：用 AI agent + 提示词管线生产内容</h4>
+
+<ul>
+<li><strong>问题</strong>：444 章 × 平均约 68 行的体量，人工写作不可能在 4 个月里产出 215 次提交；且必须保证<strong>每章结构一致</strong>以维持「可验证清单」的格式契约。</li>
+<li><strong>方案</strong>：CLAUDE.md 定义专用内容生成框架，5 个技能组合 + 每章全覆盖的硬约束。</li>
+<li><strong>Trade-off</strong>：内容产量换来了<strong>同质化与事实错误</strong>。且 .prompt/ 被写进 .gitignore（连同 mm-README.md/agent.md/skill.md），意味着<strong>提示词资产是私有的</strong> —— 这条产线外界无法复现、无法审计。CLAUDE.md 本身也已过时（写「425 章」「树洞 39 章」，实际 444 章与 70 篇）。</li>
+<li><strong>可迁移性</strong>：高。</li>
+</ul>
+
+<h4>决策 2：五段式 SOP 模板 + 顺序即风控</h4>
+
+<ul>
+<li><strong>问题</strong>：awesome-list 的根本缺陷是<strong>只给可能性不给验证路径</strong> —— 读者看完不知道下一步做什么，也不知道什么时候该放弃。</li>
+<li><strong>方案</strong>：五段固定 + 模拟实战案例。<strong>顺序即是风控顺序</strong>。</li>
+<li><strong>Trade-off</strong>：牺牲了叙事的自然流畅性与案例的具体性。模板化导致明显同质化 —— 444 章里 119 章用「小A/小E/老张/小陈」讲同一个故事，且 247 章根本没有案例段。</li>
+<li><strong>可迁移性</strong>：高。</li>
+</ul>
+
+<h4>决策 3：三条硬约束（¥ 具体数字 / 中国平台本地化 / 合规红线）</h4>
+
+<ul>
+<li><strong>问题</strong>：英文圈的副业建议用的是 Stripe / Shopify / Product Hunt，中国读者根本没有这些渠道和支付路径，抄来就是废话。</li>
+<li><strong>方案</strong>：CLAUDE.md 写死 Financial Specificity（必须给 ¥ 定价、成本、毛利率、回本周期、CAC/LTV/ROI）、Chinese Market Focus（必须引用微信/抖音/快手/小红书/闲鱼/淘宝/1688/知识星球，禁止泛国际建议）、Compliance（只写合法生意，灰产必须标红）。</li>
+<li><strong>Trade-off</strong>：放弃跨市场通用性，换中文市场的可执行性；同时把合规写进模板后，某些章节只能退化成「说合规重要」的空话。</li>
+<li><strong>可迁移性</strong>：中（形式通用，内容不可移植）。</li>
+</ul>
+
+<h4>决策 4：按读者角色而非变现手段分类</h4>
+
+<ul>
+<li><strong>问题</strong>：旧体系（机器学习者的经济账/、知识付费的冷知识库/）按「赚钱手段」分类，导致「想做跨境电商的人」要去三个目录拼信息。</li>
+<li><strong>方案</strong>：改成两个读者画像目录 —— 想动手赚钱的程序员（战术层，逐章 SOP）vs 只想少踩坑的创始人（战略层，Q&amp;A 形态）。</li>
+<li><strong>Trade-off</strong>：同一变现手段（如 SaaS）会在两个目录重复出现，去重成本上升；且「有哪些赚钱手段」这个问题的答案被移到 README 的散装清单里，反而弱化了。</li>
+<li><strong>可迁移性</strong>：高。</li>
+</ul>
+
+<h4>决策 5：Apache-2.0 + 四语 README + CI 心跳</h4>
+
+<ul>
+<li><strong>问题</strong>：内容型仓库的三个死穴 —— 没人维护就死、单语言天花板、读者无法判断新鲜度。</li>
+<li><strong>方案</strong>：① Apache-2.0（真开源，fork 无法律阻力，利于跨语传播）；② README 四语等价翻译（en/jp/kr 与中文版结构逐节对应）；③ task.yml 每日 cron 23:30 UTC 重写 DATA_UPDATE.md 并自动提交。</li>
+<li><strong>Trade-off</strong>：<strong>CI 心跳的代价远大于收益</strong>。 它不抓取任何内容、不做任何校验，唯一效果是在仓库主页制造一个每日更新的绿色勾；同时污染贡献者图表（485 个 bot commit 被摊给作者本人）、扭曲 GitHub 活跃度算法、在历史里塞进几百条无信息量噪音。真正的「新鲜度」需求被一个<strong>只更新元数据不更新内容</strong>的机制替代了 —— <strong>用 CI 时间戳伪装新鲜度</strong>。</li>
+<li><strong>可迁移性</strong>：心跳本身低；Apache + 多语言 README 的分发组合高。</li>
+</ul>
+
+<h2>竞品格局与定位</h2>
+
+<h3>竞品对比矩阵</h3>
+
+<table>
+<thead>
+<tr><th>维度</th><th>本项目</th><th>easychen/lean-side-bussiness</th><th>garylab/MakeMoneyWithAI</th><th>mezod/awesome-indie</th><th>lukasz-madon/awesome-remote-job</th></tr>
+</thead>
+<tbody>
+<tr><td>Star 量级</td><td>12,812</td><td>约数千</td><td>中</td><td>中高</td><td>约 51,000</td></tr>
+<tr><td>形态</td><td>逐章 SOP + 财务账本（444 章）</td><td>方法论指南</td><td>300+ 项目目录</td><td>资源库</td><td>真实岗位聚合</td></tr>
+<tr><td>财务测算</td><td><strong>每章有</strong>（309/444 = 69%）</td><td>无</td><td>无</td><td>无</td><td>不适用</td></tr>
+<tr><td>中国平台本地化</td><td>微信/抖音/小红书/闲鱼/1688</td><td>部分</td><td>无</td><td>无</td><td>部分</td></tr>
+<tr><td>合规/封号风险</td><td>每章固定段落（254/444 = 57%）</td><td>无</td><td>无</td><td>无</td><td>不适用</td></tr>
+<tr><td>案例真实性</td><td><strong>弱</strong>（247/444 章无案例；其余多为虚构人名）</td><td>中</td><td>不适用</td><td><strong>强</strong>（真人真事可验证）</td><td><strong>最强</strong>（挂真实岗位供给）</td></tr>
+<tr><td>收入类型</td><td>资产型为主</td><td>未区分</td><td>混合</td><td>混合</td><td>雇佣型（卖时间）</td></tr>
+<tr><td>更新维护</td><td>表象日更 / 人工停更 6 个月</td><td>低频</td><td>低频</td><td>社区驱动</td><td>社区驱动</td></tr>
+<tr><td>阅读体验</td><td>无目录/无搜索/无深色模式</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
+
+<h3>差异化护城河</h3>
+
+<p><strong>信任护城河为主，技术护城河为零</strong>。</p>
+
+<p>护城河来自三处：中文圈「AI 副业 × 财务模型 × 中国平台合规」这一交叉象限的先占、作者 Jobleap 的真实创业身份背书、以及读者对「不卖课」定位的信任。</p>
+
+<p>但<strong>没有技术护城河</strong> —— 全部资产是 Markdown，任何人拿 CLAUDE.md 里那套提示词管线都能复制出同等质量（甚至更高）的对手。事实上已经在发生：派生 fork 已补齐上游最大的三个缺口。</p>
+
+<h3>竞争风险</h3>
+
+<ol>
+<li><strong>同象限的自发复制（最可能）</strong>。 任何人拿这套提示词 + 中文平台知识 + LLM，就能在几周内批量产出同构内容。本仓库自己在 2025-08 ~ 2025-11 四个月内就产出了 215 次同构提交 —— 这是自证的。</li>
+<li><strong>平台自身（最迫近）</strong>。 微信/抖音/小红书一旦强化 AI 生成内容检测，或闲鱼/1688 调整虚拟商品规则，仓库里反复依赖的平台路径（闲鱼上架虚拟商品、公众号沉淀私域）会集体失效。<strong>书里的生意寄生在第三方基础设施上，一次政策变更即可作废</strong>。</li>
+<li><strong>作者的盲区从未被回应</strong>。 外部最尖锐的批评指出：当所有人用同一套 prompt 框架批量生成内容时，产出必然同质化、市场价值崩盘；仓库应把成功标准定在「自有价值而非 prompt 套利」。而作者自己在四个月内就产出了 215 个同构章节 —— 这个悖论在仓库里从未被正面讨论过。</li>
+</ol>
+
+<h3>生态定位</h3>
+
+<p>中文圈「AI 副业」内容生态里的<strong>「理性派 / 避坑派」一极</strong>，与「卖课派」对立。它在生态中的角色更接近<strong>一个可被搜索的决策数据库</strong>（用户搜「AI 副业 亏钱」「程序员 副业 封号」时命中它），而不是一个需要持续互动的社区。</p>
+
+<p>值得注意：作者自曝的 fork Dawai22/ai-money-maker-handbook 把上游 Markdown 转成了 GitHub Pages 在线阅读站（https://dawai22.github.io/ai-money-maker-handbook/），补齐了<strong>章节目录、全文实时搜索、深色模式、字号调节、上下章导航</strong>，且<strong>没有改动任何原始内容</strong>。它清掉了上游最大的三个缺口 —— 反向印证了一个判断：<strong>上游真正缺的是「阅读层」而不是「内容层」，而这层能力社区已经免费补齐了</strong>。同时它也说明 fork 的技术门槛很低（一个 Node 脚本 + 一个静态页），上游随时可以自己收编 —— 护城河并不在工程侧。</p>
+
+<h2>套利机会分析</h2>
+
+<ul>
+<li><strong>信息差</strong>：<strong>不存在低估，反而已被充分发现</strong>。 12,812 star / 1,211 fork 已进入 awesome-list、GitHub Daily、腾讯云 GitHub 日榜等分发渠道，中文搜索「AI 副业 GitHub」稳居第一结果位；2026-12-11 单日 +1053 star 就是分发渠道起效的证据。真正的价值不在 star 增长，而在<strong>它是中文圈极少数把「副业方法论 + 财务测算 + 融资/合规知识」合到一起、且以 Apache-2.0 持续公开维护了 25 个月的文档</strong>。</li>
+<li><strong>技术借鉴</strong>：最值得抄的两样东西是 —— ① <strong>五段式商业假设审查模板</strong>（可以直接用在你自己的立项文档上）；② <strong>CLAUDE.md 作为内容生产合同</strong>的写法（人设 + 技能组合 + 全覆盖约束 + 硬约束）。次之是「量化降级到个人尺度」的指标体系（有效时薪、单客毛利、回本周期）。</li>
+<li><strong>生态位</strong>：填的是中文圈「AI 副业建议」的<strong>决策依据空白</strong> —— 不是「有什么工具」，而是「哪些值得我投入时间、投入前先证伪什么」。</li>
+<li><strong>趋势判断</strong>：符合「AI + 个体变现」的技术趋势，且<strong>有先发内容体量与后发者无法追平的时间成本</strong>（444 章的库存）。但<strong>护城河在衰减</strong>：内容护城河随时间被复制消耗，而真正会升值的部分（案例真实性、可验证的收入数据）恰恰是这个项目最薄弱的地方。</li>
+</ul>
+
+<h2>风险与不足</h2>
+
+<ol>
+<li><strong>「假活跃」问题（最需要标注）</strong>。 表面日更（近 90 天 90 个 commit），实际人工内容提交止于 2026-06-13；79.4% 的提交是 bot 改时间戳。DATA_UPDATE.md 很可能还被外部站点当作内容新鲜度信号读取 —— 这是<strong>为 SEO/流量服务的伪新鲜度信号</strong>。据此应把内容截止时间锚定到 2026 年 6 月。</li>
+<li><strong>内容三档分层，密度被严重高估</strong>。 早期 ch0001–ch0010 的方法论章与近期 ch0400–ch0448 的高技术密度章是真货；中段 ch0081–ch0100、ch0231–ch0240 是模板填充。<strong>用「521 个文件、3.1 万行」当质量代理会严重高估它 —— 有效密度约 190–200 章</strong>。</li>
+<li><strong>生成过程未清洗</strong>。 至少 31 章（7%）残留模型的自我纠错原文，例如 ch0084（奶茶店）连改两次仍留痕：「净利润：6万×60% - 4.2万 = 0.6万元？<strong>不对，这里要修正</strong> …… 显然原文数据有偏差」；ch0097（跨境流量套利）算出负收益后用「换个品类就好了」糊过去 —— 这正是中文评测批评的「缺渠道成本与失败率假设」，而作者自己算出了负值却选择重写假设而不是承认这条路不成立。</li>
+<li><strong>收益数字不可尽信</strong>。 125 章启动成本写 ¥0、93 章给「收入天花板」、162 处月入万元级表述 —— 这些数字在 444 章里<strong>没有任何一个能被外部数据校验</strong>。ch0134 的「拆解画月赚 ¥1.5 万、回本 3 小时」把单件毛利当成了全周期 ROI。</li>
+<li><strong>定位漂移</strong>。 副业宝典里出现「开餐馆连锁」（ch0085）、「奶茶店」（ch0084）等章节，与「程序员用技术赚钱」的主轴脱节，更像通用创业模板。</li>
+<li><strong>索引与文档严重过时</strong>。 README 的「副业赚钱宝典系列汇总」只链了 4 章（ch0443–ch0446），而仓库有 444 章；树洞 70 篇<strong>零索引</strong>；CLAUDE.md 写着 425 章 / 39 章。仓库的真实入口价值在搜索引擎而非站内导航。</li>
+<li><strong>工程化几乎为零</strong>。 无测试、无 lint/formatter、无 CHANGELOG、无 CONTRIBUTING、无 Issue/PR 模板、无内容校验；.prompt/ 被 gitignore 使产线不可复现不可审计；LICENSE 版权行是未填写的占位模板。</li>
+<li><strong>社区治理形同虚设</strong>。 19 个 open issue 无 label、无 assignee、无模板，出现 #29 标题为「o」、#30 为「PayPal.com」的空标题 issue；issue 区实为「投稿即广告位」；作者同时在 apache/airflow、alibaba/ansible-provider-docs 等外部项目刷低质量 issue/PR，被公开质疑（issue #1）。<strong>star 增长部分来自流量运营而非自然口碑</strong>，这一点在评估时必须标注。</li>
+<li><strong>多语策略尚未兑现</strong>。 只有 README 被翻译成 en/jp/kr，章节本体仍是纯中文，海外读者实际无法使用；issue #33/#34 提到的越南语/印尼语扩展仍是诉求而非事实。</li>
+<li><strong>真正的致命风险着墨最薄</strong>。 每章都写「⚠️避坑指南」，但对<strong>平台封号风险、灰产边界、流量套利饱和</strong>这三类真正会要命的风险写得最浅。</li>
+</ol>
+
+<h2>行动建议</h2>
+
+<ul>
+<li><strong>如果你要用它</strong>：当作<strong>模板库</strong>用，不要当<strong>决策依据</strong>用。具体做法 —— 直接取 ch0002（单客模型/有效时薪）、ch0005（MRR + Churn + Free-to-Paid）、ch0446（广告投放 ROI 与熔断）这三章的指标框架，加上五段式模板本身，把它们套到你自己的副业选题上。<strong>任何具体收益数字都当假设，不当事实</strong> —— 这仓库自己都算出了负收益的章节。要找可验证的真实收入案例，转向 mezod/awesome-indie（真人真事）而不是这里。</li>
+<li><strong>如果你要学它</strong>：重点看四个地方 —— ① 根目录 CLAUDE.md（内容生产合同怎么写：人设 + 5 技能 + 3 硬约束 + 全覆盖要求，这是全仓库技术含量最高的部分）；② .prompt/agent.md 与 .prompt/skill.md（注意它们被 gitignore 了，要从 <a href="https://github.com/Dawai22/ai-money-maker-handbook">Dawai22 的 fork</a> 或历史 commit 里找）；③ ch0001–ch0010（方法论与模板定义的源头）；④ ch0400–ch0448（高技术密度章节，看它怎么把 Tree-sitter / Google Ads API / FastAPI 这类具体工程内容写进商业框架）。</li>
+<li><strong>如果你要 fork 它</strong>：社区已经替你做完了 —— 直接看 Dawai22/ai-money-maker-handbook 的在线阅读站实现（sitegen/build.mjs + GitHub Pages + 全文搜索 + 深色模式 + 字号调节），一个 Node 脚本 + 一个静态页就能补齐上游最大的缺口，不需要重造。更值得做的改进方向是：<strong>① 把心跳 cron 换成内容校验</strong>（检查每章五段是否齐备、README 索引是否与目录同步、财务数字是否有单位）；② <strong>补一份内容索引生成器</strong>（现在 70 篇问答零索引）；③ <strong>清理 31 章的模型自纠错残留</strong>；④ <strong>填掉 LICENSE 的版权占位符</strong>；⑤ 若要做多语，先译一章做最小验证（当前四语 README 没有真实海外读者价值）。</li>
+</ul>
+
+<h3>知识入口</h3>
+
+<table>
+<thead>
+<tr><th>资源</th><th>链接</th></tr>
+</thead>
+<tbody>
+<tr><td>DeepWiki</td><td><a href="https://deepwiki.com/XiaomingX/ai-money-maker-handbook">deepwiki.com/XiaomingX/ai-money-maker-handbook</a>（探测时返回 429 限流，未取得确定结果；纯文档仓库，预计索引价值有限）</td></tr>
+<tr><td>Zread.ai</td><td><a href="https://zread.ai/XiaomingX/ai-money-maker-handbook">zread.ai/XiaomingX/ai-money-maker-handbook</a>（返回 403，未收录）</td></tr>
+<tr><td>关联论文</td><td>无（不涉及学术研究）</td></tr>
+<tr><td>在线 Demo</td><td>无可运行 Demo（零代码）；最成熟的派生阅读站：<a href="https://dawai22.github.io/ai-money-maker-handbook/">dawai22.github.io/ai-money-maker-handbook</a>（514 章在线阅读 + 全文搜索 + 深色模式）</td></tr>
+<tr><td>作者内容站</td><td><a href="https://mp.jobleap4u.com/">mp.jobleap4u.com</a>（仓库 homepage，主打求职与热点，非本 repo 文档站）</td></tr>
+<tr><td>作者商业产品</td><td><a href="https://jobleap.cn/">jobleap.cn</a>（简栗科技主站）、<a href="https://uhaka.com/">uhaka.com</a>（AI Agent 小酒馆）</td></tr>
+</tbody>
+</table>
+
+</body>
+</html>
