@@ -1,93 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-13",
+    "last_run": "2026-12-15",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "hf:thinkingmachines/inkling-2-small",
-      "canonical_url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/ashhart/tensorfold",
-      "canonical_url": "https://github.com/ashhart/TensorFold",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/alishahryar1/free-claude-code",
-      "canonical_url": "https://github.com/Alishahryar1/free-claude-code",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/runwayml/praxis-1-oss",
-      "canonical_url": "https://github.com/runwayml/praxis-1-oss",
-      "event_date": "2026-11-11",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/agibottech/life",
-      "canonical_url": "https://github.com/AgibotTech/LIFE",
-      "event_date": "2026-11-11",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/experientiallabs/experiential",
-      "canonical_url": "https://github.com/experientiallabs/experiential",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/gy15901580825/argus",
-      "canonical_url": "https://github.com/gy15901580825/Argus",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/ifm-ai/pan2",
-      "canonical_url": "https://github.com/ifm-ai/PAN2",
-      "event_date": "2026-11-10",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/addyosmani/agent-skills",
-      "canonical_url": "https://github.com/addyosmani/agent-skills",
-      "event_date": "2026-11-12",
-      "date_seen": "2026-11-13"
-    },
-    {
-      "key": "github.com/alibaba/open-code-review",
-      "canonical_url": "https://github.com/alibaba/open-code-review",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-14"
-    },
-    {
-      "key": "github.com/backnotprop/plannotator",
-      "canonical_url": "https://github.com/backnotprop/plannotator",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-14"
-    },
-    {
-      "key": "github.com/block/buzz",
-      "canonical_url": "https://github.com/block/buzz",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-14"
-    },
-    {
-      "key": "github.com/tradermonty/claude-trading-skills",
-      "canonical_url": "https://github.com/tradermonty/claude-trading-skills",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-14"
-    },
-    {
-      "key": "https://huggingface.co/blog/allenai/xybench",
-      "canonical_url": "https://huggingface.co/blog/allenai/xybench",
-      "event_date": "2026-11-13",
-      "date_seen": "2026-11-14"
-    },
     {
       "key": "github.com/ag-ui-protocol/ag-ui",
       "canonical_url": "https://github.com/ag-ui-protocol/ag-ui",
@@ -1911,6 +1827,168 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/zhaoxuya520_reverse-skill",
       "event_date": "2026-12-13",
       "date_seen": "2026-12-13"
+    },
+    {
+      "key": "github.com/heygen-com/hyperframes",
+      "canonical_url": "https://github.com/heygen-com/hyperframes",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/heygen-com_hyperframes",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/heygen-com_hyperframes/",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/alishahryar1/free-claude-code",
+      "canonical_url": "https://github.com/Alishahryar1/free-claude-code",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/alishahryar1_free-claude-code",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/alishahryar1_free-claude-code/",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/alexsjones/llmfit",
+      "canonical_url": "https://github.com/AlexsJones/llmfit",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/alexsjones_llmfit",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/alexsjones_llmfit/",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/keygraphhq/shannon",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/keygraphhq_shannon",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/keygraphhq_shannon/",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/openai/skills",
+      "canonical_url": "https://github.com/openai/skills",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/openai_skills",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/openai_skills/",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/openai/openai-cookbook",
+      "canonical_url": "https://github.com/openai/openai-cookbook",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/omnimind-ai/omnibot",
+      "canonical_url": "https://github.com/omnimind-ai/OmniBot",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/omnimind-ai/omniinfer",
+      "canonical_url": "https://github.com/omnimind-ai/OmniInfer",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/fasterdecoding/medusa",
+      "canonical_url": "https://github.com/FasterDecoding/Medusa",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/samg-coder/procthreetree",
+      "canonical_url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/fishaudio/fish-realtime",
+      "canonical_url": "https://github.com/fishaudio/fish-realtime",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/saadkamal/opensky",
+      "canonical_url": "https://github.com/saadkamal/opensky",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/eschatialabs/localdive",
+      "canonical_url": "https://github.com/EschatiaLabs/localdive",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/ds-kimi/keytremor",
+      "canonical_url": "https://github.com/ds-kimi/keytremor",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/inspatio/inspatio-r2s2r",
+      "canonical_url": "https://github.com/inspatio/InSpatio-R2S2R",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/vanwayplus/open_solved_jepa",
+      "canonical_url": "https://github.com/vanwayplus/open_solved_jepa",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "hf:fishaudio/realtime1-mini-thinker",
+      "canonical_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "hf:fishaudio/realtime1-mini-atd",
+      "canonical_url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "hf:eschatialabs/deixis-4b",
+      "canonical_url": "https://huggingface.co/eschatialabs/Deixis-4B",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "hf:eschatialabs/deixis-0.8b",
+      "canonical_url": "https://huggingface.co/eschatialabs/Deixis-0.8B",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "https://huggingface.co/datasets/inspatio/r2s2r",
+      "canonical_url": "https://huggingface.co/datasets/inspatio/R2S2R",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
+    },
+    {
+      "key": "github.com/addyosmani/agent-skills",
+      "canonical_url": "https://github.com/addyosmani/agent-skills",
+      "event_date": "2026-12-15",
+      "date_seen": "2026-12-15"
     }
   ]
 }
