@@ -93,11 +93,11 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/nousresearch/hermes-agent",
     "language": "Python",
-    "stars": 271708,
-    "forks": 62450,
+    "stars": 272492,
+    "forks": 62477,
     "description": "The agent that grows with you",
-    "last_seen": "2026-12-14",
-    "trending_days": 34
+    "last_seen": "2026-12-15",
+    "trending_days": 35
   },
   {
     "name": "cathrynlavery/diagram-design",
@@ -440,6 +440,16 @@
     "trending_days": 20
   },
   {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 40672,
+    "forks": 2689,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-15",
+    "trending_days": 20
+  },
+  {
     "name": "TauricResearch/TradingAgents",
     "url": "https://github.com/tauricresearch/tradingagents",
     "language": "TypeScript",
@@ -467,16 +477,6 @@
     "forks": 50516,
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "last_seen": "2026-08-02",
-    "trending_days": 19
-  },
-  {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 39191,
-    "forks": 2784,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-14",
     "trending_days": 19
   },
   {
@@ -620,6 +620,16 @@
     "trending_days": 16
   },
   {
+    "name": "Alishahryar1/free-claude-code",
+    "url": "https://github.com/alishahryar1/free-claude-code",
+    "language": "Python",
+    "stars": 80248,
+    "forks": 12459,
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "last_seen": "2026-12-15",
+    "trending_days": 15
+  },
+  {
     "name": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
     "language": "Python",
@@ -637,6 +647,16 @@
     "forks": 449,
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "last_seen": "2026-06-06",
+    "trending_days": 15
+  },
+  {
+    "name": "openai/skills",
+    "url": "https://github.com/openai/skills",
+    "language": "Python",
+    "stars": 30057,
+    "forks": 2240,
+    "description": "Skills Catalog for Codex",
+    "last_seen": "2026-12-15",
     "trending_days": 15
   },
   {
@@ -687,16 +707,6 @@
     "forks": 11277,
     "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
     "last_seen": "2026-09-14",
-    "trending_days": 14
-  },
-  {
-    "name": "Alishahryar1/free-claude-code",
-    "url": "https://github.com/alishahryar1/free-claude-code",
-    "language": "Python",
-    "stars": 77109,
-    "forks": 12040,
-    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-    "last_seen": "2026-12-05",
     "trending_days": 14
   },
   {
@@ -777,16 +787,6 @@
     "forks": 8692,
     "description": "The official NGINX Open Source repository.",
     "last_seen": "2026-12-03",
-    "trending_days": 14
-  },
-  {
-    "name": "openai/skills",
-    "url": "https://github.com/openai/skills",
-    "language": "Python",
-    "stars": 26353,
-    "forks": 1768,
-    "description": "Skills Catalog for Codex",
-    "last_seen": "2026-09-08",
     "trending_days": 14
   },
   {
@@ -1160,6 +1160,16 @@
     "trending_days": 11
   },
   {
+    "name": "KeygraphHQ/shannon",
+    "url": "https://github.com/keygraphhq/shannon",
+    "language": "TypeScript",
+    "stars": 54295,
+    "forks": 6645,
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "last_seen": "2026-12-15",
+    "trending_days": 11
+  },
+  {
     "name": "microsoft/PowerToys",
     "url": "https://github.com/microsoft/powertoys",
     "language": "C",
@@ -1307,16 +1317,6 @@
     "forks": 4400,
     "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
     "last_seen": "2026-03-25",
-    "trending_days": 10
-  },
-  {
-    "name": "KeygraphHQ/shannon",
-    "url": "https://github.com/keygraphhq/shannon",
-    "language": "TypeScript",
-    "stars": 53466,
-    "forks": 6452,
-    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "last_seen": "2026-12-14",
     "trending_days": 10
   },
   {
@@ -2130,6 +2130,16 @@
     "trending_days": 7
   },
   {
+    "name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "language": "TypeScript",
+    "stars": 105314,
+    "forks": 9987,
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "last_seen": "2026-12-15",
+    "trending_days": 7
+  },
+  {
     "name": "huggingface/skills",
     "url": "https://github.com/huggingface/skills",
     "language": "Python",
@@ -2660,16 +2670,6 @@
     "trending_days": 6
   },
   {
-    "name": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "language": "TypeScript",
-    "stars": 55718,
-    "forks": 5033,
-    "description": "Write HTML. Render video. Built for agents.",
-    "last_seen": "2026-10-02",
-    "trending_days": 6
-  },
-  {
     "name": "HKUDS/DeepCode",
     "url": "https://github.com/hkuds/deepcode",
     "language": "Python",
@@ -3067,6 +3067,16 @@
     "forks": 594,
     "description": "Context retrieval for AI agents across apps and databases",
     "last_seen": "2025-11-10",
+    "trending_days": 5
+  },
+  {
+    "name": "AlexsJones/llmfit",
+    "url": "https://github.com/alexsjones/llmfit",
+    "language": "Rust",
+    "stars": 40952,
+    "forks": 2945,
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "last_seen": "2026-12-15",
     "trending_days": 5
   },
   {
@@ -3890,16 +3900,6 @@
     "trending_days": 4
   },
   {
-    "name": "AlexsJones/llmfit",
-    "url": "https://github.com/alexsjones/llmfit",
-    "language": "Rust",
-    "stars": 40246,
-    "forks": 2777,
-    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "last_seen": "2026-12-14",
-    "trending_days": 4
-  },
-  {
     "name": "alirezarezvani/claude-skills",
     "url": "https://github.com/alirezarezvani/claude-skills",
     "language": "Python",
@@ -4717,6 +4717,16 @@
     "forks": 1222,
     "description": "Self-hosted deployment platform",
     "last_seen": "2026-09-29",
+    "trending_days": 4
+  },
+  {
+    "name": "openai/openai-cookbook",
+    "url": "https://github.com/openai/openai-cookbook",
+    "language": "JupyterNotebook",
+    "stars": 78277,
+    "forks": 13259,
+    "description": "Examples and guides for using the OpenAI API",
+    "last_seen": "2026-12-15",
     "trending_days": 4
   },
   {
@@ -6320,16 +6330,6 @@
     "trending_days": 3
   },
   {
-    "name": "openai/openai-cookbook",
-    "url": "https://github.com/openai/openai-cookbook",
-    "language": "JupyterNotebook",
-    "stars": 70517,
-    "forks": 11835,
-    "description": "Examples and guides for using the OpenAI API",
-    "last_seen": "2026-01-04",
-    "trending_days": 3
-  },
-  {
     "name": "openclaw/openclaw-windows-node",
     "url": "https://github.com/openclaw/openclaw-windows-node",
     "language": "C#",
@@ -6457,6 +6457,16 @@
     "forks": 33841,
     "description": "The Python programming language",
     "last_seen": "2026-01-06",
+    "trending_days": 3
+  },
+  {
+    "name": "qbittorrent/qBittorrent",
+    "url": "https://github.com/qbittorrent/qbittorrent",
+    "language": "C++",
+    "stars": 42711,
+    "forks": 5166,
+    "description": "qBittorrent BitTorrent client",
+    "last_seen": "2026-12-15",
     "trending_days": 3
   },
   {
@@ -6760,6 +6770,16 @@
     "trending_days": 3
   },
   {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/hentai-park",
+    "language": "TypeScript",
+    "stars": 16110,
+    "forks": 1877,
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "last_seen": "2026-12-15",
+    "trending_days": 3
+  },
+  {
     "name": "typst/typst",
     "url": "https://github.com/typst/typst",
     "language": "Rust",
@@ -7017,6 +7037,16 @@
     "forks": 4012,
     "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
     "last_seen": "2025-10-12",
+    "trending_days": 2
+  },
+  {
+    "name": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "language": "Go",
+    "stars": 5201,
+    "forks": 710,
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "last_seen": "2026-12-15",
     "trending_days": 2
   },
   {
@@ -8087,6 +8117,16 @@
     "forks": 802,
     "description": "None",
     "last_seen": "2026-08-19",
+    "trending_days": 2
+  },
+  {
+    "name": "Genymobile/scrcpy",
+    "url": "https://github.com/genymobile/scrcpy",
+    "language": "C",
+    "stars": 158049,
+    "forks": 14527,
+    "description": "Display and control your Android device",
+    "last_seen": "2026-12-15",
     "trending_days": 2
   },
   {
@@ -9500,16 +9540,6 @@
     "trending_days": 2
   },
   {
-    "name": "qbittorrent/qBittorrent",
-    "url": "https://github.com/qbittorrent/qbittorrent",
-    "language": "C++",
-    "stars": 36918,
-    "forks": 4645,
-    "description": "qBittorrent BitTorrent client",
-    "last_seen": "2026-05-04",
-    "trending_days": 2
-  },
-  {
     "name": "QwenLM/Qwen-Agent",
     "url": "https://github.com/qwenlm/qwen-agent",
     "language": "Python",
@@ -9980,16 +10010,6 @@
     "trending_days": 2
   },
   {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/hentai-park",
-    "language": "TypeScript",
-    "stars": 11952,
-    "forks": 1541,
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "last_seen": "2026-12-14",
-    "trending_days": 2
-  },
-  {
     "name": "uber/ADR",
     "url": "https://github.com/uber/adr",
     "language": "Python",
@@ -10297,16 +10317,6 @@
     "forks": 378,
     "description": "Claude Desktop for Debian-based Linux distributions",
     "last_seen": "2026-04-18",
-    "trending_days": 1
-  },
-  {
-    "name": "abhinavxd/libredesk",
-    "url": "https://github.com/abhinavxd/libredesk",
-    "language": "Go",
-    "stars": 4261,
-    "forks": 544,
-    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-    "last_seen": "2026-12-14",
     "trending_days": 1
   },
   {
@@ -11620,16 +11630,6 @@
     "trending_days": 1
   },
   {
-    "name": "Genymobile/scrcpy",
-    "url": "https://github.com/genymobile/scrcpy",
-    "language": "C",
-    "stars": 141039,
-    "forks": 13034,
-    "description": "Display and control your Android device",
-    "last_seen": "2026-05-14",
-    "trending_days": 1
-  },
-  {
     "name": "geo-tp/ESP32-Bit-Pirate",
     "url": "https://github.com/geo-tp/esp32-bit-pirate",
     "language": "C++",
@@ -12037,6 +12037,16 @@
     "forks": 23,
     "description": "📺 Homebrew's official macOS GUI",
     "last_seen": "2026-09-15",
+    "trending_days": 1
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "language": "Rust",
+    "stars": 13322,
+    "forks": 2525,
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "last_seen": "2026-12-15",
     "trending_days": 1
   },
   {

@@ -382,6 +382,10 @@ entries:
   - uncategorized
   bitcoin_bitcoin:
   - uncategorized
+  bittersecurity_decepticon:
+  - ai-agent
+  - database
+  - security
   black-forest-labs_flux:
   - devtools
   - media-generation
