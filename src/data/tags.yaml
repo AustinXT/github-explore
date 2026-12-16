@@ -2269,6 +2269,9 @@ entries:
   - llm-inference
   - llm-training
   - trading-finance
+  qbittorrent_qbittorrent:
+  - workflow-automation
+  - protocol-spec
   qeeqbox_social-analyzer:
   - security
   quantconnect_lean:

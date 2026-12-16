@@ -3,21 +3,21 @@
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 331915,
-    "forks": 29696,
+    "stars": 338664,
+    "forks": 30211,
     "description": "An agentic skills framework & software development methodology that works.",
-    "last_seen": "2026-12-03",
-    "trending_days": 115
+    "last_seen": "2026-12-16",
+    "trending_days": 116
   },
   {
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 340313,
-    "forks": 28854,
+    "stars": 348531,
+    "forks": 29604,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-05",
-    "trending_days": 55
+    "last_seen": "2026-12-16",
+    "trending_days": 56
   },
   {
     "name": "affaan-m/ECC",
@@ -93,11 +93,11 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/nousresearch/hermes-agent",
     "language": "Python",
-    "stars": 272492,
-    "forks": 62477,
+    "stars": 273132,
+    "forks": 62587,
     "description": "The agent that grows with you",
-    "last_seen": "2026-12-15",
-    "trending_days": 35
+    "last_seen": "2026-12-16",
+    "trending_days": 36
   },
   {
     "name": "cathrynlavery/diagram-design",
@@ -153,11 +153,11 @@
     "name": "shiyu-coder/Kronos",
     "url": "https://github.com/shiyu-coder/kronos",
     "language": "Python",
-    "stars": 49102,
-    "forks": 8204,
+    "stars": 49518,
+    "forks": 8285,
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "last_seen": "2026-12-14",
-    "trending_days": 29
+    "last_seen": "2026-12-16",
+    "trending_days": 30
   },
   {
     "name": "HKUDS/CLI-Anything",
@@ -390,6 +390,16 @@
     "trending_days": 21
   },
   {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 41333,
+    "forks": 2731,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-16",
+    "trending_days": 21
+  },
+  {
     "name": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
     "language": "Rust",
@@ -437,16 +447,6 @@
     "forks": 6266,
     "description": "Open-Source Frontier Voice AI",
     "last_seen": "2026-11-05",
-    "trending_days": 20
-  },
-  {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 40672,
-    "forks": 2689,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-15",
     "trending_days": 20
   },
   {
@@ -1600,6 +1600,16 @@
     "trending_days": 9
   },
   {
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "language": "JavaScript",
+    "stars": 9317,
+    "forks": 1197,
+    "description": "OpenAI Plugins",
+    "last_seen": "2026-12-16",
+    "trending_days": 9
+  },
+  {
     "name": "OpenBB-finance/OpenBB",
     "url": "https://github.com/openbb-finance/openbb",
     "language": "Python",
@@ -1820,6 +1830,16 @@
     "trending_days": 8
   },
   {
+    "name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "language": "TypeScript",
+    "stars": 107112,
+    "forks": 10105,
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "last_seen": "2026-12-16",
+    "trending_days": 8
+  },
+  {
     "name": "jellyfin/jellyfin",
     "url": "https://github.com/jellyfin/jellyfin",
     "language": "C#",
@@ -1887,16 +1907,6 @@
     "forks": 9851,
     "description": "Ghidra is a software reverse engineering (SRE) framework",
     "last_seen": "2026-10-15",
-    "trending_days": 8
-  },
-  {
-    "name": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "language": "JavaScript",
-    "stars": 6088,
-    "forks": 816,
-    "description": "OpenAI Plugins",
-    "last_seen": "2026-09-09",
     "trending_days": 8
   },
   {
@@ -2127,16 +2137,6 @@
     "forks": 5207,
     "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
     "last_seen": "2026-02-21",
-    "trending_days": 7
-  },
-  {
-    "name": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "language": "TypeScript",
-    "stars": 105314,
-    "forks": 9987,
-    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "last_seen": "2026-12-15",
     "trending_days": 7
   },
   {
@@ -3980,6 +3980,16 @@
     "trending_days": 4
   },
   {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 16488,
+    "forks": 2924,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-16",
+    "trending_days": 4
+  },
+  {
     "name": "Blaizzy/mlx-audio",
     "url": "https://github.com/blaizzy/mlx-audio",
     "language": "Python",
@@ -4980,6 +4990,16 @@
     "trending_days": 4
   },
   {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/hentai-park",
+    "language": "TypeScript",
+    "stars": 17662,
+    "forks": 2058,
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "last_seen": "2026-12-16",
+    "trending_days": 4
+  },
+  {
     "name": "unclecode/crawl4ai",
     "url": "https://github.com/unclecode/crawl4ai",
     "language": "Python",
@@ -5317,16 +5337,6 @@
     "forks": 39699,
     "description": "Bitcoin Core integration/staging tree",
     "last_seen": "2026-12-06",
-    "trending_days": 3
-  },
-  {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/bittersecurity/decepticon",
-    "language": "Python",
-    "stars": 9977,
-    "forks": 1885,
-    "description": "Autonomous Hacking Agent for Red Team",
-    "last_seen": "2026-12-10",
     "trending_days": 3
   },
   {
@@ -6767,16 +6777,6 @@
     "forks": 149,
     "description": "Enterprise Architecture Governance & Vendor Procurement Toolkit",
     "last_seen": "2026-04-20",
-    "trending_days": 3
-  },
-  {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/hentai-park",
-    "language": "TypeScript",
-    "stars": 16110,
-    "forks": 1877,
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "last_seen": "2026-12-15",
     "trending_days": 3
   },
   {
@@ -8317,6 +8317,16 @@
     "forks": 620,
     "description": "Open-source All in One AI agent workspace. Run any agent — Claude Code, Codex — across your tools (100+ integrations + MCP), apps, browser, and files, with shared memory. Built-in models or BYOK.",
     "last_seen": "2026-08-14",
+    "trending_days": 2
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "url": "https://github.com/horizon-rust/horizon",
+    "language": "Rust",
+    "stars": 14153,
+    "forks": 2563,
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "last_seen": "2026-12-16",
     "trending_days": 2
   },
   {
@@ -11090,6 +11100,16 @@
     "trending_days": 1
   },
   {
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "language": "Rust",
+    "stars": 1989,
+    "forks": 223,
+    "description": "A fast, native Microsoft Teams chat client.",
+    "last_seen": "2026-12-16",
+    "trending_days": 1
+  },
+  {
     "name": "danielmiessler/LifeOS",
     "url": "https://github.com/danielmiessler/lifeos",
     "language": "TypeScript",
@@ -12037,16 +12057,6 @@
     "forks": 23,
     "description": "📺 Homebrew's official macOS GUI",
     "last_seen": "2026-09-15",
-    "trending_days": 1
-  },
-  {
-    "name": "horizon-rust/horizon",
-    "url": "https://github.com/horizon-rust/horizon",
-    "language": "Rust",
-    "stars": 13322,
-    "forks": 2525,
-    "description": "Minecraft 26.3 rewritten in Rust.",
-    "last_seen": "2026-12-15",
     "trending_days": 1
   },
   {
