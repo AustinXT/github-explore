@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：20 年 4.2 万 star：qBittorrent 为何不写协议栈",
+  "digest": "42.7k star、20 岁的 qBittorrent 不自写 BT 协议栈，只把 libtorrent 包成异步 Qt 事件世界。护城河全在胶水层：C 侧强制 Lua 超时沙箱、显式方法白名单 HTTP 服务器、增量同步协议。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
