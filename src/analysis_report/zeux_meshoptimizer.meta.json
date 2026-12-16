@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：一个人写 10 年：44 款 3A 大作共用的 meshoptimizer",
+  "digest": "zeux 独力 10 年、4,328 次提交打磨的 GPU 网格优化库，Khronos 官方 glTF 扩展、44 款 3A 大作默认选项。价值在「GPU 消费效率」：无锁 arena、零分配解码、多路径 meshlet 都能直接抄。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
