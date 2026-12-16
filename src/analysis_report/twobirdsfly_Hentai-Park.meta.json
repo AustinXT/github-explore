@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：1 人 7 周交付 5 端 102 个源：18K star 爆款的插件架构",
+  "digest": "单人 + AI agent 7 周交付 5 端、102 个站点源、18,347 star。值得抄的不是那 102 个源，而是把站点适配器标准化成可版本化插件协议：同一份 JS 运行时双宿主、站点逻辑与框架硬边界、本地优先崩溃恢复。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
