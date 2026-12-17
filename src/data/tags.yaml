@@ -2763,6 +2763,9 @@ entries:
   - uncategorized
   twitter_the-algorithm:
   - uncategorized
+  twobirdsfly_hentai-park:
+  - ai-agent
+  - protocol-spec
   typst_typst:
   - uncategorized
   ultralytics_ultralytics:
@@ -3013,6 +3016,8 @@ entries:
   zaidmukaddam_scira:
   - ai-agent
   - rag-search
+  zeux_meshoptimizer:
+  - uncategorized
   zhaoxuya520_reverse-skill:
   - ai-agent
   - devtools

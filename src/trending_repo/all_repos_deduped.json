@@ -3,18 +3,18 @@
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 338664,
-    "forks": 30211,
+    "stars": 331915,
+    "forks": 29696,
     "description": "An agentic skills framework & software development methodology that works.",
-    "last_seen": "2026-12-16",
-    "trending_days": 116
+    "last_seen": "2026-12-03",
+    "trending_days": 115
   },
   {
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 348531,
-    "forks": 29604,
+    "stars": 349439,
+    "forks": 29678,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "last_seen": "2026-12-16",
     "trending_days": 56
@@ -93,11 +93,11 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/nousresearch/hermes-agent",
     "language": "Python",
-    "stars": 273132,
-    "forks": 62587,
+    "stars": 272492,
+    "forks": 62477,
     "description": "The agent that grows with you",
-    "last_seen": "2026-12-16",
-    "trending_days": 36
+    "last_seen": "2026-12-15",
+    "trending_days": 35
   },
   {
     "name": "cathrynlavery/diagram-design",
@@ -153,11 +153,11 @@
     "name": "shiyu-coder/Kronos",
     "url": "https://github.com/shiyu-coder/kronos",
     "language": "Python",
-    "stars": 49518,
-    "forks": 8285,
+    "stars": 49102,
+    "forks": 8204,
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-    "last_seen": "2026-12-16",
-    "trending_days": 30
+    "last_seen": "2026-12-14",
+    "trending_days": 29
   },
   {
     "name": "HKUDS/CLI-Anything",
@@ -390,16 +390,6 @@
     "trending_days": 21
   },
   {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "language": "JavaScript",
-    "stars": 41333,
-    "forks": 2731,
-    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "last_seen": "2026-12-16",
-    "trending_days": 21
-  },
-  {
     "name": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
     "language": "Rust",
@@ -447,6 +437,16 @@
     "forks": 6266,
     "description": "Open-Source Frontier Voice AI",
     "last_seen": "2026-11-05",
+    "trending_days": 20
+  },
+  {
+    "name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "language": "JavaScript",
+    "stars": 40672,
+    "forks": 2689,
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "last_seen": "2026-12-15",
     "trending_days": 20
   },
   {
@@ -560,6 +560,16 @@
     "trending_days": 17
   },
   {
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "language": "Go",
+    "stars": 40421,
+    "forks": 1058,
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "last_seen": "2026-12-16",
+    "trending_days": 16
+  },
+  {
     "name": "asgeirtj/system_prompts_leaks",
     "url": "https://github.com/asgeirtj/system_prompts_leaks",
     "language": "JavaScript",
@@ -637,16 +647,6 @@
     "forks": 22618,
     "description": "Public repository for Agent Skills",
     "last_seen": "2026-11-10",
-    "trending_days": 15
-  },
-  {
-    "name": "aquasecurity/trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "language": "Go",
-    "stars": 35914,
-    "forks": 449,
-    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "last_seen": "2026-06-06",
     "trending_days": 15
   },
   {
@@ -1040,6 +1040,16 @@
     "trending_days": 12
   },
   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "language": "HTML",
+    "stars": 71103,
+    "forks": 7015,
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "last_seen": "2026-12-16",
+    "trending_days": 12
+  },
+  {
     "name": "simstudioai/sim",
     "url": "https://github.com/simstudioai/sim",
     "language": "TypeScript",
@@ -1207,16 +1217,6 @@
     "forks": 16270,
     "description": "Protocol Buffers - Google's data interchange format",
     "last_seen": "2026-09-02",
-    "trending_days": 11
-  },
-  {
-    "name": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "language": "HTML",
-    "stars": 60193,
-    "forks": 6042,
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "last_seen": "2026-06-25",
     "trending_days": 11
   },
   {
@@ -1603,8 +1603,8 @@
     "name": "openai/plugins",
     "url": "https://github.com/openai/plugins",
     "language": "JavaScript",
-    "stars": 9317,
-    "forks": 1197,
+    "stars": 9928,
+    "forks": 1253,
     "description": "OpenAI Plugins",
     "last_seen": "2026-12-16",
     "trending_days": 9
@@ -1833,8 +1833,8 @@
     "name": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "language": "TypeScript",
-    "stars": 107112,
-    "forks": 10105,
+    "stars": 108350,
+    "forks": 10203,
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "last_seen": "2026-12-16",
     "trending_days": 8
@@ -3350,6 +3350,16 @@
     "trending_days": 5
   },
   {
+    "name": "jamwithai/production-agentic-rag-course",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "language": "Python",
+    "stars": 10834,
+    "forks": 2346,
+    "description": "None",
+    "last_seen": "2026-12-16",
+    "trending_days": 5
+  },
+  {
     "name": "kestra-io/kestra",
     "url": "https://github.com/kestra-io/kestra",
     "language": "Java",
@@ -3983,8 +3993,8 @@
     "name": "BitterSecurity/Decepticon",
     "url": "https://github.com/bittersecurity/decepticon",
     "language": "Python",
-    "stars": 16488,
-    "forks": 2924,
+    "stars": 17664,
+    "forks": 3114,
     "description": "Autonomous Hacking Agent for Red Team",
     "last_seen": "2026-12-16",
     "trending_days": 4
@@ -4417,16 +4427,6 @@
     "forks": 18719,
     "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
     "last_seen": "2026-03-08",
-    "trending_days": 4
-  },
-  {
-    "name": "jamwithai/production-agentic-rag-course",
-    "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "language": "Python",
-    "stars": 9319,
-    "forks": 2061,
-    "description": "None",
-    "last_seen": "2026-10-03",
     "trending_days": 4
   },
   {
@@ -4987,16 +4987,6 @@
     "forks": 13407,
     "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
     "last_seen": "2026-05-23",
-    "trending_days": 4
-  },
-  {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/hentai-park",
-    "language": "TypeScript",
-    "stars": 17662,
-    "forks": 2058,
-    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "last_seen": "2026-12-16",
     "trending_days": 4
   },
   {
@@ -6780,6 +6770,16 @@
     "trending_days": 3
   },
   {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/hentai-park",
+    "language": "TypeScript",
+    "stars": 16110,
+    "forks": 1877,
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "last_seen": "2026-12-15",
+    "trending_days": 3
+  },
+  {
     "name": "typst/typst",
     "url": "https://github.com/typst/typst",
     "language": "Rust",
@@ -8170,6 +8170,16 @@
     "trending_days": 2
   },
   {
+    "name": "gofiber/fiber",
+    "url": "https://github.com/gofiber/fiber",
+    "language": "Go",
+    "stars": 40618,
+    "forks": 2293,
+    "description": "⚡️ Express inspired web framework written in Go",
+    "last_seen": "2026-12-16",
+    "trending_days": 2
+  },
+  {
     "name": "goharbor/harbor",
     "url": "https://github.com/goharbor/harbor",
     "language": "Go",
@@ -8323,8 +8333,8 @@
     "name": "horizon-rust/horizon",
     "url": "https://github.com/horizon-rust/horizon",
     "language": "Rust",
-    "stars": 14153,
-    "forks": 2563,
+    "stars": 14718,
+    "forks": 2601,
     "description": "Minecraft 26.3 rewritten in Rust.",
     "last_seen": "2026-12-16",
     "trending_days": 2
@@ -11103,8 +11113,8 @@
     "name": "danieldaeschle/rusty-teams",
     "url": "https://github.com/danieldaeschle/rusty-teams",
     "language": "Rust",
-    "stars": 1989,
-    "forks": 223,
+    "stars": 2499,
+    "forks": 287,
     "description": "A fast, native Microsoft Teams chat client.",
     "last_seen": "2026-12-16",
     "trending_days": 1
@@ -11727,16 +11737,6 @@
     "forks": 25499,
     "description": "Godot Engine – Multi-platform 2D and 3D game engine",
     "last_seen": "2026-06-01",
-    "trending_days": 1
-  },
-  {
-    "name": "gofiber/fiber",
-    "url": "https://github.com/gofiber/fiber",
-    "language": "Go",
-    "stars": 37873,
-    "forks": 1871,
-    "description": "⚡️ Express inspired web framework written in Go",
-    "last_seen": "2025-09-24",
     "trending_days": 1
   },
   {
@@ -14510,6 +14510,16 @@
     "trending_days": 1
   },
   {
+    "name": "vllm-project/vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "language": "Python",
+    "stars": 3336,
+    "forks": 3054,
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "last_seen": "2026-12-16",
+    "trending_days": 1
+  },
+  {
     "name": "vudovn/ag-kit",
     "url": "https://github.com/vudovn/ag-kit",
     "language": "TypeScript",
@@ -14697,6 +14707,16 @@
     "forks": 1053,
     "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
     "last_seen": "2025-10-06",
+    "trending_days": 1
+  },
+  {
+    "name": "Zaneris/passenger",
+    "url": "https://github.com/zaneris/passenger",
+    "language": "C#",
+    "stars": 1822,
+    "forks": 133,
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "last_seen": "2026-12-16",
     "trending_days": 1
   },
   {
