@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：8天7286星：GPUI凭什么让Discord弃用Electron",
+  "digest": "Zed 用了五年的 GPU 渲染 UI 框架独立开源：无 Virtual DOM、无 diffing，用 Metal/D3D11/wgpu 画到 GPU 上。8 天 7,286 star，Discord 弃用 Electron 改用它。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}

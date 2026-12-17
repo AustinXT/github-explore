@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body { max-width: 680px; margin: 0 auto; padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e; background: #fff; }
+p { font-size: 15px !important; line-height: 2 !important; margin: 0 !important;
+    padding: 0.5em 1.2em !important; text-align: justify !important; }
+p + p { margin-top: 0 !important; }
+h2 { font-size: 18px !important; color: #e51f42 !important; text-align: center !important;
+    margin: 24px 0 !important; padding: 0 !important; }
+h3 { font-size: 15px !important; font-weight: bold !important; color: #3e3e3e !important;
+    text-align: left !important; margin: 16px 0 !important; padding: 0 0 0 1.2em !important; }
+h4 { font-size: 15px !important; color: rgb(0,122,170) !important; margin: 12px 0 8px 0 !important; }
+ul, ol { padding-left: 2em !important; margin: 1em 0 !important; font-size: 15px !important; }
+li { margin: 0.5em 0 !important; line-height: 1.8em !important; font-size: 15px !important;
+    color: #3e3e3e !important; }
+ul ul, ul ol, ol ul, ol ol { margin: 0 !important; padding-left: 1.2em !important; }
+blockquote { border-left: 4px solid #888 !important; padding: 8px 16px !important;
+    margin: 1em 0 !important; color: #666 !important; background: #f9f9f9 !important; }
+blockquote > p { margin: 0.5em 0 !important; padding: 0 !important; }
+pre { font-size: 14px !important; line-height: 1.4em !important; color: #3e3e3e !important;
+    background: #f8f8f8 !important; padding: 12px 16px !important; border-radius: 4px !important;
+    overflow: auto !important; margin: 1em 0 !important; }
+code { background: #f4f4f4 !important; color: #c7254e !important; padding: 2px 4px !important;
+    border-radius: 3px !important; font-size: 90% !important; }
+pre code { background: transparent !important; color: inherit !important; padding: 0 !important; }
+strong { font-weight: bold !important; color: #3e3e3e !important; }
+a { color: rgb(0,122,170) !important; text-decoration: none !important; }
+img { max-width: 100% !important; height: auto !important; display: block !important;
+    margin: 1em auto !important; border-radius: 4px !important; }
+table { border-collapse: collapse !important; width: 100% !important; margin: 1em 0 !important;
+    font-size: 14px !important; }
+th, td { border: 1px solid #ddd !important; padding: 6px 10px !important; text-align: left !important; }
+th { background: #f4f4f4 !important; font-weight: bold !important; }
+hr { border: none !important; border-top: 1px solid #ddd !important; margin: 1.5em 0 !important; }
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/zed-industries/gpui">https://github.com/zed-industries/gpui</a></p>
+</blockquote>
+<h2>一句话总结</h2>
+<p>Zed 编辑器团队把内部用了五年的 GPU 渲染 UI 框架独立开源：一个没有 Virtual DOM、没有 diffing、直接调用 Metal/D3D11/wgpu 画到 GPU 上的 Rust 桌面 UI 框架，核心负载只有一个——让重度重绘的文本界面在 8.33 毫秒帧预算内画完。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>8 天 7,286 star 的爆发不是偶然：</strong>项目真正起点是 2021-02-20，但独立成仓只在 2026-12-09（官方博客《GPUI Has Its Own Repository》）。Zed 97k star + Discord「Project Phoenix」弃用 Electron 改用 GPUI（早期 Windows 构建 290MB，原方案 600MB–2GB）三重信号叠加，8 天把一个原本躺在别人仓库里的 crate 推成了 Rust GUI 领域的新选项。</li><li><strong>它占的是一条没人占的断层线：</strong>Rust GUI 生态三选一——egui 太像开发工具、iced 太学术、Tauri 是 Web 壳。GPUI 抢的是「专业工具级高性能原生 UI」这一层（Electron/Qt/Flutter 的地盘），这一层它几乎无对手，Discord 的选型就是证明。</li><li><strong>它的方法论比它的代码更值得抄：</strong>「读取即追踪」的依赖收集、双区间帧重放的视图缓存、用 oracle 对比验证缓存正确性、确定性种子调度器——把「感觉很快」变成「可证明不慢」的一整套工程手法，写在 <code>AGENTS.md</code> 和 5 个自建 agent skill 里，连「测试必须先确认它会失败」都成了硬性规范。</li></ol>
+<h2>项目展示</h2>
+<p><img alt="Zed 命令面板 —— GPUI 在生产环境的真实渲染" src="https://zed.dev/img/features/command-palette.jpg"/>
+Zed 的命令面板。GPUI 并不是玩具框架，Zed 与 Delta 的每一毫秒都在用它跑</p>
+<p><a href="https://gpui.rs/">GPUI 在线 WASM Counter Demo</a>
+gpui.rs 首页内置可交互的 WASM demo，浏览器里直接跑 GPUI 写的 Rust 代码</p>
+<p><img alt="Zed showcase" src="https://cdn.zed.dev/gpui.rs/built-with-examples/zed.png"/>
+Zed —— 97k star 的代码编辑器，GPUI 的第一个也是最重的用户</p>
+<p><img alt="Delta showcase" src="https://cdn.zed.dev/gpui.rs/built-with-examples/delta.png"/>
+Delta —— Zed 团队的第二个商业产品（AI 协作编码），跑在 GPUI 上，含 Web 版本</p>
+<p><img alt="Quick Start 窗口" src="https://raw.githubusercontent.com/zed-industries/gpui/main/docs/src/assets/quick-start.png"/>
+GPUI Quick Start 窗口，<code>.flex().gap_3().px_3().bg(...)</code> 这套 Tailwind 式方法链样式的实际样子</p>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/zed-industries/gpui">https://github.com/zed-industries/gpui</a></td>
+</tr>
+<tr>
+<td>许可证</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>7,286 / 308（watcher 33）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>209,194 行（Rust 93.3%、YAML 2.6%、JavaScript 1.3%、WGSL/HLSL/Metal 合计 2.0%）</td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>69.9 个月（首次提交 2021-02-20；独立成仓 2026-12-09，仅 8 天）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>密集开发（近 30 天 356 个 commit，约 11.9/天；近 90 天 517 个）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>小团队 + 社区驱动（498 位贡献者，Top 贡献者占 15.3%，Top 6 全是 Zed 联创/核心）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>小众精品向大众热门跃迁的独角兽（8 天 0 → 7.3k star，爆发型增长）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码[优秀] 文档[优秀] 测试[充分]</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ 读数注意：7,286 star 与 234 个 open issue、69 个 open PR 并存。star 增速远超社区成熟度（Linux/Wayland 与文本渲染 bug 大量积压），官方文档刚上线。真实使用量看 crates.io：gpui 近 90 天 527,143 次下载，而社区组件库 gpui-component 达 1,192,005 次——<strong>本体 2.26 倍</strong>。官方缺组件库才是最真实的痛点。</p>
+</blockquote>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>Zed Industries 组织，前 Atom 编辑器团队，2021-02-20 建号（账号年龄 5.8 年，正是为 GPUI 而建），粉丝 6,295、146 个公开仓库。核心成员 as-cii / Nathan Sobo / Max Brunsfeld / Mikayla Maki / Conrad Irwin / Veykril 全员在场——Atom 团队出身让他们天然理解「编辑器每帧都在重绘文本」这个负载的特殊性。</p>
+<p>背景推断：GPUI 不是「做个 Rust GUI 框架」，而是<strong>为「编辑器 = 极度重绘的文本界面」自研的 GPU 渲染层</strong>。这决定了它的一切取舍——布局的通用性从来不是优先级，「一个重度重绘的文本场景下每帧 8ms 内画完」才是。</p>
+<h3>问题判断</h3>
+<p><strong>纯 dogfooding，而且是极端 dogfooding。</strong> 2021-02-20 的首次提交就是为 Zed 而写，不是先造框架再找场景。中间还经历过一次「GPUI → GPUI 2」的推倒重来（2024-01-03「Remove 2 suffix from gpui」合并回主线），证明团队敢于把整个框架重写。</p>
+<p>时机为什么是 2026-12：
+- <strong>技术债到期</strong>——GPUI 从第一天起就是独立 crate（crates.io 上一直有 <code>gpui</code>），只是代码物理上住在 Zed 仓库里。独立成仓是「把事实上独立的模块变成法律上独立的模块」。
+- <strong>生态已存在但无处安放</strong>——<code>Awesome GPUI</code> 目录（已收录 353 个项目）、gpui.rs 官网、Discord #gpui 频道、GitHub Discussions、独立成仓的前提是「有社区但没地方放社区」。
+- <strong>Delta 需要自己的 UI 层</strong>——README 第一句就是 "from the creators of Zed and Delta"。GPUI 独立成仓是 Delta 基础设施开源化的第一步。</p>
+<p>一个值得注意的巧合：Sobo 明确说叙事的转折点是「That changed with Opus 4.5」。结合仓库里 <code>AGENTS.md</code>（一整份给 agent 的 API 陷阱清单）、<code>.agents/skills/</code> 下 5 个自建 skill、<code>website/src/components/home/LiveCounter.astro</code>（编译进官网的实时 Rust 计数器）、<code>hot_reload.rs</code> 集成 <code>subsecond</code> 做函数级热补丁——<strong>GPUI 独立成仓与「Claude 能在 GPUI 上写对代码」是同一件事的两面</strong>。GPUI 的 API 表面是 Rust 生态里最 AI 不友好的一类：大量 builder 方法链、trait 泛型、生命周期与借用规则交织、没有运行时错误提示。作者的解法不是把 API 设计得让 agent 天然写对，而是<strong>把 API 的陷阱显式写下来</strong>。</p>
+<h3>解法哲学</h3>
+<p><strong>① 选「功能完整」，但用「复杂度必须配得上受益人数」当闸门。</strong> CONTRIBUTING.md 写得很直白：<em>"Features whose complexity outweighs their benefit, in our judgement, for the number of people who would use them."</em>——按受益人数加权取舍，不是按技术优雅度。但 GPUI 的功能面同时极宽（IME 输入法、屏幕捕获、Wayland layer-shell、AccessKit 无障碍、SwiftShader headless 渲染器、视觉回归测试、火焰图 profiler、确定性测试调度器）。矛盾的解法在 <code>docs/feature-process.md</code>：新特性必须先在 Discussion 对齐，且必须逐条回答一份 8 项清单（公共 API 兼容 / Actions 输入焦点 / 无障碍 / 平台差异 / 渲染与性能 / 生命周期 / 安全 / 测试与文档）。这把「复杂度」外化成一张必须逐条回答的表格。</p>
+<p><strong>② 明显偏性能，但用「可诊断性」补偿易用性。</strong> 补偿不是「少写点代码」，而是给性能问题配齐诊断工具：<code>profiler/</code>（帧日志、hang 检测、action 统计）、<code>inspector.rs</code>（运行时元素树检查器，每个元素带 <code>source_location</code> 可点击跳源码）、<code>randomized_element_tree.rs</code>（种子化随机树做基准与属性测试）、<code>gpui-bench</code> skill（明确禁止假时钟、假文件系统、并发跑 measured benchmark、5 分钟硬超时）。</p>
+<p><strong>③ 开放与控制之间找「共同治理」这个第三选项。</strong> Apache-2.0、15 个 crate 在 crates.io、无 open-core 分层；但同时「新的核心特性须先开 Discussion」「PR 标题必须带 crate 前缀」（<code>gpui_platform_windows:</code>、<code>sum_tree:</code>），说明维护者要靠前缀判断改动的 blast radius；「已与采用方公司讨论共享 stewardship」。类比 Linux 内核：代码人人可读可改，但谁定义 <code>Entity</code> 语义只有 Zed 团队。</p>
+<p><strong>④ 明确不做什么</strong>（对比竞品的主动取舍）：</p>
+<table>
+<thead>
+<tr>
+<th>不做</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Virtual DOM / diffing</td>
+<td>在重度重绘场景 diff 的收益为负；README 把它当<strong>差异化卖点</strong>而非遗漏</td>
+</tr>
+<tr>
+<td>Hooks</td>
+<td>用 Rust 原生的 <code>Context&lt;T&gt;</code> + <code>cx.notify()</code> 替代，<code>Context</code> 是编译期类型化的</td>
+</tr>
+<tr>
+<td>即时模式</td>
+<td><code>Entity</code> + 显式生命周期，避免每帧重建整棵树</td>
+</tr>
+<tr>
+<td>内置动画/路由/状态管理/HTTP</td>
+<td>完全不管，Zed 自己做（<code>elements/animation.rs</code> 只给 <code>AnimationExt</code>，实际动画由 spring 物理提供）</td>
+</tr>
+</tbody>
+</table>
+<h3>战略图景</h3>
+<p><strong>基础设施层，不是产品层。</strong> GPUI 本身无商业化（Apache-2.0、无遥测、无付费层），它服务两个商业目标：降低 Zed 的开发成本；为 Delta 造基础设施（Delta 有 Web 版本，这就是 <code>gpui_platform_web</code> 成为 2026 年增量投入重心的原因——208 次修改）。</p>
+<p>开源策略是<strong>「代码完全开放 + 架构决策集中」</strong>：不是 open-core（没有功能分层收费），但也不是中立基金会（没有中立治理）。信任护城河在这里是真实的——Zed 已经跑了 5 年多，GPUI 扛住了真实编辑器负载。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<p><strong>1. 双区间帧重放驱动的视图缓存（新颖度 4/5 · 实用性 5/5 · 可迁移性 高）</strong>
+每个缓存视图占据 prepaint 状态和 paint 状态各自的一段连续区间。不脏时 GPUI <strong>不重新执行它的 render</strong>，而是把上一帧的 hitbox、tooltip_request、element_state、text layout、dispatch_tree 子树、scene primitive、cursor_style、input_handler、mouse_listener 按索引切片搬到新帧（<code>window/replay.rs</code> + <code>Scene::replay</code>）。Flutter 的 <code>RepaintBoundary</code> 是语义等价物，但 Flutter 用 <code>shouldRepaint</code> 回调 + layer tree，GPUI 用「区间 + 索引搬移」，更接近 GPU 帧缓冲的思维。
+<em>适用场景：离屏渲染 / GPU 帧缓存 / 增量合成。</em></p>
+<p><strong>2. 「读取即追踪」的自动依赖收集（新颖度 4/5 · 实用性 5/5）</strong>
+<code>EntityMap::read_inner</code> 在每次实体读取时把 <code>EntityId</code> 插入当前访问作用域；作用域是栈式的，<code>frame</code> 集合持有本帧全部访问，<code>scopes</code> 栈让每个子树能独立收集自己的依赖集。这让 GPUI 在<strong>没有 Virtual DOM、没有写屏障</strong>的前提下仍然知道「哪个窗口依赖哪个实体」，且能对缓存视图做<strong>依赖集的精确 replay</strong>。
+<em>适用场景：任何「显式状态 + 细粒度失效」的框架。</em></p>
+<p><strong>3. 「无状态视图不允许被缓存」的 API 可见性设计（新颖度 4/5）</strong>
+<code>ViewElement::cached()</code> 被刻意设为 <code>pub(crate)</code>，源码注释写明理由：<em>"Caching is only sound for entity-backed views, where <code>Context::notify</code> is the contract that busts the cache. A stateless view has no such contract, so a frozen subtree could never be invalidated."</em> ——<strong>API 的可见性由正确性不变式倒推出来</strong>，这是很少见的做法。</p>
+<p><strong>4. 把「缓存正确性」当作可证伪属性来测（新颖度 4/5）</strong>
+<code>randomized_element_tree.rs</code> 用同一个种子生成两棵相同的树，一棵开缓存、一棵强制全量刷新，然后断言两者的 Scene 相等（属性测试 <code>cached_updates_match_forced_refresh</code> / <code>cached_frames_match_forced_refresh</code>）。这把「缓存优化不改变语义」从信仰变成了可复现的测试。</p>
+<p><strong>5. <code>cfg_select!</code> 作为「新增平台必须补兜底」的编译期保险（新颖度 3/5 · 实用性 4/5）</strong>
+用 Rust std 的 <code>cfg_select!</code> 宏（取第一个匹配 arm，要求 <code>_</code> 兜底）替代一串 <code>#[cfg]</code> + 手写 <code>not(any(...))</code>。AGENTS.md 把这条写成硬规则：<em>"adding a platform can't leave a target matching two blocks or none."</em> ——<strong>把一类 bug 从「靠 code review」变成「靠类型」</strong>。</p>
+<p><strong>6. <code>PaddedBool32</code> 与「GPU 结构体零填充」的显式契约（新颖度 3/5）</strong></p>
+<pre><code class="language-rust">/// A boolean stored as a `u32` so that GPU-facing structs contain no
+/// compiler-inserted padding bytes, which would be undefined behavior to
+/// reinterpret as `&amp;[u8]` when writing instance buffers.
+#[repr(transparent)]
+pub struct PaddedBool32(u32);
+</code></pre>
+<p>把 C++/HLSL 的对齐规则带回 Rust 并内建到类型系统里。</p>
+<p><strong>7. 跨域知识融合：把游戏引擎的「帧预算」引入 GUI 框架（新颖度 4/5）</strong>
+120fps / 8.33ms 帧预算、<code>Scene → Batch → DrawCall</code> 三层、append-only 帧缓冲不变式（AGENTS.md：<em>"Frame buffers that cached views index by recorded ranges are append-only"</em>）、frame journal / hang 检测——这些都不是 Web GUI 框架的词汇。GPUI 把它们带进了一个「看起来像 React」的 API 之下。</p>
+<p><strong>8. <code>PathHash</code> 增量路径哈希（新颖度 3/5）</strong>
+<code>PathHash::extend</code> 用 FxHasher 增量折叠元素 id 路径，窗口维护 id 栈每个前缀的哈希，于是「相同元素路径」可以 O(1) 判定并<strong>同时</strong>复用 Taffy 布局节点、AccessKit node id、<code>ViewCacheKey</code> 的作用域。</p>
+<p><strong>9. <code>Refineable</code> —— 用 derive 宏把「层级样式覆盖」编码进类型（新颖度 3/5）</strong>
+<code>Style</code> → <code>StyleRefinement</code>，每个字段是 <code>Option&lt;T&gt;</code>（<code>None</code> = 不覆盖），<code>Cascade</code> 表达优先级合并，<code>subtract</code> 表达 diff。把 CSS 层叠 / Tailwind merge 的语义定义在类型层。</p>
+<h3>可复用的模式与技巧</h3>
+<ol><li><strong>读取即追踪的依赖收集</strong> — 读取时挂钩子收集依赖；作用域栈支持「子树依赖集」。<em>适用：细粒度失效框架、缓存审计。</em></li><li><strong>双区间帧重放</strong> — 把可重用的状态组织成连续区间，脏时整段搬移而非重算。<em>适用：GPU 帧缓存、离屏画布增量更新、DOM layer tree。</em></li><li><strong>缓存键 = 所有影响输出的输入</strong> — GPUI 的 <code>ViewCacheKey { bounds, content_mask, text_style, rem_size, opacity }</code>，并写进 AGENTS.md 作为强制检查项。<em>适用：任何 memoization 层，配套「加字段时必须同步改缓存键」的纪律。</em></li><li><strong>用 oracle 对比验证缓存正确性</strong> — 同一输入跑「缓存版」与「强制刷新版」，断言输出一致。<em>适用：任何引入缓存/增量计算的框架。</em></li><li><strong>确定性种子调度器</strong> — 可控时钟 + 可控队列 + <code>SEED</code>/<code>ITERATIONS</code> 环境变量 + panic 捕获打印失败种子。<em>适用：任何有异步调度的系统。</em></li><li><strong>「坏掉的测试不算测试」纪律</strong> — AGENTS.md 明文：<em>"A new test that passes has not yet shown that it checks anything. Break the code it covers by hand... If it still passes, it is not exercising the branch you meant it to."</em></li><li><strong>平台差异用「共享测试 + 允许实现差异」表达</strong> — <code>crates/gpui_platform/tests/text_system.rs</code> 对 CoreText/DirectWrite/cosmic-text 跑同一份输入，断言相同行为但允许不同 glyph ID。</li><li><strong>feature 门面 crate 收敛矩阵复杂度</strong> — 用户只面对一个 crate 的 feature 列表，内部按 target 选后端。</li><li><strong><code>cfg_select!</code> 兜底强制</strong> — 要求每个 target 选择实现时写一个带 <code>_</code> 臂的 <code>cfg_select!</code>。</li><li><strong>帧级 arena + 作用域计数</strong> — <code>begin_scope</code>/<code>end_scope</code> 保证嵌套 draw（Windows 上重入的窗口过程）不会提前释放外层仍引用的内存。<code>Interactivity</code> 超 1KB 放进 arena 而非 <code>Box</code>，因为 builder 方法链每次按值移动 <code>Div</code>，堆分配会拷贝一 KB。</li><li><strong>IR 层批处理</strong> — <code>Scene</code> 收集 9 种 primitive → 按 <code>DrawOrder</code> 排序 → 输出连续同类型区间给后端，一次 draw call 画一批。</li><li><strong>增量路径哈希</strong> — 用前缀哈希做 O(1) 的「相同逻辑路径」判定。</li><li><strong>「双类型 + Option 字段」的精修模式</strong> — <code>Style</code>/<code>StyleRefinement</code> + <code>Cascade</code>。<em>适用：任何层叠配置系统。</em></li><li><strong>持久化带摘要树</strong> — <code>SumTree</code>（<code>Summary</code> + 多维 <code>Dimension</code> + <code>Cursor</code> + <code>Bias</code>）。<em>适用：文本 buffer、协作编辑、可变长序列的增量定位。</em></li><li><strong>元素级局部状态</strong> — <code>use_state</code> / <code>use_keyed_state</code>，<code>ElementId::CodeLocation(Location::caller())</code> 作隐式 key，不必把状态提升到父 view。</li></ol>
+<h3>关键设计决策</h3>
+<p><strong>决策 1：<code>cx.notify()</code> + 读取即追踪</strong>
+- 问题：状态变了，谁需要重画？React 用 VDOM diff，立即模式用全量重建。
+- 方案：三段式——<code>Entity&lt;T&gt;</code> 是 <code>Box&lt;dyn Any&gt;</code> + 引用计数；读取时把 <code>entity_id</code> 塞进当前访问作用域；<code>notify()</code> 把实体标脏并<strong>只唤醒那些这一帧真的访问过它的窗口</strong>（<code>tracked_entities: FxHashMap&lt;WindowId, FxHashSet&lt;EntityId&gt;&gt;</code> 过滤）。
+- Trade-off：牺牲了写屏障的等价物——每次 <code>entity.read()</code> 都要往 HashSet 插一个 EntityId，成本与「实际改了多少字段」完全无关。换来的是框架<strong>确实知道</strong>依赖图，不是猜。
+- 可迁移性：<strong>高</strong>。Rust 的 <code>&amp;mut</code> 独占借用在这里既是助力（不存在别名写）也是负担（无法静态推导「哪个字段变了」，只能退化成「整个实体脏了」）。</p>
+<p><strong>决策 2：视图缓存 = 双区间重放</strong>
+- 问题：窗口里哪部分子树可以跳过重画？3000 行编辑器滚一像素要重画多少？
+- 方案：<code>Entity::cached(style)</code> 把子树冻成预渲染区间；<code>dirty_views</code> + 祖先链标记（<code>mark_view_dirty</code> 沿 <code>view_path_reversed</code> 上溯，已脏则早退）；缓存失效判据是 <code>ViewCacheKey</code> 匹配 + 视图未脏 + 非 refresh。
+- Trade-off：牺牲「缓存键必须手工维护」——AGENTS.md 警告 <em>"Anything that changes what a cached view paints, such as inherited opacity, must be part of its reuse key"</em>，这是一个靠人守的不变式。换来子树粒度的重绘跳过。
+- 可迁移性：<strong>高</strong>。</p>
+<p><strong>决策 3：布局 = Taffy(Flexbox) + 自建 LayoutCache</strong>
+- 问题：Flexbox 算法成熟，但需要跨帧缓存 + GPUI 特有样式 + 「测量函数按 key 复用」语义。
+- 方案：底层用 <code>taffy</code> 0.16.1；GPUI 自维护 <code>LayoutCache</code>（<code>scopes: FxHashMap&lt;PathHash, LayoutScope&gt;</code> + 节点复用池 <code>free_nodes</code>）；<code>request_keyed_measured_layout</code> 提供复用语义，且同类型 measure <strong>就地替换避免 Box 分配</strong>；scale factor 变化时整体失效。
+- Trade-off：多了一层需要与 Taffy 内部状态保持一致的抽象，且 <code>mark_dirty</code> 依赖 Taffy 不返回错误（<code>EXPECT_MESSAGE = "we should avoid taffy layout errors by construction if possible"</code>）。换来<strong>跨帧的 Flexbox 布局缓存</strong>（浏览器做不到，因为浏览器整棵 DOM 每帧重排）。
+- 可迁移性：<strong>高</strong>。</p>
+<p><strong>决策 4：文本渲染全自研</strong>
+- 问题：一个编辑器一帧要排版、整形、着色、上传几千个 glyph，还要处理字体回退、双向文本、字形簇（emoji 组合）、彩色字体（COLRv1）、亚像素抗锯齿。
+- 方案：三套平台整形器（macOS CoreText / Windows DirectWrite / Linux+Web cosmic-text）；平台无关的 <code>PlatformTextSystem</code> trait；atlas 分三种 kind（<code>Monochrome</code> / <code>Polychrome</code> / <code>Subpixel</code>）；<code>MissingGlyphSink</code> 把「字形缺失」当一等公民交给应用决定 fallback 策略。合计 9,713 行。
+- Trade-off：牺牲巨大的自维护负担（三套整形器行为不一致，所以要写共享测试），换来<strong>唯一能让「直接 GPU 绘制」在文本上成立的路子</strong>——WebView 方案永远做不到把文本整形纳入自己的帧预算。
+- 可迁移性：<strong>中</strong>（分层思路可迁移，代码量不适合轻量项目）。</p>
+<p><strong>决策 5：Platform god-trait + 6 平台 × 3 渲染后端的组合矩阵</strong>
+- 问题：macOS/Windows/Linux(X11+Wayland)/FreeBSD/Web(WASM)/iOS × Metal/D3D11/wgpu，组合爆炸是必然的。
+- 方案：<code>gpui</code> crate 里只有 trait（<code>platform.rs</code> 4,116 行全是 trait 和数据类型，零平台代码）；<code>gpui_platform</code> 是门面 crate 用 <code>cfg_select!</code> 选后端；三个渲染后端是独立 crate（<code>gpui_renderer_metal</code> / <code>gpui_renderer_d3d11</code> / <code>gpui_renderer_wgpu</code>），各自带自己的 shader，消费 <code>Scene</code> 但不依赖 <code>gpui</code>；<code>Platform</code> trait 有 60+ 方法且默认值大量存在。
+- Trade-off：牺牲 god-trait 的实现负担与「平台能力差异只能靠运行时 <code>if</code>」。换来核心 crate 跨平台零成本。
+- 可迁移性：<strong>高</strong>。</p>
+<p><strong>决策 6：Scene 作为 GPU 无关的中间表示</strong>
+- 方案：收集 9 种 <code>Primitive</code>，各带 <code>DrawOrder: u32</code>；<code>finish()</code> 时按 <code>(order, kind)</code> 排序，且<strong>排序优化到只搬 <code>(key, index)</code> 小对</strong>（<em>"Primitives are large, so a comparison sort that shuffles them directly spends most of its time copying"</em>）；<code>batches()</code> 输出连续同类型区间。
+- Trade-off：多一层 IR 和一次遍历。换来渲染后端极简（只认 9 种 primitive + 区间），合批由框架统一做，三个后端行为一致。
+- 可迁移性：<strong>高</strong>。</p>
+<p><strong>决策 7：Actions = 类型化命名命令 + capture/bubble 两阶段分发</strong>
+- 方案：<code>actions!</code> 宏生成带命名空间的 unit struct；<code>#[derive(Action)]</code> 支持带数据；<code>schemars::JsonSchema</code> 用于生成 keymap JSON 的 schema（用户改键位时的补全与校验）；<code>KeyContext</code> 作用域 + 深度优先规则（<em>"GPUI prefers the one whose key context is deepest on the focus path... Among bindings at the same depth, the one added later wins, which is how user keymaps override defaults"</em>）；capture 从根到焦点、bubble 从焦点到根，与 DOM 事件模型同构。
+- Trade-off：牺牲「键盘事件处理时机被推到帧边界」（要等 prepaint 完成才知道 focus path）。换来命令与触发方式解耦、用户可改键位、上下文敏感分发。
+- 可迁移性：<strong>高</strong>。</p>
+<p><strong>决策 8：<code>SumTree</code> —— 带摘要的持久化 B-tree</strong>
+- 方案：<code>Summary</code> 描述子树聚合；<code>Dimension&lt;'a, S&gt;</code> 支持按行/按字符/按字节多维定位；<code>Cursor</code> 支持 seek/search/slice/suffix 并用 <code>Bias::Left</code>/<code>Bias::Right</code> 消歧；<code>TreeMap</code>/<code>TreeSet</code> 是持久化有序集合，克隆共享未改动分支。
+- Trade-off：牺牲抽象重（三层 trait）与更新路径上的分配。换来 O(log n) 多维定位 + 结构共享的快照——协作编辑（Delta 的核心场景）几乎必须自己做这一层。
+- 可迁移性：<strong>中</strong>（数据结构可迁移，trait 抽象对非协作场景是过度设计）。</p>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>GPUI</th>
+<th>egui</th>
+<th>iced</th>
+<th>Slint</th>
+<th>Tauri</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Star</td>
+<td>7,286</td>
+<td>32,874</td>
+<td>32,304</td>
+<td>25,026</td>
+<td>113,727</td>
+</tr>
+<tr>
+<td>crates.io 近 90 天下载</td>
+<td>52.7 万</td>
+<td>1,327 万（25 倍）</td>
+<td>111 万</td>
+<td>164 万</td>
+<td>2,411 万</td>
+</tr>
+<tr>
+<td>渲染模型</td>
+<td>无 VDOM、无 diff，直接 GPU 绘制</td>
+<td>立即模式，每帧重建全树</td>
+<td>Elm 风格 VDOM diff</td>
+<td>声明式 markup + 自有引擎</td>
+<td>WebView 壳，浏览器渲染</td>
+</tr>
+<tr>
+<td>布局</td>
+<td>Flexbox（自研 Taffy 缓存层）</td>
+<td>立即模式自带布局</td>
+<td>Flexbox</td>
+<td>markup 声明</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td>文本管线</td>
+<td>自研 9,713 行，三套整形器 + 彩色 emoji + 双向文本</td>
+<td>粗糙</td>
+<td>弱</td>
+<td>中</td>
+<td>浏览器引擎（免费但不受你控制）</td>
+</tr>
+<tr>
+<td>原生集成</td>
+<td><code>Platform</code> trait 60+ 方法（IME/菜单/剪贴板/屏幕捕获/layer-shell）</td>
+<td>弱</td>
+<td>弱</td>
+<td>有</td>
+<td>浏览器 API + 插件</td>
+</tr>
+<tr>
+<td>无障碍</td>
+<td>AccessKit 一等公民</td>
+<td>弱</td>
+<td>弱</td>
+<td>中</td>
+<td>浏览器引擎免费</td>
+</tr>
+<tr>
+<td>语言</td>
+<td>纯 Rust</td>
+<td>纯 Rust</td>
+<td>纯 Rust</td>
+<td>非纯 Rust（.slint markup）</td>
+<td>Rust 后端 + Web 前端</td>
+</tr>
+<tr>
+<td>成熟度</td>
+<td>pre-1.0，声明「releases can include breaking API changes」</td>
+<td>pre-1.0 但实际兼容性较好</td>
+<td>pre-1.0</td>
+<td>商业支持</td>
+<td>成熟</td>
+</tr>
+<tr>
+<td>上手成本</td>
+<td>高（宏 + 泛型 + 多平台 feature + 借用规则）</td>
+<td>极低</td>
+<td>低</td>
+<td>中</td>
+<td>极低（Web 技能）</td>
+</tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<ul><li><strong>技术护城河（中高）：</strong>9,713 行自研文本管线 + 三套整形器 + 自建字体 atlas + <code>SumTree</code> + 双区间帧重放 + 确定性调度器。这些是<strong>十年级别</strong>的积累，不是两年能追上的。但要注意：这是<strong>「Zed 需要什么」驱动</strong>的技术栈，不是通用性护城河——egui 用一年就能做一个 80% 像的文本渲染。</li><li><strong>生态护城河（低）：</strong>15 个 crate 在 crates.io，但下载量与 egui 差 25 倍，<strong>没有第三方控件库</strong>，没有知名 UI 设计师参与。<strong>这是 GPUI 最弱的一环</strong>——<code>div()</code> 是通用容器但没有开箱即用的 widget 集（Zed 的组件库留在 Zed 仓库）。社区用 gpui-component 绕过这一点，下载量已是本体 2.26 倍。</li><li><strong>信任护城河（中高）：</strong>Zed 97k star + 5 年多生产验证 + Delta 商业产品背书。对专业工具用户来说，「Zed 在用它」是极强的信号——这正是 Discord 的选择逻辑。</li></ul>
+<h3>竞争风险</h3>
+<ol><li><strong>最可能被替代的赛道：跨平台桌面应用的「够用就好」区间</strong>。这个区间会持续流向 Tauri（Web 团队零成本 + 生态成熟）和 egui（简单 + 生态大）。</li><li><strong>真正的风险来自 Tauri 而非 egui</strong>——因为 Tauri 在「专业工具」赛道也在往上走。Discord 选 GPUI 说明赛道成立，GPUI 只需守住。</li><li><strong>复杂度门槛把新用户挡在门外：</strong>209k 行、22 个 crate、宏 + 泛型 + 多平台 feature，对独立开发者的学习曲线很陡。egui 赢的是「人数」。</li><li><strong>pre-1.0 的 API 破坏性变更 + 单组织治理</strong>。若生态起来了而治理跟不上（单一 Zed 团队审 PR），会重演 Rust 早期「编译器团队瓶颈」的困境。</li><li><strong>平台成熟度极不均衡：</strong>macOS 完整，Linux 最薄弱（issue #103 GNOME 50/Wayland 迟缓、issue #47 非拉丁键盘布局 61 条评论），Web 是新增但增量投入最大。</li><li><strong>无 GPU 设备丢失的兜底层</strong>（issue #64）：Qt/GTK 由系统合成器兜底，GPUI 自控 Metal/D3D11/wgpu，设备丢失路径要应用自己处理。<code>release_notes/fixed/</code> 里已有 <code>gpui_renderer_wgpu: Refresh the atlas texture limit after device loss</code>，说明在补，但架构上仍是裸奔。</li></ol>
+<h3>生态定位</h3>
+<p><strong>填补的空白</strong>：「像 Web 一样写，但像游戏引擎一样快」的 Rust 原生桌面 UI。Rust 生态此前的 GUI 三选一——egui 太简单/太像开发工具、iced 太学术、Tauri 是 Web 壳。GPUI 占住「专业工具」这个位置。</p>
+<p><strong>具体细分</strong>：重度重绘的文本界面（编辑器、IDE、终端、diff viewer、协作工具）+ 需要原生集成的工具类应用。
+<strong>明确不服务</strong>：表单密集的 CRUD 应用、教学应用、快速原型、嵌入式。</p>
+<p><strong>正面回应外部批评</strong>（<a href="https://techbytes.app/posts/a-critique-of-gpui">A Critique of GPUI</a>，zortax 2026-11-08）：批评<strong>击中了真实痛点但误读了机制</strong>。
+- 「实体级失效粒度」成立——<code>Context::notify()</code> 没有任何字段级信息，整个实体被标脏。
+- 「成本与实际改动量无关」基本准确。
+- 但「8.4 ms vs 92 ms」<strong>不是同一机制的对比</strong>，而是「用了 <code>cached()</code> vs 没用 <code>cached()</code>」。zortax 自己的数据其实支持另一种解读：如果 notify 是全量失效，8.4 ms 是不可能的。
+- 「zone.js 的更精确伪装」<strong>类比错误</strong>：zone.js 靠 monkey-patch 劫持 setter；GPUI 的追踪点是显式的、被类型化的（只在读实体时记录 id）、没有全局钩子、粒度是「实体 × 窗口」，而且有 <code>is_read_without_view()</code> 能区分「读了但没画成 view」——这种区分在 zone.js 里根本不存在。
+- 「Zed 是很简单的 app」前半句错误：Zed 的编辑器是完全自定义的 <code>Element</code>（自己管滚动、命中测试、绘制），恰恰说明 GPUI 的抽象够用；后半句对，但这是<strong>「GPUI 被设计成可被绕过」</strong>（<code>uniform_list</code> 本身就是绕过 Taffy 完整布局的实现）。
+- <strong>三个真实弱点</strong>：① <code>notify()</code> 无字段级守卫原语（<code>Context</code> 里没有 <code>notify_field</code>/<code>observe_field</code>，这是低成本可补的功能缺口）；② <code>cached()</code> 需显式 opt-in 且要求确定尺寸（<em>"a cached view is laid out from <code>style</code> and is not measured from its contents"</em>），不写就是 92 ms 且<strong>框架不会警告你</strong>；③ 缓存键靠人守。
+- <strong>实用建议</strong>：在 GPUI 里做大列表必须<strong>同时</strong>用 <code>uniform_list</code>（虚拟化）+ 每行 <code>.cached()</code>（子树冻结）+ 尽量小的视图实体（缩小失效半径）。三条齐用，8.4 ms 的量级可复现；只用前两条，仍会退化到「每 1000 行 3 ms」。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差：</strong><strong>已被高估，不是低估</strong>。8 天 7.3k star 是拆分公告 + Discord 重写新闻 + AI-agent 叙事三重叠加的爆发，不代表社区成熟度。真正的信息差在别处——<strong>知道「要用 GPUI 做重列表必须三管齐下」的人极少</strong>，一篇 zortax 的批评文章就能让 3000 行列表从 92 ms 变成 8.4 ms，这个知识差本身就是套利空间。</li><li><strong>技术借鉴：</strong>最值得抄的五件事——① <code>EntityMap::read_inner</code> 的「读取即追踪」；② <code>PathHash</code> 增量路径哈希（同时服务布局缓存 / 无障碍节点 id / 状态作用域）；③ <code>ViewCacheKey</code> 的「所有影响输出的输入都要进键」纪律；④ oracle 对比验证缓存正确性（同一输入跑缓存版与强制刷新版，断言输出一致）；⑤ <code>cfg_select!</code> 兜底强制，把「新增平台忘加兜底」从 code review 责任变成类型责任。</li><li><strong>生态位：</strong>GPUI 填补的是「Rust 生态缺少一个能扛住重度重绘的原生 UI 层」这个空白。它不与 egui/iced 争通用 GUI，而是与 Electron/Qt/Flutter 争「专业工具」这一层。第三方控件库（Zed 组件库外提、awesome-gpui 已收录 353 个项目）是生态位的下一个战场，也是当前最大的空缺。</li><li><strong>趋势判断：</strong>符合三个明确趋势——① AI 辅助编码让 Rust GUI 的「可被 agent 理解」成为新门槛，GPUI 的 <code>AGENTS.md</code> + skills 是这条趋势的先行者；② 原生化——WebView 方案的内存/启动开销正在被专业工具用户重新审视（Discord 的早期构建 290MB vs 原 600MB–2GB）；③ 跨平台原生应用的 Web 壳退潮。后发优势不占先发优势，但<strong>在「专业工具原生 UI」这个正在成形的细分里，它几乎是唯一的选项</strong>，Discord 已经替它做了一次市场验证。</li></ul>
+<h2>风险与不足</h2>
+<ol><li><strong>API pre-1.0，明确声明「releases can include breaking API changes」</strong>——对要投入生产的第三方应用是重大风险。且 15 个 crate 用 <code>=0.3.0</code> 精确锁定，README 要求 "Upgrade both crates together"，升级必须全量同步。</li><li><strong>4 个 Zed 自维护的 git fork 依赖</strong>（calloop、khronos-egl、windows-capture、wasm_thread）<strong>不自动生效</strong>，README 让用户自己 copy <code>[patch.crates-io]</code> 段落（理由是 "Cargo ignores <code>[patch]</code> sections from dependencies"）。诚实但把成本推给了使用者。</li><li><strong>Linux 是最薄弱平台：</strong>走 X11/Wayland/wgpu 而非 GTK 原生控件，就必须自己承担 compositor 兼容性问题；非拉丁键盘布局下快捷键不工作（issue #47，61 条评论，是全池最多）。</li><li><strong>无 GPU 设备丢失兜底层</strong>（issue #64）——架构性缺口，直接决定能否进长时运行环境。</li><li><strong>第三方控件库缺位</strong>——<code>div()</code> 是通用容器但没有开箱即用的 widget 集。</li><li><strong>学习曲线陡 + rust-analyzer 支持差</strong>（大宏 + 复杂 trait bound）——这直接催生了 <code>AGENTS.md</code> 和 5 个自建 skill，作者自己也在为这个复杂度付账。</li><li><strong>治理单点：</strong>所有 PR 由 Zed 团队审阅；新核心特性须先开 Discussion；PR 审查是真实瓶颈。</li><li><strong>issue 区与文档的成熟度错位：</strong>234 个 open issue 集中在文本与颜色（RTL 渲染 #36、COLRv1 emoji #86、抗锯齿 #33、主题色偏 #38、字体 #48），且<strong>没有一条 issue 涉及架构或路线图</strong>——架构讨论全在 GitHub Discussions 与 Discord #gpui，新用户容易误判项目状态。</li><li><strong>注释率仅 4.3%</strong>（23.4:1）——代码里「为什么」的密度偏低，很多关键决策的理由只存在于 AGENTS.md 与 docs 里。</li><li><strong>文本管线的一致性成本：</strong>三套平台整形器行为不一致，需要共享测试兜底（断言相同行为但允许不同 glyph ID），这是长期的维护税。</li></ol>
+<h2>行动建议</h2>
+<ul><li><strong>如果你要用它：</strong>只在这三种情况下选 GPUI——① 你在做重度重绘的文本/图形工具（编辑器、IDE、终端、diff viewer）；② 原生集成（快捷键、IME、菜单、剪贴板、系统通知、无障碍）是硬需求，且 WebView 方案的内存/启动无法接受；③ 团队是纯 Rust 且愿意接受 pre-1.0 的 API 不稳定。其余场景（表单 CRUD、教学、原型、嵌入式）egui / iced / Tauri 更划算。
+  <strong>必做三件事：</strong>用 <code>uniform_list</code> 而非 <code>list</code>（虚拟化）；每个 row 加 <code>.cached()</code> 并显式给尺寸；把视图实体切小以缩小失效半径。少一条，3000 行列表就会从 8.4 ms 退化到 92 ms，且框架不会警告你。
+  <strong>必读三份文档：</strong><code>AGENTS.md</code>（API 陷阱清单，同时也是理解设计意图的最快路径）、<code>docs/feature-process.md</code>（特性的准入标准）、<code>crates/gpui/src/window/replay.rs</code> 的文件头注释（缓存契约）。</li><li><strong>如果你要学它：</strong>按这个顺序读——① <code>app/entity_map.rs</code> 的 <code>read_inner</code> 与 <code>app.rs</code> 的 <code>notify</code> / <code>tracked_entities</code>（依赖收集机制，约 30 分钟）；② <code>window/replay.rs</code> + <code>scene.rs</code> 的 <code>replay</code>（双区间帧重放，最有迁移价值的一段）；③ <code>taffy.rs</code> 的 <code>LayoutCache</code> + <code>PathHash</code>（缓存层的通用套路）；④ <code>text_system/</code>（自研文本管线，体量最大但对多数项目过重，只取分层思路）；⑤ <code>randomized_element_tree.rs</code> + <code>gpui_scheduler/test_scheduler.rs</code>（可复现的性能工程方法论）；⑥ <code>AGENTS.md</code> 全文（工程纪律清单，可直接搬进你自己的贡献规范）。<strong>最值得直接抄的：</strong><code>read_inner</code> 的读取即追踪、<code>PathHash</code> 增量哈希、<code>ViewCacheKey</code> 的「所有影响输出的输入都要进键」纪律、oracle 对比验证缓存、确定性种子调度器、<code>cfg_select!</code> 兜底强制。</li><li><strong>如果你要 fork 它：</strong>
+  ① <strong>补 <code>notify_field</code> / <code>observe_field</code></strong> — zortax 实测「手写等值守卫 7.9 ms → 0.9 µs」，<code>Context&lt;T&gt;</code> 知道 <code>T</code> 的类型，加一个 <code>PartialEq</code> 守卫 helper 是低成本高回报的改进，这是当前最明确的功能缺口。
+  ② <strong>给 <code>cached()</code> 加警告</strong> — 当一个视图被渲染了 N 次但从未 opt-in 缓存时给出诊断提示，把「92 ms 的陷阱」变成可见的。
+  ③ <strong>把缓存键生成自动化</strong> — 从 style/prepaint 上下文自动派生 <code>ViewCacheKey</code>，而不是靠人记住「inherited opacity 也要进键」。
+  ④ <strong>补 Linux 路径</strong> — GNOME/Wayland 合成器兼容性、非拉丁键盘布局、GPU 设备丢失兜底层，这三处是平台短板中最有回报的三点。
+  ⑤ <strong>外提 Zed 组件库</strong> — 生态位的最大空缺，官方 roadmap 已有「上层组件库独立仓库」的迹象。
+  ⑥ 注意 fork 的代价：15 个 crate 精确锁版本 + 4 个自维护 git fork patch，<code>[patch]</code> 段不会从依赖自动传递，fork 后每一步都要自己维护。</li></ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td><a href="https://deepwiki.com/zed-industries/gpui">https://deepwiki.com/zed-industries/gpui</a> （探针受阻，无法判定是否收录）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td><a href="https://zread.ai/zed-industries/gpui">https://zread.ai/zed-industries/gpui</a> （探针受阻，无法判定是否收录）</td>
+</tr>
+<tr>
+<td>官方文档站</td>
+<td><a href="https://gpui.rs/">https://gpui.rs/</a> （含章节式文档、在线 WASM demo、showcase）</td>
+</tr>
+<tr>
+<td>crates.io</td>
+<td><a href="https://crates.io/crates/gpui">https://crates.io/crates/gpui</a> （v0.3.0，15 个 crate 同版本发布）</td>
+</tr>
+<tr>
+<td>API 文档</td>
+<td><a href="https://docs.rs/gpui">https://docs.rs/gpui</a></td>
+</tr>
+<tr>
+<td>项目目录</td>
+<td><a href="https://github.com/zed-industries/awesome-gpui">https://github.com/zed-industries/awesome-gpui</a> （已收录 353 个项目：299 App / 42 库 / 9 工具 / 3 资源）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td>无（arXiv 检索 <code>all:"GPUI"</code> 无结果）</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td><a href="https://gpui.rs/">https://gpui.rs/</a> （WASM 交互式 counter demo，源码在 <code>website/demos/counter/</code>）</td>
+</tr>
+<tr>
+<td>官方博客</td>
+<td><a href="https://zed.dev/blog/gpui-has-its-own-repository">https://zed.dev/blog/gpui-has-its-own-repository</a> （独立成仓公告，Nathan Sobo）</td>
+</tr>
+<tr>
+<td>外部深度分析</td>
+<td><a href="https://techbytes.app/posts/a-critique-of-gpui">A Critique of GPUI</a> · <a href="https://devoured.fyi/digest-posts/devoured-october-26-2026/a-technical-deep-dive-into-cap-s-migration-to-gpui-18-minute">Cap 迁移到 GPUI 的技术复盘</a></td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>
