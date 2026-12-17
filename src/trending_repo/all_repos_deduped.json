@@ -3,21 +3,21 @@
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 331915,
-    "forks": 29696,
+    "stars": 339615,
+    "forks": 30241,
     "description": "An agentic skills framework & software development methodology that works.",
-    "last_seen": "2026-12-03",
-    "trending_days": 115
+    "last_seen": "2026-12-17",
+    "trending_days": 116
   },
   {
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 349439,
-    "forks": 29678,
+    "stars": 350566,
+    "forks": 29723,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-16",
-    "trending_days": 56
+    "last_seen": "2026-12-17",
+    "trending_days": 57
   },
   {
     "name": "affaan-m/ECC",
@@ -530,6 +530,16 @@
     "trending_days": 17
   },
   {
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "language": "Go",
+    "stars": 40734,
+    "forks": 1077,
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "last_seen": "2026-12-17",
+    "trending_days": 17
+  },
+  {
     "name": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
     "language": "Python",
@@ -558,16 +568,6 @@
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "last_seen": "2026-12-03",
     "trending_days": 17
-  },
-  {
-    "name": "aquasecurity/trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "language": "Go",
-    "stars": 40421,
-    "forks": 1058,
-    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "last_seen": "2026-12-16",
-    "trending_days": 16
   },
   {
     "name": "asgeirtj/system_prompts_leaks",
@@ -920,6 +920,16 @@
     "trending_days": 13
   },
   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "language": "HTML",
+    "stars": 72207,
+    "forks": 7087,
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "last_seen": "2026-12-17",
+    "trending_days": 13
+  },
+  {
     "name": "twentyhq/twenty",
     "url": "https://github.com/twentyhq/twenty",
     "language": "TypeScript",
@@ -1037,16 +1047,6 @@
     "forks": 3266,
     "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
     "last_seen": "2026-08-24",
-    "trending_days": 12
-  },
-  {
-    "name": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "language": "HTML",
-    "stars": 71103,
-    "forks": 7015,
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "last_seen": "2026-12-16",
     "trending_days": 12
   },
   {
@@ -1380,6 +1380,16 @@
     "trending_days": 10
   },
   {
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "language": "JavaScript",
+    "stars": 10982,
+    "forks": 1321,
+    "description": "OpenAI Plugins",
+    "last_seen": "2026-12-17",
+    "trending_days": 10
+  },
+  {
     "name": "trycua/cua",
     "url": "https://github.com/trycua/cua",
     "language": "Rust",
@@ -1447,6 +1457,16 @@
     "forks": 3432,
     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
     "last_seen": "2026-11-01",
+    "trending_days": 9
+  },
+  {
+    "name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "language": "Python",
+    "stars": 65127,
+    "forks": 11563,
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "last_seen": "2026-12-17",
     "trending_days": 9
   },
   {
@@ -1600,16 +1620,6 @@
     "trending_days": 9
   },
   {
-    "name": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "language": "JavaScript",
-    "stars": 9928,
-    "forks": 1253,
-    "description": "OpenAI Plugins",
-    "last_seen": "2026-12-16",
-    "trending_days": 9
-  },
-  {
     "name": "OpenBB-finance/OpenBB",
     "url": "https://github.com/openbb-finance/openbb",
     "language": "Python",
@@ -1747,16 +1757,6 @@
     "forks": 3213,
     "description": "A curated list of free courses with certifications. Also available at https://free-certifications.com/",
     "last_seen": "2025-12-23",
-    "trending_days": 8
-  },
-  {
-    "name": "commaai/openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "language": "Python",
-    "stars": 62675,
-    "forks": 11106,
-    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "last_seen": "2026-06-29",
     "trending_days": 8
   },
   {
@@ -3140,6 +3140,16 @@
     "trending_days": 5
   },
   {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 18857,
+    "forks": 3212,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-17",
+    "trending_days": 5
+  },
+  {
     "name": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
     "language": "Python",
@@ -3987,16 +3997,6 @@
     "forks": 1746,
     "description": "AI that sees your screen, listens to your conversations and tells you what to do",
     "last_seen": "2026-04-19",
-    "trending_days": 4
-  },
-  {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/bittersecurity/decepticon",
-    "language": "Python",
-    "stars": 17664,
-    "forks": 3114,
-    "description": "Autonomous Hacking Agent for Red Team",
-    "last_seen": "2026-12-16",
     "trending_days": 4
   },
   {
@@ -5707,6 +5707,16 @@
     "forks": 7478,
     "description": "📨 The ultimate agentic social media scheduling tool 🤖",
     "last_seen": "2026-10-27",
+    "trending_days": 3
+  },
+  {
+    "name": "gofiber/fiber",
+    "url": "https://github.com/gofiber/fiber",
+    "language": "Go",
+    "stars": 40897,
+    "forks": 2247,
+    "description": "⚡️ Express inspired web framework written in Go",
+    "last_seen": "2026-12-17",
     "trending_days": 3
   },
   {
@@ -7710,6 +7720,16 @@
     "trending_days": 2
   },
   {
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "language": "Rust",
+    "stars": 2967,
+    "forks": 318,
+    "description": "A fast, native Microsoft Teams chat client.",
+    "last_seen": "2026-12-17",
+    "trending_days": 2
+  },
+  {
     "name": "danielmiessler/Fabric",
     "url": "https://github.com/danielmiessler/fabric",
     "language": "Go",
@@ -8167,16 +8187,6 @@
     "forks": 15,
     "description": "An extensible and keyboard-focused web browser",
     "last_seen": "2025-10-05",
-    "trending_days": 2
-  },
-  {
-    "name": "gofiber/fiber",
-    "url": "https://github.com/gofiber/fiber",
-    "language": "Go",
-    "stars": 40618,
-    "forks": 2293,
-    "description": "⚡️ Express inspired web framework written in Go",
-    "last_seen": "2026-12-16",
     "trending_days": 2
   },
   {
@@ -10270,6 +10280,16 @@
     "trending_days": 2
   },
   {
+    "name": "Zaneris/passenger",
+    "url": "https://github.com/zaneris/passenger",
+    "language": "C#",
+    "stars": 2098,
+    "forks": 148,
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "last_seen": "2026-12-17",
+    "trending_days": 2
+  },
+  {
     "name": "zed-industries/zed",
     "url": "https://github.com/zed-industries/zed",
     "language": "Rust",
@@ -11110,16 +11130,6 @@
     "trending_days": 1
   },
   {
-    "name": "danieldaeschle/rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "language": "Rust",
-    "stars": 2499,
-    "forks": 287,
-    "description": "A fast, native Microsoft Teams chat client.",
-    "last_seen": "2026-12-16",
-    "trending_days": 1
-  },
-  {
     "name": "danielmiessler/LifeOS",
     "url": "https://github.com/danielmiessler/lifeos",
     "language": "TypeScript",
@@ -11787,6 +11797,16 @@
     "forks": 2114,
     "description": "Examples and guides for using the Gemini API",
     "last_seen": "2025-09-26",
+    "trending_days": 1
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "language": "Python",
+    "stars": 5811,
+    "forks": 633,
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "last_seen": "2026-12-17",
     "trending_days": 1
   },
   {
@@ -14707,16 +14727,6 @@
     "forks": 1053,
     "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
     "last_seen": "2025-10-06",
-    "trending_days": 1
-  },
-  {
-    "name": "Zaneris/passenger",
-    "url": "https://github.com/zaneris/passenger",
-    "language": "C#",
-    "stars": 1822,
-    "forks": 133,
-    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-    "last_seen": "2026-12-16",
     "trending_days": 1
   },
   {
