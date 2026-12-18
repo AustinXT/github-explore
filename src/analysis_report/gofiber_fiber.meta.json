@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：41K star 的 Fiber：fasthttp 快的 21% 去哪了",
+  "digest": "Fiber 是 Go 生态最完整、性能最强的 Express 风格框架，但真实负载实测让核心卖点几乎消失：JSON+TLS 落后 42%、叠加一次数据库查询后优势不足 8%。更罕见的是它公开承认 v3 的 Ctx 设计错误，v4 将收回。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
