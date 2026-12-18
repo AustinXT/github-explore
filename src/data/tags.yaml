@@ -1075,6 +1075,8 @@ entries:
   goauthentik_authentik:
   - web-framework
   - security
+  gofiber_fiber:
+  - web-framework
   google-ai-edge_gallery:
   - model-foundation
   - iot-hardware

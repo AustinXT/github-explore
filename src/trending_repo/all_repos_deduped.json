@@ -3,21 +3,21 @@
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 339615,
-    "forks": 30241,
+    "stars": 340261,
+    "forks": 30290,
     "description": "An agentic skills framework & software development methodology that works.",
-    "last_seen": "2026-12-17",
-    "trending_days": 116
+    "last_seen": "2026-12-18",
+    "trending_days": 117
   },
   {
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 350566,
-    "forks": 29723,
+    "stars": 351779,
+    "forks": 29823,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-17",
-    "trending_days": 57
+    "last_seen": "2026-12-18",
+    "trending_days": 58
   },
   {
     "name": "affaan-m/ECC",
@@ -510,6 +510,16 @@
     "trending_days": 18
   },
   {
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "language": "Go",
+    "stars": 41027,
+    "forks": 1086,
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "last_seen": "2026-12-18",
+    "trending_days": 18
+  },
+  {
     "name": "elementalsouls/Claude-BugHunter",
     "url": "https://github.com/elementalsouls/claude-bughunter",
     "language": "Python",
@@ -527,16 +537,6 @@
     "forks": 4422,
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "last_seen": "2026-11-17",
-    "trending_days": 17
-  },
-  {
-    "name": "aquasecurity/trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "language": "Go",
-    "stars": 40734,
-    "forks": 1077,
-    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "last_seen": "2026-12-17",
     "trending_days": 17
   },
   {
@@ -820,6 +820,16 @@
     "trending_days": 14
   },
   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "language": "HTML",
+    "stars": 73253,
+    "forks": 7132,
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "last_seen": "2026-12-18",
+    "trending_days": 14
+  },
+  {
     "name": "tinyhumansai/openhuman",
     "url": "https://github.com/tinyhumansai/openhuman",
     "language": "Rust",
@@ -917,16 +927,6 @@
     "forks": 9070,
     "description": "None",
     "last_seen": "2026-11-02",
-    "trending_days": 13
-  },
-  {
-    "name": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "language": "HTML",
-    "stars": 72207,
-    "forks": 7087,
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "last_seen": "2026-12-17",
     "trending_days": 13
   },
   {
@@ -1200,6 +1200,16 @@
     "trending_days": 11
   },
   {
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "language": "JavaScript",
+    "stars": 11876,
+    "forks": 1397,
+    "description": "OpenAI Plugins",
+    "last_seen": "2026-12-18",
+    "trending_days": 11
+  },
+  {
     "name": "pascalorg/editor",
     "url": "https://github.com/pascalorg/editor",
     "language": "TypeScript",
@@ -1277,6 +1287,16 @@
     "forks": 10779,
     "description": "A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.",
     "last_seen": "2026-10-13",
+    "trending_days": 10
+  },
+  {
+    "name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "language": "Python",
+    "stars": 65714,
+    "forks": 11607,
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "last_seen": "2026-12-18",
     "trending_days": 10
   },
   {
@@ -1380,16 +1400,6 @@
     "trending_days": 10
   },
   {
-    "name": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "language": "JavaScript",
-    "stars": 10982,
-    "forks": 1321,
-    "description": "OpenAI Plugins",
-    "last_seen": "2026-12-17",
-    "trending_days": 10
-  },
-  {
     "name": "trycua/cua",
     "url": "https://github.com/trycua/cua",
     "language": "Rust",
@@ -1457,16 +1467,6 @@
     "forks": 3432,
     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
     "last_seen": "2026-11-01",
-    "trending_days": 9
-  },
-  {
-    "name": "commaai/openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "language": "Python",
-    "stars": 65127,
-    "forks": 11563,
-    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "last_seen": "2026-12-17",
     "trending_days": 9
   },
   {
@@ -6380,6 +6380,16 @@
     "trending_days": 3
   },
   {
+    "name": "php/php-src",
+    "url": "https://github.com/php/php-src",
+    "language": "C",
+    "stars": 41956,
+    "forks": 8562,
+    "description": "The PHP Interpreter",
+    "last_seen": "2026-12-18",
+    "trending_days": 3
+  },
+  {
     "name": "playcanvas/supersplat",
     "url": "https://github.com/playcanvas/supersplat",
     "language": "TypeScript",
@@ -8230,6 +8240,16 @@
     "trending_days": 2
   },
   {
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "language": "Python",
+    "stars": 6450,
+    "forks": 670,
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "last_seen": "2026-12-18",
+    "trending_days": 2
+  },
+  {
     "name": "google/A2UI",
     "url": "https://github.com/google/a2ui",
     "language": "TypeScript",
@@ -9480,16 +9500,6 @@
     "trending_days": 2
   },
   {
-    "name": "php/php-src",
-    "url": "https://github.com/php/php-src",
-    "language": "C",
-    "stars": 41490,
-    "forks": 8348,
-    "description": "The PHP Interpreter",
-    "last_seen": "2026-10-23",
-    "trending_days": 2
-  },
-  {
     "name": "plausible/analytics",
     "url": "https://github.com/plausible/analytics",
     "language": "Elixir",
@@ -10107,6 +10117,16 @@
     "forks": 23722,
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "last_seen": "2026-10-21",
+    "trending_days": 2
+  },
+  {
+    "name": "vllm-project/vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "language": "Python",
+    "stars": 3484,
+    "forks": 3080,
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "last_seen": "2026-12-18",
     "trending_days": 2
   },
   {
@@ -11530,6 +11550,16 @@
     "trending_days": 1
   },
   {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "language": "Rust",
+    "stars": 10379,
+    "forks": 879,
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "last_seen": "2026-12-18",
+    "trending_days": 1
+  },
+  {
     "name": "figma/mcp-server-guide",
     "url": "https://github.com/figma/mcp-server-guide",
     "language": "Python",
@@ -11797,16 +11827,6 @@
     "forks": 2114,
     "description": "Examples and guides for using the Gemini API",
     "last_seen": "2025-09-26",
-    "trending_days": 1
-  },
-  {
-    "name": "google-gemini/gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "language": "Python",
-    "stars": 5811,
-    "forks": 633,
-    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-    "last_seen": "2026-12-17",
     "trending_days": 1
   },
   {
@@ -12570,6 +12590,16 @@
     "trending_days": 1
   },
   {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/leonxlnx/cinetic",
+    "language": "TypeScript",
+    "stars": 3626,
+    "forks": 256,
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "last_seen": "2026-12-18",
+    "trending_days": 1
+  },
+  {
     "name": "letta-ai/letta",
     "url": "https://github.com/letta-ai/letta",
     "language": "Python",
@@ -13267,6 +13297,16 @@
     "forks": 3624,
     "description": "Ongoing research training transformer models at scale",
     "last_seen": "2026-02-25",
+    "trending_days": 1
+  },
+  {
+    "name": "NVIDIA/physicsnemo",
+    "url": "https://github.com/nvidia/physicsnemo",
+    "language": "Python",
+    "stars": 3734,
+    "forks": 888,
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "last_seen": "2026-12-18",
     "trending_days": 1
   },
   {
@@ -14440,6 +14480,16 @@
     "trending_days": 1
   },
   {
+    "name": "unitycatalog/unitycatalog",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "language": "Java",
+    "stars": 3857,
+    "forks": 747,
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "last_seen": "2026-12-18",
+    "trending_days": 1
+  },
+  {
     "name": "Universal-Commerce-Protocol/ucp",
     "url": "https://github.com/universal-commerce-protocol/ucp",
     "language": "Python",
@@ -14527,16 +14577,6 @@
     "forks": 127,
     "description": "[ICLR 26] Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
     "last_seen": "2026-02-01",
-    "trending_days": 1
-  },
-  {
-    "name": "vllm-project/vllm-ascend",
-    "url": "https://github.com/vllm-project/vllm-ascend",
-    "language": "Python",
-    "stars": 3336,
-    "forks": 3054,
-    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-    "last_seen": "2026-12-16",
     "trending_days": 1
   },
   {
