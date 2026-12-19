@@ -13,11 +13,11 @@
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 351779,
-    "forks": 29823,
+    "stars": 352760,
+    "forks": 29918,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-18",
-    "trending_days": 58
+    "last_seen": "2026-12-19",
+    "trending_days": 59
   },
   {
     "name": "affaan-m/ECC",
@@ -1120,6 +1120,16 @@
     "trending_days": 11
   },
   {
+    "name": "commaai/openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "language": "Python",
+    "stars": 66062,
+    "forks": 11631,
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "last_seen": "2026-12-19",
+    "trending_days": 11
+  },
+  {
     "name": "datawhalechina/hello-agents",
     "url": "https://github.com/datawhalechina/hello-agents",
     "language": "Python",
@@ -1157,6 +1167,16 @@
     "forks": 2061,
     "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
     "last_seen": "2026-02-12",
+    "trending_days": 11
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/hkuds/vibe-trading",
+    "language": "Python",
+    "stars": 40460,
+    "forks": 6560,
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "last_seen": "2026-12-19",
     "trending_days": 11
   },
   {
@@ -1290,16 +1310,6 @@
     "trending_days": 10
   },
   {
-    "name": "commaai/openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "language": "Python",
-    "stars": 65714,
-    "forks": 11607,
-    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "last_seen": "2026-12-18",
-    "trending_days": 10
-  },
-  {
     "name": "dyad-sh/dyad",
     "url": "https://github.com/dyad-sh/dyad",
     "language": "TypeScript",
@@ -1317,16 +1327,6 @@
     "forks": 20681,
     "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
     "last_seen": "2026-11-05",
-    "trending_days": 10
-  },
-  {
-    "name": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/hkuds/vibe-trading",
-    "language": "Python",
-    "stars": 23352,
-    "forks": 4000,
-    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "last_seen": "2026-07-15",
     "trending_days": 10
   },
   {
@@ -2160,6 +2160,16 @@
     "trending_days": 7
   },
   {
+    "name": "immich-app/immich",
+    "url": "https://github.com/immich-app/immich",
+    "language": "TypeScript",
+    "stars": 122078,
+    "forks": 7946,
+    "description": "High performance self-hosted photo and video management solution.",
+    "last_seen": "2026-12-19",
+    "trending_days": 7
+  },
+  {
     "name": "imthenachoman/How-To-Secure-A-Linux-Server",
     "url": "https://github.com/imthenachoman/how-to-secure-a-linux-server",
     "language": "Unknown",
@@ -2697,16 +2707,6 @@
     "forks": 2244,
     "description": "Useful tool to track location or mobile number",
     "last_seen": "2026-10-01",
-    "trending_days": 6
-  },
-  {
-    "name": "immich-app/immich",
-    "url": "https://github.com/immich-app/immich",
-    "language": "TypeScript",
-    "stars": 110830,
-    "forks": 6561,
-    "description": "High performance self-hosted photo and video management solution.",
-    "last_seen": "2026-08-17",
     "trending_days": 6
   },
   {
@@ -3947,6 +3947,16 @@
     "forks": 185,
     "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
     "last_seen": "2026-08-26",
+    "trending_days": 4
+  },
+  {
+    "name": "antirez/ds4",
+    "url": "https://github.com/antirez/ds4",
+    "language": "C",
+    "stars": 24791,
+    "forks": 2445,
+    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "last_seen": "2026-12-19",
     "trending_days": 4
   },
   {
@@ -5230,16 +5240,6 @@
     "trending_days": 3
   },
   {
-    "name": "antirez/ds4",
-    "url": "https://github.com/antirez/ds4",
-    "language": "C",
-    "stars": 23327,
-    "forks": 2241,
-    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-    "last_seen": "2026-10-04",
-    "trending_days": 3
-  },
-  {
     "name": "armory3d/armorpaint",
     "url": "https://github.com/armory3d/armorpaint",
     "language": "C",
@@ -5727,6 +5727,16 @@
     "forks": 2138,
     "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
     "last_seen": "2026-11-10",
+    "trending_days": 3
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "language": "Python",
+    "stars": 6907,
+    "forks": 704,
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "last_seen": "2026-12-19",
     "trending_days": 3
   },
   {
@@ -8000,6 +8010,16 @@
     "trending_days": 2
   },
   {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "language": "Rust",
+    "stars": 10906,
+    "forks": 894,
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "last_seen": "2026-12-19",
+    "trending_days": 2
+  },
+  {
     "name": "firebase/firebase-ios-sdk",
     "url": "https://github.com/firebase/firebase-ios-sdk",
     "language": "C++",
@@ -8237,16 +8257,6 @@
     "forks": 14787,
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
     "last_seen": "2026-10-24",
-    "trending_days": 2
-  },
-  {
-    "name": "google-gemini/gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "language": "Python",
-    "stars": 6450,
-    "forks": 670,
-    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-    "last_seen": "2026-12-18",
     "trending_days": 2
   },
   {
@@ -8707,6 +8717,16 @@
     "forks": 2064,
     "description": "Agent harness built with LangChain and LangGraph. Equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - well-equipped to handle complex agentic tasks.",
     "last_seen": "2026-03-17",
+    "trending_days": 2
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/leonxlnx/cinetic",
+    "language": "TypeScript",
+    "stars": 4859,
+    "forks": 315,
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "last_seen": "2026-12-19",
     "trending_days": 2
   },
   {
@@ -9250,6 +9270,16 @@
     "trending_days": 2
   },
   {
+    "name": "NVIDIA/physicsnemo",
+    "url": "https://github.com/nvidia/physicsnemo",
+    "language": "Python",
+    "stars": 4010,
+    "forks": 904,
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "last_seen": "2026-12-19",
+    "trending_days": 2
+  },
+  {
     "name": "oauth2-proxy/oauth2-proxy",
     "url": "https://github.com/oauth2-proxy/oauth2-proxy",
     "language": "Go",
@@ -9697,6 +9727,16 @@
     "forks": 607,
     "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
     "last_seen": "2026-02-17",
+    "trending_days": 2
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "language": "Python",
+    "stars": 51938,
+    "forks": 7583,
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "last_seen": "2026-12-19",
     "trending_days": 2
   },
   {
@@ -10328,6 +10368,16 @@
     "description": "Simple Rust VPN Client / Server",
     "last_seen": "2026-02-06",
     "trending_days": 2
+  },
+  {
+    "name": "0x4m4/hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "language": "Python",
+    "stars": 15533,
+    "forks": 3247,
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "last_seen": "2026-12-19",
+    "trending_days": 1
   },
   {
     "name": "0xk1h0/ChatGPT_DAN",
@@ -11550,16 +11600,6 @@
     "trending_days": 1
   },
   {
-    "name": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "language": "Rust",
-    "stars": 10379,
-    "forks": 879,
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "last_seen": "2026-12-18",
-    "trending_days": 1
-  },
-  {
     "name": "figma/mcp-server-guide",
     "url": "https://github.com/figma/mcp-server-guide",
     "language": "Python",
@@ -11880,6 +11920,16 @@
     "trending_days": 1
   },
   {
+    "name": "google/GNM",
+    "url": "https://github.com/google/gnm",
+    "language": "Python",
+    "stars": 2563,
+    "forks": 263,
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "last_seen": "2026-12-19",
+    "trending_days": 1
+  },
+  {
     "name": "google/osv-scanner",
     "url": "https://github.com/google/osv-scanner",
     "language": "Go",
@@ -12067,6 +12117,16 @@
     "forks": 2269,
     "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
     "last_seen": "2026-02-21",
+    "trending_days": 1
+  },
+  {
+    "name": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/hiveforensics-ai/knolo-core",
+    "language": "JavaScript",
+    "stars": 345,
+    "forks": 259,
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "last_seen": "2026-12-19",
     "trending_days": 1
   },
   {
@@ -12587,16 +12647,6 @@
     "forks": 810,
     "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,...) inference in pure C/C++",
     "last_seen": "2026-09-24",
-    "trending_days": 1
-  },
-  {
-    "name": "Leonxlnx/cinetic",
-    "url": "https://github.com/leonxlnx/cinetic",
-    "language": "TypeScript",
-    "stars": 3626,
-    "forks": 256,
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "last_seen": "2026-12-18",
     "trending_days": 1
   },
   {
@@ -13300,16 +13350,6 @@
     "trending_days": 1
   },
   {
-    "name": "NVIDIA/physicsnemo",
-    "url": "https://github.com/nvidia/physicsnemo",
-    "language": "Python",
-    "stars": 3734,
-    "forks": 888,
-    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-    "last_seen": "2026-12-18",
-    "trending_days": 1
-  },
-  {
     "name": "NVlabs/alpasim",
     "url": "https://github.com/nvlabs/alpasim",
     "language": "Python",
@@ -13960,6 +14000,16 @@
     "trending_days": 1
   },
   {
+    "name": "seemoo-lab/openhaystack",
+    "url": "https://github.com/seemoo-lab/openhaystack",
+    "language": "Swift",
+    "stars": 14809,
+    "forks": 747,
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "last_seen": "2026-12-19",
+    "trending_days": 1
+  },
+  {
     "name": "Semperis/EntraGoat",
     "url": "https://github.com/semperis/entragoat",
     "language": "PowerShell",
@@ -14047,16 +14097,6 @@
     "forks": 1252,
     "description": "TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源",
     "last_seen": "2026-09-25",
-    "trending_days": 1
-  },
-  {
-    "name": "sickn33/agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "language": "Python",
-    "stars": 48063,
-    "forks": 7012,
-    "description": "AAS Core is the local, agent-first control plane for complete catalog discovery, agent-owned selection, stack validation, and planning, backed by 2,600+ agentic skills. Includes CLI, local MCP, catalog, plugins, and Workbench.",
-    "last_seen": "2026-10-20",
     "trending_days": 1
   },
   {

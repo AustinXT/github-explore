@@ -928,6 +928,13 @@ entries:
   fastapi_fastapi:
   - web-framework
   - protocol-spec
+  fastrepl_anarlog:
+  - ai-agent
+  - devtools
+  - editor-kms
+  - database
+  - protocol-spec
+  - security
   ffmpeg_asm-lessons:
   - video-audio
   fincept-corporation_finceptterminal:
@@ -2192,6 +2199,8 @@ entries:
   - protocol-spec
   peterc_engblogs:
   - database
+  php_php-src:
+  - uncategorized
   phuryn_pm-skills:
   - ai-agent
   - ai-coding
@@ -2288,6 +2297,9 @@ entries:
   qwibitai_nanoclaw:
   - ai-agent
   - security
+  radixark_miles:
+  - llm-training
+  - devtools
   ranxianglei_billion-context:
   - ai-agent
   raphire_win11debloat:
@@ -2932,6 +2944,9 @@ entries:
   - uncategorized
   wei-shaw_claude-relay-service:
   - ai-coding
+  wei-shaw_sub2api:
+  - llm-framework
+  - protocol-spec
   withastro_flue:
   - ai-agent
   - ai-coding
