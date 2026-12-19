@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：52万行的 Miles：让 744B 模型做 RL 训练不再跑偏",
+  "digest": "52 万行 Python 的生产级 RL 后训练框架 Miles：TITO 保 token 真值、R3 重放 MoE 路由、token 级 staleness 追踪，解决万亿参数模型 RL 训练「跑着跑着就悄悄跑偏」的正确性难题。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 强调 / 链接 */
+strong { font-weight: bold !important; color: #3e3e3e !important; }
+a { color: rgb(0, 122, 170) !important; text-decoration: none !important; }
+
+/* 图片 */
+img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 1em auto !important;
+    border-radius: 4px !important;
+}
+
+/* 行内代码 */
+code { background: #f4f4f4 !important; color: #c7254e !important; padding: 2px 4px !important;
+    border-radius: 3px !important; font-size: 90% !important; }
+pre code { background: transparent !important; color: inherit !important; padding: 0 !important; }
+
+/* 表格 */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 13px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 6px 10px !important;
+    text-align: left !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f4f4f4 !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+td {
+    color: #3e3e3e !important;
+}
+</style>
+</head>
+<body>
+
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/radixark/miles">https://github.com/radixark/miles</a></p>
+</blockquote>
+<h2>一句话总结</h2>
+<p>RadixArk 开源的 Miles 是一个面向万亿参数 MoE 模型的生产级 RL 后训练框架（Apache-2.0），用 TITO（token 保真）、R3（MoE 路由重放）、token 级 staleness 追踪三套机制解决了「跑着跑着就悄悄跑偏」这一在超大模型 RL 训练中最难排查的正确性问题。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>它解决的是「正确性」而非「速度」：</strong>现有 RL 框架（verl / OpenRLHF / slime）拼的是吞吐和算法覆盖，Miles 拼的是「训练出的策略与采样策略到底是不是同一个」。TITO 消除了 detokenize/retokenize 的 token 漂移，R3 消除了 MoE 路由在 trainer 与 rollout 之间的翻转——这两类错误都不会报错，只会 quietly 地让 loss 曲线好看而策略崩坏。</li><li><strong>50 万行级别的真实工业代码，不是 demo：</strong>18 个月、3,698 次提交、210 位贡献者、528,214 行 Python、30 个 CI workflow、2,300+ 测试文件、4 层测试体系。同一时期它把 GLM-5.2 744B-A40B 在 64×GB300 上跑通了全异步 agentic RL（论文：step time 中位数 263s，前缀缓存命中 96%）。</li><li><strong>多套「正确性工程」手法可以直接抄：</strong>能力位用 ClassVar 声明、注册表存路径字符串而非类引用、Pydantic 声明式 CLI + 插件 flag 自动注册、token 级版本区间 + 静默失效硬断言、目录即注册的 CI 约定——这些与 RL 无关，任意多后端系统都能用。</li></ol>
+<h2>项目展示</h2>
+<p><img alt="Miles Logo" src="https://raw.githubusercontent.com/radixark/miles/main/docs/assets/images/brand/miles_logo.png"/></p>
+<p>Miles — 面向万亿参数模型的生产级 RL 后训练框架</p>
+<p><img alt="Miles 整体架构" src="https://raw.githubusercontent.com/radixark/miles/main/docs/assets/images/arch.png"/></p>
+<p>整体架构：data buffer → 自定义 rollout 生成 → sglang router → 多个 sglang server，Megatron 侧 update weights 回写。rollout 与 train 解耦，权重同步是一等公民</p>
+<p><img alt="P2P vs NCCL 权重同步扩展性对比" src="https://raw.githubusercontent.com/radixark/miles/main/docs/assets/images/p2p_vs_nccl_scaling.png"/></p>
+<p>P2P 与 NCCL broadcast 两种权重同步路径的扩展性对比——论文称 1T 参数更新从 53.3s 压到 7.2s</p>
+<p><img alt="DeepSeek-V4.1 Flash RL 训练曲线" src="https://raw.githubusercontent.com/radixark/miles/main/docs/assets/images/dsv41-rl-training.png"/></p>
+<p>DeepSeek-V4.1 Flash 上 80 步 DAPO 的 raw reward 与 trainer-vs-rollout 策略 mismatch 监控</p>
+<p><img alt="使用 Miles 的组织矩阵" src="https://raw.githubusercontent.com/radixark/miles/main/docs/assets/images/acknowledgment.png"/></p>
+<p>使用或共建 Miles 的组织：NVIDIA、IBM、AMD、PyTorch、Hugging Face、Modal、Nebius、Qwen、Moonshot、MiniMax、Stanford、UC Berkeley 等</p>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/radixark/miles">https://github.com/radixark/miles</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>3,518 / 710</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>528,214 行（Python 96.8% / Shell 1.1% / YAML 0.6% / JavaScript 0.5%）</td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>18.1 个月（GitHub 建仓 2025-10-09，代码血缘自 2025-06-18 的 slime）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>密集开发（近 90 天 1,488 次提交，日均 16.5 次）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>社区驱动 + 核心主导（210 位提交者，Top1 占 51.6%）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>中等热度（窄赛道内高位：通用 RL 框架层是红海，MoE 生产级一致性层少有人做）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码[优秀] 文档[优秀] 测试[充分]</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>注：正式 release 仅 5 个（最新 v0.2.0），但仓库有 320 个 tag，其中 315 个是 <code>backup/YYYYMMDD-HHMMSS-...</code> 形式的实验快照——<strong>对外保守、内部激进</strong>。当前仍有 222 个 open issue、994 个 open PR，接口稳定性需自行验证。</p>
+</blockquote>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>Miles 由 <strong>RadixArk</strong>（Organization 账号，创建仅 1.4 年，420 followers）维护，核心成员来自 InfiXAI、蚂蚁 AQ、SGLang RL 团队——即 SGLang 生态的核心玩家。组织下有完整卫星仓库矩阵：<code>miles_diffusion</code>（扩散模型 rollout）、<code>sgl-router-for-miles</code>、<code>miles-ext-kernels</code>（CUDA kernel 扩展）、<code>miles-wheels</code>。</p>
+<p>关键背景事实写在 README 的 Acknowledgment 里：<strong>「Miles was forked from slime」</strong>（<code>README.md:119</code>）。它不是从零设计的框架，而是从 THUDM/slime（蚂蚁 + 清华的 RL 训练框架）分叉出来的「研究原型 → 生产系统」版本。这一 fork 关系定义了整个项目的定位与后续的竞争格局。</p>
+<p>贡献结构上，Top1 贡献者占 51.6%、Top 贡献者之一占 44%，30 位 contributor——核心少数 + 社区协作的混合结构，与「公司主导 + 社区共建」的定位一致。</p>
+<h3>问题判断</h3>
+<p>作者看到的问题非常具体，且是从自身痛点里长出来的（dogfooding），不是从论文综述里推出来的：</p>
+<ul><li><strong>R3</strong> 来自论文 arXiv 2510.11370（<code>miles/utils/args/configs/algo.py:302-312</code>）</li><li><strong>P2P 权重传输</strong> 来自内部 issue #755（<code>docs/advanced/p2p-weight-transfer.md:8</code>）</li><li><strong>TITO</strong> 来自 lmsys blog《No Token Left Behind》（<code>docs/user-guide/agentic-rollout.md:8</code>）</li></ul>
+<p>为什么是现在？提交历史给出了答案：<strong>2026-09（762 次）和 2026-10（636 次）合计 1,398 次提交，占全生命周期 38%，是架构转折点</strong>——正好卡在 DeepSeek-V4 / GLM-5.2 落地、Blackwell MXFP8/NVFP4 硬件普及、全异步 RL 从论文走向生产的窗口期。README 的 News 段全是 day-0 支持（DeepSeek-V4.1、Qwen3.8、Kimi K3、GLM-5.3），说明<strong>真正的触发点是「新的前沿模型发布 → 必须当天支持」这个反复节奏</strong>。</p>
+<p>这个节奏才是 RL 训练框架最真实的护城河：它不是「谁功能多」，而是「谁在模型发布当天就能跑起来」。</p>
+<h3>解法哲学</h3>
+<p>官方原话是 <strong>「small-core, many-edges」</strong>，而这句话在代码里是字面成立的：</p>
+<ul><li><strong>核心极简：</strong><code>train.py</code> 只有 196 行，主循环就是一个 <code>for rollout_id in range(...)</code>（<code>train.py:121</code>），真正的算法逻辑在 <code>miles/backends/training_utils/loss/objective.py</code> + <code>loss/hub/</code></li><li><strong>边缘可插：</strong>所有扩展点都是「一个 import path 字符串」——<code>--custom-generate-function-path</code>、<code>--custom-agent-function-path</code>、<code>--custom-rm-path</code>、<code>--custom-loss-function-path</code>、<code>--custom-weight-transfer-protocol-path</code>、<code>--custom-async-data-buffer-path</code>、<code>--rollout-sample-filter-path</code>。<code>miles/utils/function_registry.py:37</code> 的 <code>load_function(path)</code> 是唯一的加载机制</li><li><strong>强制隔离：</strong><code>miles_plugins/</code> 完全不被 <code>miles/</code> import（<code>docs/developer/architecture.md:78-83</code>），插件只在用户用 flag 命名路径时才加载。这是用架构约束防止核心被插件污染</li></ul>
+<p><strong>明确选择不做什么</strong>：</p>
+<ul><li>删掉 slime 的 <code>cispo</code> advantage estimator 与 <code>--custom-advantage-function-path</code>，只保留 GRPO / GSPO / PPO / REINFORCE++——不追求算法全家桶</li><li>不做 full generality：<code>miles/utils/args/configs/backend_fields.py:9</code> 的注释直写「TODO: Unify trainer descriptions after zhichen's training backend refactor」，<strong>作者自己承认双后端尚未统一</strong></li><li>P2P 传输不做自动重试，也不做 broadcast 兜底（<code>docs/advanced/fault-tolerance.md:66-68</code> 明确写「There is no automatic retry or broadcast-mode fallback」）——宁可这次不更新权重（保持 on-policy 一致），也不要偷偷降级。这是<strong>显式的可靠性取舍</strong></li></ul>
+<h3>战略意图</h3>
+<ul><li><strong>定位：</strong>基础设施，不是产品。README 全部是 capability 列表，没有 pricing、没有 SaaS 入口</li><li><strong>开源策略：</strong>genuinely open。Apache-2.0，无 open-core 拆分</li><li><strong>变现路径推断：</strong>不是卖 license，而是接进别人的 SaaS 生态——<code>miles/tinker/</code>（<code>miles/tinker/arguments.py:5</code> 断言 Tinker 需要 Megatron 后端）说明 Miles 兼容 Thinking Machines 的 Tinker API，即<strong>把自己接进别人的服务，而不是自己开服务</strong></li><li><strong>生态站位：</strong>刻意保持框架中立（可在 Ray 或 K8s 上跑、可接任意 agent 环境、可换训练后端），这是它能同时被 NVIDIA、Modal、Qwen、Moonshot 采用的原因</li></ul>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<p>按新颖度 × 实用性排序：</p>
+<ol><li>
+<p><strong>TITO 增量 token 化：dummy 基座 + 字符串前缀差提取增量</strong>（新颖度 4/5 | 实用性 5/5 | 可迁移性 5/5）</p>
+<ul><li>做法：构造 dummy system + dummy assistant 作为渲染基座，渲染 <code>base</code> 与 <code>base+appended</code> 两次，用<strong>字符串前缀差</strong>切出后缀再 tokenize（<code>miles/utils/chat_template_utils/tito_tokenizer/base.py:392-417</code>）</li><li>关键在于那个 <code>startswith</code> 检查不是防御性编程，而是<strong>不变性断言：</strong>chat template 若不是 append-only，前缀就不匹配，直接 <code>raise ValueError</code> 而不是静默产出错 token</li><li>配套的 <code>TokenSeqComparator</code>（<code>miles/utils/chat_template_utils/token_seq_comparator.py:57</code>）把差异分类为 <code>SPECIAL_TOKEN_COUNT</code> / <code>SPECIAL_TOKEN_TYPE</code> / <code>NON_ASSISTANT_TEXT</code> / <code>ASSISTANT_TEXT</code>，其中 <code>ASSISTANT_TEXT</code> 被显式标注为「expected and non-severe」——<strong>把「已知无害的差异」建模成枚举值</strong>，这是很成熟的工程习惯</li></ul>
+</li><li>
+<p><strong>R3 路由重放 + zstd 编码顺序还原</strong>（新颖度 4/5 | 实用性 4/5 | 可迁移性 3/5）</p>
+<ul><li>主机制：重放 rollout 的 MoE top-k 决策，消除 trainer 与 rollout 端因 kernel/精度不同导致的 top-k 翻转（<code>miles/utils/replay_base.py:340</code>）</li><li><strong>论文里没有的工程细节：</strong><code>replay_base.py:105,252-254</code> 会把 zstd 编码打乱的行内顺序<strong>还原成 trainer 自己的分数降序</strong>——因为「their probs are softmaxed or summed in that order, whose last ulp it sets」。zstd 编码把行内 id 排序了，不还原就会改变 softmax 的浮点求和顺序，last-ulp 都不同</li><li>开销：<code>(num_tokens-1) × num_layers × top_k × 4</code> 字节，32K token / 60 层 / top_k=8 约 <strong>60MB/样本</strong>，zstd 后约 15MB</li></ul>
+</li><li>
+<p><strong>Protocol 能力矩阵 + 路径字符串注册表</strong>（新颖度 3/5 | 实用性 5/5 | 可迁移性 5/5）</p>
+<ul><li>能力是<strong>类型属性</strong>而非运行时分支：<code>supports_lora</code> / <code>supports_partial_target</code> / <code>supports_sender_failover</code> 等 8 个 <code>ClassVar</code> 能力位（<code>miles/backends/training_utils/weight_update/protocol.py:26-49</code>）</li><li>注册表存<strong>dotted path 而非类引用</strong>（<code>protocol_registry.py:13-21</code>），理由写在文件头：「a protocol module imports its transport's dependencies, and argument parsing must not」——避免参数解析阶段就 import Mooncake/NIXL</li></ul>
+</li><li>
+<p><strong>token 级权重版本区间 + 静默失效硬断言</strong>（新颖度 4/5 | 实用性 4/5 | 可迁移性 5/5）</p>
+<ul><li>不用 batch 级版本号，而是<strong>每个 token 区间一个版本</strong>（<code>miles/utils/types.py:490</code> 的 <code>all_weight_version_spans</code>）：一个 10 轮 agentic sample 的第 1 轮可能用权重 v10 生成、第 3 轮用 v13 生成，staleness 应看最老那段</li><li>staleness 取 <code>oldest_lag</code>（保守口径，<code>miles/rollout/filter_hub/common_filters.py:121</code>）</li><li><code>miles/utils/weight_version.py:22-31</code> 的 assert 把「引擎从未收到权重更新 → staleness 统计静默失效」变成硬失败</li></ul>
+</li><li>
+<p><strong>Pydantic 声明式 CLI + 插件 flag 自动注册</strong>（新颖度 4/5 | 实用性 5/5 | 可迁移性 5/5）</p>
+<ul><li><code>Annotated[T, Arg(...)]</code> 声明 CLI 元数据（<code>miles/utils/args/schema.py:20</code>），<code>BaseConfig.add_arguments()</code> 遍历 <code>model_fields</code> 自动生成 argparse 参数</li><li><code>reset_arg()</code>（<code>schema.py:66</code>）能<strong>覆写后端默认值</strong>——把 Megatron 自带的 <code>lr</code> 改成 1e-6、<code>micro_batch_size</code> 改成 1</li><li><code>validate_complete_config()</code>（<code>schema.py:88</code>）递归检查「所有非 exclude 字段都被显式设置」，<strong>这是 pydantic 默认行为的反转</strong></li><li>插件 hook 的 flag 自动注册进主 parser，重名时比对 <code>dest/default/type/nargs</code>，且要求「要么全共享要么全不共享」（<code>miles/utils/args/custom_function.py:71</code>）</li></ul>
+</li><li>
+<p><strong>model replica：在 trainer 进程里跑 SGLang 的模型构造</strong>（新颖度 5/5 | 实用性 3/5 | 可迁移性 2/5）</p>
+<ul><li>不手写 HF→param 映射，而是 probe 目标 engine 的 <code>load_weights</code>（真实 GPU 输入 + meta 参数）得到映射，replica 在 meta device 上构造 SGLang 模型，复用引擎自己的 postprocess 与 loader</li><li>理由：Blackwell 的 UE8M0 scales、TRT-LLM MoE layout 是<strong>架构相关</strong>的，trainer 在 Hopper 上会排错字节</li><li>代价：异构集群（Hopper trainer + Blackwell engine）会字节错配，可迁移性因此很受限</li></ul>
+</li><li>
+<p><strong>GPU-delta：XOR 差分 + 就地应用</strong>（新颖度 4/5 | 实用性 4/5 | 可迁移性 4/5）</p>
+<ul><li>每次 update 发布上一版本的<strong>无损 XOR 差分</strong>，engine 边服务边准备发布、短暂 pause 时 XOR 进自己的 execution-layout buffer。既不重载 checkpoint 也不重量化。独立打包为 <code>packages/miles-gpu-delta</code>，通过 SGLang 的 entry point 插件机制装载</li></ul>
+</li><li>
+<p><strong>Platform 能力属性 + 规则文件强制</strong>（新颖度 3/5 | 实用性 4/5 | 可迁移性 5/5）</p>
+<ul><li>约 20 个布尔/枚举属性（<code>miles/platforms/__init__.py:22-58</code>）替代所有 <code>if IS_TPU</code> 分支</li><li><code>.claude/rules/multi-hardware.md</code> 明确禁止在共享代码里新增 call-site 分支，且规则文件带 <code>paths:</code> frontmatter 自动匹配被改文件——<strong>这条规则对 AI agent 也生效</strong>（<code>AGENTS.md</code>），是很少见的「把架构约束写进 agent 上下文」的做法</li></ul>
+</li></ol>
+<h3>可复用的模式与技巧</h3>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>做法</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>dummy 基座 + 前缀差提取增量</strong></td>
+<td>渲染两次取字符串前缀差，配合 <code>startswith</code> 不变性断言</td>
+<td>任何增量式 chat template 渲染、token 保真要求高的场景</td>
+</tr>
+<tr>
+<td><strong>能力位用 ClassVar 声明</strong></td>
+<td>能力是类型属性不是运行时分支</td>
+<td>多实现路径的插件系统（权重传输、存储后端、推理引擎）</td>
+</tr>
+<tr>
+<td><strong>注册表存路径字符串而非类引用</strong></td>
+<td>延迟到真正使用时才 import 重依赖</td>
+<td>插件式 CLI 的依赖隔离</td>
+</tr>
+<tr>
+<td><strong>状态用枚举显式建模已知无害的差异</strong></td>
+<td>把「expected and non-severe」写进枚举值而非注释</td>
+<td>一致性校验器</td>
+</tr>
+<tr>
+<td><strong>per-span 版本 + oldest-lag + 静默失效 assert</strong></td>
+<td>陈旧度追踪的保守口径与硬失败</td>
+<td>任何异步 RL / 异步数据流系统</td>
+</tr>
+<tr>
+<td><strong>pydantic Annotated 声明式 CLI</strong></td>
+<td>参数即字段，parser 与 help 自动生成，默认值单一来源</td>
+<td>CLI 密集型项目</td>
+</tr>
+<tr>
+<td><strong>先 render 后 diff 的不变性断言</strong></td>
+<td>把「渲染结果必须满足某性质」写成错误而非静默降级</td>
+<td>任何需要保证渲染语义的场景</td>
+</tr>
+<tr>
+<td><strong>双索引单调 pop 队列</strong></td>
+<td>forward/backward 各自单调消费，backward pop 时释放 pinned host memory</td>
+<td>训练/推理共享中间张量的重放队列</td>
+</tr>
+<tr>
+<td><strong>按能力而非按实现组织公共层</strong></td>
+<td><code>training_utils/</code> 装共享语义，<code>*_utils/</code> 装后端特有</td>
+<td>大型代码库的模块划分</td>
+</tr>
+<tr>
+<td><strong>目录即注册 + 快照即契约</strong></td>
+<td><code>tests/fast/</code> 只允许 CPU 且自动注册；快照录下 launch script 的最终命令行</td>
+<td>CLI 密集、模型/硬件组合多的项目</td>
+</tr>
+</tbody>
+</table>
+<h3>关键设计决策</h3>
+<p><strong>决策 1：TITO 用「增量 token 化 + 前缀合并」而非「整段重渲染」</strong></p>
+<ul><li>问题：多轮 agentic rollout 中，rollout 引擎返回的 <code>prompt_token_ids</code> 是权威序列。若 detokenize 成 text 再重新 tokenize，token 边界会漂移——而 RL 里 log-prob 是按 token 对齐的，对不齐则 importance ratio 全部失真</li><li>方案：见上（TITOTokenizer，<code>base.py:138</code>）；<code>merge_tokens()</code>（<code>base.py:453</code>）默认 pretokenized + incremental 拼接，模型家族可覆写处理边界 token（Qwen3 的覆写补一个换行符，因为「chat template 发出 <code>&lt;|im_end|&gt;\n</code>，但模型停在 <code>&lt;|im_end|&gt;</code> 不带换行」）</li><li>Trade-off：<strong>每个模型家族必须实现一个子类并绑定 fixed jinja 模板（当前 20 个家族）</strong>；DeepSeek V3.2 甚至必须 vendored 一份官方 <code>encoding_dsv32</code>，因为上游的 <code>last_user_idx</code> gate 在追加 user turn 时会剥掉之前 assistant 的 thinking block，不满足 append-only；且 chat template 必须 append-only 是<strong>对模型生态的硬约束</strong></li><li>可迁移性：<strong>高</strong>——同样适用于 off-policy 数据复用、speculative decoding 的 draft 校验、agentic 长会话的 KV cache 复用</li></ul>
+<p><strong>决策 2：staleness 默认 None 不是 bug，是设计</strong></p>
+<ul><li>问题：外部评测说「staleness 保护名义上有、实际默认关」</li><li>方案：help text 写明「None (default) disables staleness filtering」+「Only effective in fully async mode」——同步模式下 on-policy 天然成立，不需要这个旋钮；fully-async 下提供 <code>--async-submit-within-staleness</code> 严格模式</li><li>Trade-off：<strong>跑 fully-async 而不设这个 flag 的用户，其实跑的是不受控的 off-policy</strong>；且 staleness 语义依赖 SGLang 侧上报（<code>--enable-prefill-weight-versions</code> / <code>set_weight_version</code>），是跨仓库耦合</li><li>可迁移性：<strong>高</strong>——「per-token-span 陈旧度追踪 + 对静默失效做硬断言」适用于任何异步系统</li></ul>
+<p><strong>决策 3：双后端用「共享语义层 + 后端特有 actor」</strong></p>
+<ul><li>方案：<code>loss/hub/</code>（后端中立 loss）、<code>replay/</code>、<code>weight_update/</code>、<code>checkpoint/</code> 四个模块被 Megatron / FSDP / torchtitan 三后端共享，只替换 actor 和 HF weight iterator；<code>ResponseLayout</code>（<code>loss/hub/response_layout.py:88</code>）把 logits 的物理布局（<code>thd</code> 的 <code>[1,T,...]</code> vs <code>bshd</code> 的 <code>[B,S,...]</code>）抽象掉</li><li>Trade-off：<strong>抽象没有做到零分支</strong>——<code>args.train_backend == "megatron"</code> 的 if/else 散落 10+ 处；同一个 R3 语义在两个后端是两个完全不同的注入点（Megatron 改 fork 里的 <code>TopKRouter</code>，FSDP 逐实例重绑 expert-selection topk）；Megatron 独占能力（sequence parallel / pipeline parallel / Megatron-Bridge LoRA）导致 FSDP 路径能力弱</li><li>可迁移性：<strong>中</strong>——形状标准，但 Miles 的实现说明「多后端统一」在实践中比看起来贵</li></ul>
+<p><strong>决策 4：权重同步的抽象重量由实现数量决定</strong></p>
+<ul><li>方案：7 个协议实现（broadcast / p2p / delta / ici / tpu_sync / http_lora / cuda_ipc，共 2,244 行），传输层再抽一层 <code>NativeTransport</code> Protocol；写线程按 engine 隔离（<code>p2p_transport.py:150</code>），「a stuck engine holds up only its own writes」；<code>connect()</code> 会关掉旧 executor 并新建——因为「a rollout engine index now names a new engine, which must not queue behind the writes of the one it replaced」</li><li>Trade-off：每个实现都要维护 connect / send_bucket / 能力矩阵；P2P 不支持 PP &gt; 1；P2P 无自动重试无 broadcast 兜底</li><li>可迁移性：<strong>高</strong>——「能力用 ClassVar 声明、注册表存路径字符串、传输层再抽一层 Protocol」这套结构可直接搬到任何「多路径 RPC / 状态同步」系统</li></ul>
+<p><strong>决策 5：测试用「目录即注册」+「快照即契约」</strong></p>
+<ul><li>方案：<code>tests/fast/</code>（1,573 个文件，<strong>只允许 CPU CI</strong>，每个 <code>test_*.py</code> 自动注册为 <code>stage-a-cpu</code>，<code>register_cuda_ci</code> 放这里直接是错误）/ <code>tests/fast-gpu/</code> / <code>tests/e2e/</code> / <code>tests/ci/</code> / <code>tests/manual/</code> / <code>tests/snapshots/</code> 六层；快照把「某个 launch script 在某硬件配置下应该产出什么命令行」录下来（<code>tests/fast/launch_scripts/test_run_deepseek_v4.py</code> 用 <code>install_command_recorder</code> 捕获最终命令行并断言）</li><li>Trade-off：模型参数一变快照要重录，对「模型迭代极快」的项目是持续负担；快照会掩盖「为什么这个参数是这个值」</li><li>可迁移性：<strong>高</strong>——对「每天支持多个新模型」的项目，这是最高 ROI 的测试形式</li></ul>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Miles</th>
+<th>slime</th>
+<th>verl</th>
+<th>OpenRLHF</th>
+<th>AReaL</th>
+<th>NeMo-RL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stars</td>
+<td>3,518</td>
+<td>~8,500</td>
+<td>~23,600</td>
+<td>~10,000</td>
+<td>~5,800</td>
+<td>~2,000</td>
+</tr>
+<tr>
+<td>定位</td>
+<td>生产级 MoE 后训练</td>
+<td>研究级 RL 框架</td>
+<td>通用 RL 全家桶</td>
+<td>务实经典 RLHF</td>
+<td>纯异步学术参考</td>
+<td>NVIDIA 官方 Megatron RL</td>
+</tr>
+<tr>
+<td>代码规模</td>
+<td>528K 行 Python</td>
+<td>~69.5K 行</td>
+<td>—</td>
+<td>12K 行 / 180 flag</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Token 保真（TITO）</td>
+<td>✅</td>
+<td>❌ 容忍 retokenize 漂移</td>
+<td>❌ token 化在客户端</td>
+<td>❌</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>MoE 路由重放（R3）</td>
+<td>✅</td>
+<td>❌</td>
+<td>❌</td>
+<td>❌</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>异步 staleness 控制</td>
+<td>✅ token 级 + 硬断言</td>
+<td>❌</td>
+<td>⚠️ experimental</td>
+<td>❌</td>
+<td>✅ 更彻底</td>
+<td>⚠️</td>
+</tr>
+<tr>
+<td>故障自愈</td>
+<td>✅ cell 状态机 + 外部 controller</td>
+<td>❌</td>
+<td>⚠️</td>
+<td>❌</td>
+<td>⚠️ 工具链弱</td>
+<td>⚠️</td>
+</tr>
+<tr>
+<td>权重传输路径</td>
+<td>broadcast / P2P / disk-delta / GPU-delta / TPU</td>
+<td>仅 broadcast</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>训练后端</td>
+<td>Megatron / FSDP / torchtitan</td>
+<td>仅 Megatron</td>
+<td>后端可插拔</td>
+<td>—</td>
+<td>内部自研</td>
+<td>深度绑定 Megatron</td>
+</tr>
+<tr>
+<td>硬件覆盖</td>
+<td>CUDA / ROCm / TPU / NPU / XPU</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>NVIDIA 栈</td>
+</tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<p><strong>技术护城河为主（正确性护城河），信任护城河为辅，生态护城河较弱。</strong></p>
+<ul><li><strong>技术护城河：</strong>TITO + R3 不提升速度，但消除了一类「跑着跑着就发散」的失败，两者都有论文/官方 blog 背书。更关键的是它们<strong>都需要 SGLang 侧配合</strong>（上报 routed_experts / 权重版本），构成跨仓库的软绑定</li><li><strong>信任护城河：</strong>PyTorch 官方 blog 背书、64×GB300 跑通 744B 的真实 case、Apache-2.0、连续的 day-0 支持记录</li><li><strong>生态护城河较弱：</strong>slime 本身就是上游（fork 关系），verl 社区规模是它的数倍</li></ul>
+<h3>竞争风险</h3>
+<ol><li><strong>slime 追上来</strong>——Miles 是 slime 的 fork，若上游吸收 TITO/R3 或社区回流，差异化会被稀释。Miles 的应对是把大量工程（自定义协议、cell 状态机、output store）留在 fork 内</li><li><strong>SGLang 吸收这些能力</strong>——TITO/R3 都依赖 SGLang 侧改动；若 SGLang 原生支持「返回 pretokenized prefix」与「routed experts replay」，Miles 的差异化会被侵蚀。目前是配合关系（<code>--use-rollout-routing-replay</code> 自动开启引擎侧的 <code>enable_return_routed_experts</code>）</li><li><strong>verl 的工程化追上</strong>——verl 社区规模是 Miles 的数倍，若它在正确性方向发力（token 保真、路由一致性），工程深度优势会被规模优势压过</li><li><strong>接口不稳定带来的迁移摩擦</strong>——994 个 open PR、正式 release 仅 5 个，意味着 flag 与接口随时可能变</li></ol>
+<h3>生态定位</h3>
+<p><strong>SGLang 生态的后训练运行时层。</strong> 上方是模型实验室（SGLang 做推理、Miles 做训练），下方是硬件与云（NVIDIA / AMD / TPU 云厂商都在 Acknowledgment 里）。Miles 是这条链上「把 RL 跑稳」的那一环，且刻意保持框架中立：可在 Ray 或 K8s 上跑、可接任意 agent 环境、可换训练后端。</p>
+<p>用户迁移成本方面：<strong>从 slime 迁移到 Miles 成本低</strong>（保留了 flag 名与脚本形状）；<strong>从 verl 迁移成本高</strong>（Hydra 配置模型 vs Pydantic+argparse 模型完全不同，奖励/环境接入点也不同）；<strong>从 OpenRLHF 迁移成本中等</strong>（自定义 reward 要从 <code>verl.utils.reward</code> 迁到 <code>--custom-rm-path</code> + <code>config_class</code> 协议，rollout 从 vLLM 迁到 SGLang）。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差：</strong>Miles 的 star 数（3.5K）明显低于它在 RL 框架圈的实质影响力——通用 RL 框架层 verl 23.6K / OpenRLHF 10K / slime 8.5K，但那是红海；<strong>「千亿~万亿参数 MoE 的生产级一致性」这一层，Miles 几乎独占</strong>。它的真实稀缺性不在 star 数，而在 TITO/R3 这两个需要 SGLang 侧配合的工程契约</li><li><strong>技术借鉴：</strong>本报告列出的 10 个可复用模式中，至少 6 个与 RL 无关（Pydantic 声明式 CLI、能力位 ClassVar、路径字符串注册表、Platform 能力属性、目录即注册 CI、静默失效硬断言），可以直接搬进任何多后端 / 多硬件系统</li><li><strong>生态位：</strong>填补了「学术 RL 原型」与「生产级后训练系统」之间的断层。README 的 day-0 支持记录说明它的价值窗口在「新模型发布当天」，而不是「季度规划」</li><li><strong>趋势判断：</strong>增长与趋势都成立——近 90 天 1,488 次提交、强度在加速而非衰减；技术侧押注全异步 RL、Blackwell 低精度（MXFP8/NVFP4）、FP4 QAT、上下文并行，均是当前明确方向。后发优势在于它是 slime 的 fork，<strong>继承了成熟的代码基座而非从零起跑</strong>。但它几乎没有生态护城河，红海那一侧的社区规模劣势是真实存在的</li></ul>
+<h2>风险与不足</h2>
+<ol><li><strong>双后端统一未完成，作者自己承认</strong>——<code>args.train_backend == "megatron"</code> 的分支散落 10+ 处，<code>backend_fields.py:9</code> 留有明确 TODO。issue #307（LoRA 支持）暴露了真实的能力不对称：FSDP 侧接 PEFT 相对直接，Megatron 侧卡在必须先从 <code>mbridge</code> 迁移到 `Megatron-Bridge」，且「合并 LoRA 再 refit」被明确评价为「非常低效」。该 issue 至今 open、无 assignee、无 PR</li><li><strong>staleness 默认关闭</strong>——<code>--max-weight-staleness</code> 默认 <code>None</code>，跑 fully-async 而不开 <code>--async-submit-within-staleness</code> 的用户，实际处于不受控的 off-policy 状态。虽然作者用 assert 把「静默失效」变成硬失败，但那是<strong>检测到之后</strong>才失败</li><li><strong>无 CHANGELOG</strong>——3,698 次提交、320 个 tag，却只有 GitHub Releases 记录变更，且 315 个是内部快照。对一个接口高频变动、open PR 近千的项目，缺少结构化变更记录会显著抬升用户的升级成本</li><li><strong>P2P 传输的可靠性缺口</strong>——无自动重试、无 broadcast 兜底（作者明写），且不支持 PP &gt; 1（<code>p2p.py:71</code> 直接 <code>raise NotImplementedError</code>）</li><li><strong>文档滞后于代码</strong>——<code>docs/advanced/fault-tolerance.md:6</code> 自述「Outdated. This page describes the pre-refactor fault-tolerance stack」</li><li><strong>性能数字均为自报</strong>——外部评测指出缺 verl/NeMo-RL/slime 的同口径复现，1T 权重传输耗时也未披露测量方法。744B/64×GB300 的 case 是真实且有论文背书的，但表格里的对比数字应打折看</li><li><strong>工程复杂度本身是成本</strong>——528K 行、40+ mixin config、7 个权重传输协议、约 20 个 Platform 能力属性。对小团队而言，采用 Miles 的运维与理解成本可能高于它解决的问题</li><li><strong>缺少 lock 文件</strong>——<code>requirements.txt</code> 有精确 pin（<code>transformers==5.19.0</code>、<code>polars==1.42.1</code>、<code>zstandard==0.25.0</code>），但无 <code>uv.lock</code> / <code>poetry.lock</code></li></ol>
+<h2>行动建议</h2>
+<ul><li><strong>如果你要用它：</strong><strong>只在你的模型是 MoE 且规模超过百亿参数、且你有能力处理多硬件集群与框架级调试时再用</strong>。具体判断标准——① 如果你不需要 TITO（模型不是 MoE 或不做多轮 agentic RL），Miles 的核心差异化对你为零，此时 verl 或 OpenRLHF 更划算；② 如果你能接受 on-policy 严格性的放松、追求更快上手，选 OpenRLHF（12K 行，180 个 flag）；③ 如果你已经在用 slime，迁移成本极低，<strong>建议直接升级到 Miles</strong>——你拿到的是容错、多权重传输路径、多硬件支持，代价是代码复杂度和 flag 数量；④ 无论选谁，务必先验证 <code>--max-weight-staleness</code> 与 <code>--async-submit-within-staleness</code> 的组合是否符合你的 on-policy 容忍度</li><li><strong>如果你要学它</strong>（按优先级读）：<ul><li><code>miles/utils/chat_template_utils/tito_tokenizer/base.py</code> — 增量 token 化 + 不变性断言，<strong>最值得抄的一段</strong></li><li><code>miles/utils/replay_base.py:100-110,240-300</code> — R3 的顺序还原、双索引队列、pinned memory 生命周期</li><li><code>miles/utils/args/schema.py</code> + <code>miles/utils/args/runtime.py:284</code> — Pydantic 声明式 CLI 与多继承组合，<strong>参数系统的参考实现</strong></li><li><code>miles/utils/args/custom_function.py</code> — 插件 flag 自动注册与冲突检测</li><li><code>miles/backends/training_utils/weight_update/protocol.py</code> + <code>protocol_registry.py</code> — 能力矩阵与路径字符串注册表</li><li><code>miles/platforms/__init__.py</code> + <code>.claude/rules/multi-hardware.md</code> — 能力属性 + 规则强制的组合</li><li><code>miles/utils/weight_version.py</code> — 静默失效硬断言</li></ul>
+</li><li><strong>如果你要 fork 它：</strong>先补三件事——① CHANGELOG 与结构化变更记录（当前最大的可用性缺口）；② 统一双后端（把 <code>args.train_backend == "megatron"</code> 的 10+ 处分支收进能力查询层，参照 <code>Platform</code> 的做法）；③ 把 <code>--max-weight-staleness</code> 的默认值从「关」改为「开 + 显式警告」，或至少在启动时打印醒目提示。真正的差异化（TITO/R3）不要动——那是护城河</li></ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>官方文档</td>
+<td><a href="https://miles.radixark.com/docs">https://miles.radixark.com/docs</a></td>
+</tr>
+<tr>
+<td>官方博客（v0.1 发布）</td>
+<td><a href="https://www.radixark.com/blog/announcing-miles-v0-1">https://www.radixark.com/blog/announcing-miles-v0-1</a></td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td><a href="https://arxiv.org/abs/2609.08368">Miles v0.1: Production-Level Post-Training</a>（cs.LG, 2026-09-08）</td>
+</tr>
+<tr>
+<td>PyTorch 官方背书</td>
+<td><a href="https://pytorch.org/blog/miles-a-pytorch-native-stack-for-large-scale-llm-rl-post-training">Miles: A PyTorch-Native Stack for Large-Scale LLM RL Post-Training</a></td>
+</tr>
+<tr>
+<td>DeepWiki</td>
+<td><a href="https://deepwiki.com/radixark/miles">https://deepwiki.com/radixark/miles</a></td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td>未确认收录</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>无独立 playground；可用仓库 <code>examples/</code> + Quick Start，或接入 AgentENV / Daytona / E2B / Modal 四种沙箱后端</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>本文分析基于 commit <code>00e34fcad4</code>（2026-12-18）、版本 v0.2.0。所有代码结论均已落到具体文件与行号，可直接跳转验证。</p>
+</blockquote>
+</body>
+</html>
