@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：4.7 万 star 的 sub2api：把 Claude 订阅变成可分发的 API",
+  "digest": "4.7 万 star 的 sub2api 用 11,800 行零 SDK 手写转换层，把 Claude 订阅额度池化成可分发的 OpenAI 兼容 API。真正值得抄的是 epoch fencing、无锁 EWMA 等 7 项通用工程模式。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
