@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：4.4 秒到 248 毫秒：本地会议记录器的 GPUI 重写实录",
+  "digest": "Tauri 壳换成 Rust 原生 GPUI，冷启动 4.4 秒降到 248 毫秒、空闲内存 985 MiB 降到 52 MiB。不派 bot 进会、数据全在本地 SQLite，agent 只读加提案制地接进来。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}

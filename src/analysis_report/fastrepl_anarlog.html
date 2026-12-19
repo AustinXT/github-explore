@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { max-width: 680px; margin: 0 auto; padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e; background: #fff; }
+p { font-size: 15px !important; line-height: 2 !important; margin: 0 !important;
+    padding: 0.5em 1.2em !important; text-align: justify !important; }
+p + p { margin-top: 0 !important; }
+h2 { font-size: 18px !important; color: #e51f42 !important; text-align: center !important;
+    margin: 24px 0 !important; padding: 0 !important; }
+h3 { font-size: 15px !important; font-weight: bold !important; color: #3e3e3e !important;
+    text-align: left !important; margin: 16px 0 !important; padding: 0 0 0 1.2em !important; }
+h4 { font-size: 15px !important; color: rgb(0,122,170) !important; margin: 12px 0 8px 0 !important; }
+ul, ol { padding-left: 2em !important; margin: 1em 0 !important; font-size: 15px !important; }
+li { margin: 0.5em 0 !important; line-height: 1.8em !important; font-size: 15px !important;
+    color: #3e3e3e !important; }
+ul ul, ul ol, ol ul, ol ol { margin: 0 !important; padding-left: 1.2em !important; }
+blockquote { border-left: 4px solid #888 !important; padding: 8px 16px !important;
+    margin: 1em 0 !important; color: #666 !important; background: #f9f9f9 !important; }
+blockquote > p { margin: 0.5em 0 !important; padding: 0 !important; }
+pre { font-size: 14px !important; line-height: 1.4em !important; color: #3e3e3e !important;
+    background: #f8f8f8 !important; padding: 12px 16px !important; border-radius: 4px !important;
+    overflow: auto !important; margin: 1em 0 !important; }
+code { background: #f4f4f4 !important; color: #c7254e !important; padding: 2px 4px !important;
+    border-radius: 3px !important; font-size: 90% !important; }
+pre code { background: transparent !important; color: inherit !important; padding: 0 !important; }
+strong { font-weight: bold !important; color: #3e3e3e !important; }
+a { color: rgb(0,122,170) !important; text-decoration: none !important; }
+img { max-width: 100% !important; height: auto !important; display: block !important;
+    margin: 1em auto !important; border-radius: 4px !important; }
+table { border-collapse: collapse !important; width: 100% !important; margin: 1em 0 !important;
+    font-size: 14px !important; }
+th, td { border: 1px solid #ddd !important; padding: 6px 10px !important; text-align: left !important; }
+th { background: #f4f4f4 !important; font-weight: bold !important; }
+hr { border: none !important; border-top: 1px solid #ddd !important; margin: 1.5em 0 !important; }
+</style>
+</head>
+<body>
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/fastrepl/anarlog">https://github.com/fastrepl/anarlog</a></p>
+</blockquote>
+<h2>一句话总结</h2>
+<p>一个用 Rust 原生 GUI（GPUI）彻底重写、开源且自带企业版的本地优先 AI 会议记录器——它不派 bot 进会、数据全在本地 SQLite、转写与 LLM 完全解耦，并给 agent 提供只读 + 提案制的本地 MCP 入口。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>一份罕见地诚实的「WebView 壳 → 原生 Rust UI」重写实录：</strong>Tauri 1.4.x 在 5,000 条笔记下冷启动 4,404.8 ms、空闲内存 985.1 MiB；换 GPUI 后是 248.7 ms / 52.2 MiB，搜索在 Windows 上提速 47.6×。更值得抄的是方法论——基准跑在全新 VM 上，官方博客明确披露自家方案的失败面（headless Linux 用 Mesa lavapipe 软件光栅时，连续 resize 的 CPU 反而上升 48.1%），并记录了测试夹具抓出的 GPUI 滚轮卡顿和 Tauri 退出时保存竞态。这种「报喜也报丧」的工程披露在开源项目里极少见。</li><li><strong>「本地优先 + AI 可编程」这条路径上少数跑到商业化的样本，而且开源层与商业层的隔离做得比大多数 open-core 项目干净：</strong>MIT 社区层包含完整的 CLI + MCP + 本地 API（不设付费墙），商业能力放在独立的 <code>enterprise/</code> Cargo workspace 里，由 CI 脚本强制「MIT 层不得反向依赖 enterprise 层」——任何一条反向引用都会让 PR 失败。这是一个可以直接抄的混合许可 monorepo 方案。</li><li><strong>它对「怎么把 AI 接进用户私人文档」给出了一个比业界主流更安全的答案：</strong>agent 拿不到写权限，只能提交带 diff 的 proposal，用户在桌面端审核后 apply；agent 可以查询和撤回，但 MCP instructions 明确禁止它声称提案已被应用。这套「提案—审批」模型比「给 agent 完整写权限 + 靠 undo 兜底」安全得多，也比「只读」有用得多。</li></ol>
+<h2>项目展示</h2>
+<p><img alt="Anarlog 2.0 demo" src="https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif"/></p>
+<p><em>官方 2.0 Demo GIF：首页日程、实时会议转写、笔记摘要与转写、AI 设置中 Whisper 转写与 Ollama 模型全部在本机完成</em></p>
+<p><img alt="Hero meeting participants" src="https://anarlog.so/_vercel/image?url=%2Fimages%2Fhero-meeting-participants.webp&amp;w=640&amp;q=75"/></p>
+<p><em>官网 Hero 图</em></p>
+<p><img alt="anarlog icon" src="https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop-gpui/packaging/icons/stable/128x128@2x.png"/></p>
+<p><em>应用图标（GPUI 打包目录）</em></p>
+<blockquote>
+<p>官方没有提供架构图或数据流图，一张 Demo GIF 承担了全部「看懂它怎么工作」的功能——这是该项目素材侧的明显短板，配图需自行补一张架构示意。</p>
+</blockquote>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/fastrepl/anarlog">https://github.com/fastrepl/anarlog</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>10,859 / 893（Watch 36，Open Issue 25）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>1,449,347（Rust 53.0%、JSON 26.4%、TypeScript 6.2%、SQL 5.8%）；<strong>扣除内置数据集后手写约 110 万行，其中 Rust 约 81.5 万行</strong></td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>24.3 个月（2024-12-09 首次提交，2026-12-19 仍在提交）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>密集开发（近 30 天 760 commit / 近 90 天 1,247 commit，总计 10,761 commit）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>公司团队主导（YC S25 两人工作室 Fastrepl）+ 社区；68 位贡献者，按邮箱去重后真实人类约 20+，主作者占 35.3%，AI bot 占 9.3%</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>大众热门，细分赛道头部（本地优先 AI 会议记录分类第一梯队）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码<strong>优秀</strong> 文档<strong>优秀</strong> 测试<strong>优秀</strong>（4,955 个 Rust 测试函数、38 个 CI workflow）</td>
+</tr>
+<tr>
+<td>许可证</td>
+<td>MIT（社区层）+ 路径化商业许可（<code>enterprise/</code> 目录，源码可见但<strong>不是</strong>开源）</td>
+</tr>
+<tr>
+<td>产品线</td>
+<td><code>web_v*</code> / <code>desktop_v*</code> / <code>api_v*</code> / <code>cli_v*</code> / <code>ai_v*</code> / <code>stripe_v*</code> / <code>app_v*</code> 共 7 条独立版本轨，994 个 tag、364 个 Release</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>⚠️ 一个容易踩的坑：该仓库历史上名为 <strong>Hyprnote</strong>，中间短暂改名 <strong>char</strong>，现名 anarlog。<code>gh api repos/fastrepl/hyprnote</code> 会重定向到同一仓库（star 数完全一致），确认是改名而非 fork。选题脚本若用旧名去重会重复生成报告。</p>
+</blockquote>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>Fastrepl 是一个 Organization 类型的账号，不是个人。自述「位于首尔与旧金山之间的小型软件工作室」，YC S25 出身的两人团队（Yujong Lee、John Jeong 为主要作者）。</p>
+<p>这个团队的公开技术史高度一致，且每一条都直接解释了后来的设计选择：</p>
+<ul><li><strong>维护 Zed fork</strong> → 2.0 有能力把桌面端从 Tauri/WebView 换成 GPUI 原生渲染</li><li><strong>维护 whisper.rs / whisper.cpp fork</strong> → 「本地跑 Whisper」对他们是既有能力而非新课题</li><li><strong>Apple 平台工程</strong>（osx-sign、unsigned-char）→ 「不派 bot 进会」靠直接采系统音频实现，而这对熟悉 ScreenCaptureKit / AVFoundation 的团队是顺手的事</li><li><strong>移动端 Swift</strong>（openbird）→ 后续做 iOS/Android 与 watchOS 伴侣</li></ul>
+<p><strong>这不是一个「看到会议记录赛道热就来做」的团队，他们本来就在做本地优先的桌面原生应用和本地推理。</strong></p>
+<h3>问题判断</h3>
+<p>作者的判断有三条，指向的都是别人不太在意的地方：</p>
+<ol><li><strong>Bot 参会模式有结构性缺陷。</strong> Otter Notetaker 作为「可见访客」进会，在很多企业要走知情同意流程；在亚太/欧洲合规语境下，「参会者列表里多了一个 bot」本身就是需要额外审批的事实。anarlog 的解法是直接采设备音频——参会者列表里根本没有它。</li><li><strong>闭源不可审计。</strong> Granola / Otter 的数据流是黑盒。anarlog 明确说「不声称 SOC 2 / ISO 27001 / HIPAA」，但用 MIT 源码 + 逐行标注的「What runs where」表来替代第三方审计。</li><li><strong>Agent 生态有缺口。</strong> 会议记录是 agent 最有价值的私有语料之一，但主流 SaaS 都不给本地可编程访问。anarlog 把本地 SQLite 直接暴露成 MCP server + CLI，且不开端口。</li></ol>
+<p><strong>时机为什么是现在</strong>：2026 年恰好同时打开三扇门——Apple Silicon 让端侧 Whisper/Parakeet-large-v3 达到可用实时性；Rust GUI 生态成熟到 GPUI 能替代 Electron/Tauri 做重交互应用；GDPR / CLOUD Act / HIPAA 的企业合规压力到达临界点，用户开始主动寻找可审计的本地方案。</p>
+<p>值得注意的是因果顺序：<strong>GPUI 的存在是 2.0 重写的前置条件，不是重写的原因</strong>。他们先有性能问题，GPUI 恰好是当时的解。</p>
+<h3>解法哲学</h3>
+<p><strong>「用户能动性优先」（user agency first）</strong>，具体化为四条不妥协：</p>
+<p><strong>一、转写与 LLM 彻底解耦。</strong> 这是全局最核心的设计判断，代码里体现为 <code>ProviderKind { Stt, Llm }</code> 两个枚举值——二者在设置、凭据、模型目录、失败提示上完全独立。你可以「本地 Whisper 转写 + Claude 写摘要」，也可以「Sonnet 转写 + Ollama 写摘要」。这在竞品里几乎没有对等物：Granola 的转写和 AI 绑死在同一个云服务里。</p>
+<p><strong>二、本地优先，云可选，且默认不暗示。</strong> CloudSync 对 Pro 用户默认开启但有明确开关，云 AI 是「Anarlog Cloud (US)」这一条可选项而非默认路径。</p>
+<p><strong>三、不做的事被明确列出。</strong> 不做 bot 参会（Otter 的强项）、不做托管工作区（Granola 的强项）、不做 SOC 2 / ISO 27001 / HIPAA 认证、不做闭源。README 直接写「他们在这些地方比我们强」——这种自曝短板式的竞争叙事在开源项目里少见，可信度加分。</p>
+<p><strong>四、性能优先于易用性。</strong> 宁可牺牲易用性（自建 MLX shader 编译链、要求 Xcode 完整安装而非 Command Line Tools、headless Linux 上软件光栅反而更慢也要如实写出来）也不牺牲资源占用。2.0 砍掉 Tauri/WebView 是这份技术洁癖的集中体现。</p>
+<h3>战略意图</h3>
+<p><strong>这是 Fastrepl 的核心产品，但团队注意力已经转移。</strong></p>
+<ul><li>一年三次改名（Hyprnote → char → anarlog）说明定位仍在收敛</li><li>仓库里仍留有 <code>hyprnote.dev</code> 路径痕迹（<code>com.hyprnote.dev/app.db</code>）、<code>GgufLlmModel::AnarlogLLM</code> 的 serde 别名 <code>"HyprLLM"</code>，以及发布脚本里「leaving <code>fastrepl/hyprnote2</code> untouched as the 1.4.36 bridge release」——<strong>1.4.36 作为旧名仓库的桥接版本继续维护</strong>，作者自己在为迁移期做双轨维护</li><li>外部评测（zendot.org、nextbigwhat.com）一致指出重心已转向 <code>char</code></li></ul>
+<p><strong>商业化路径是 open-core，但不是「社区版阉割」。</strong> <code>LICENSING.md</code> 里有一句关键的话：</p>
+<blockquote>
+<p>Public availability of enterprise source does not place it under MIT or make it open source.</p>
+</blockquote>
+<p>也就是说 <strong>enterprise/ 源码可见 ≠ 开源</strong>。MIT 社区层必须能独立 build 和 test 而不需要 enterprise/，共享契约（provider-neutral contracts、normalized events、behavior fixtures、ingestion interfaces）必须放在 MIT 层。</p>
+<p><strong>一个容易被忽略的战略点</strong>：企业层的三个 worker（<code>google-meet-worker</code> / <code>zoom-rtms-worker</code> / <code>meeting-sdk-bridge-worker</code>）就是「不派 bot」叙事的技术对偶。社区版靠 OS 音频捕获拿「设备音频」（只能拿到本机扬声器播出的声音），企业版靠平台官方 SDK 拿「每个参会者的独立音轨」（真正的说话人分离）。两者共用同一套 <code>crates/meeting-capture</code> 契约——这正是「共享契约必须在 MIT 层」的兑现。</p>
+<p>企业层卖的本质是：<strong>让 bot 进会，但部署在客户自己的基础设施上</strong>。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<p>按新颖度 × 实用性排序：</p>
+<h4>1. 用 SQLite 自己的 query planner 做「活查询」依赖分析（新颖度 5/5 · 实用性 5/5 · 可迁移性 5/5）</h4>
+<p><code>crates/db-reactive</code> 是整个仓库技术含量最高的一块，也是最值得单独学的模式。</p>
+<p><strong>问题</strong>：桌面端是本地优先，UI 订阅了 SQL 查询（如「当前会话列表」），需要在数据变更时自动重算推送。但 SQL 的依赖关系只有运行时才知道——静态分析 SQL 里的表名不可靠（CTE、子查询、视图、虚拟表、shadow table 都会骗过正则）。</p>
+<p><strong>方案</strong>：
+- <code>CatalogStore::analyze_query()</code> 读 <code>sqlite_master</code> + <code>PRAGMA table_list</code> 建立 schema catalog，<strong>明确区分 table / view / virtual / shadow 四种 kind</strong>（shadow 表是 FTS5 的 <code>xxx_content</code> / <code>xxx_data</code>）
+- 对查询跑 <code>EXPLAIN QUERY PLAN</code>，从 <code>SCAN xxx</code> / <code>SEARCH xxx</code> 的 detail 里解析依赖表
+- <code>build_alias_map()</code> 用 token 扫描识别 <code>FROM</code> / <code>JOIN</code> / <code>AS</code> / 隐式别名，并用一个 <strong>stop-word 表</strong>（<code>ON</code> / <code>WHERE</code> / <code>SET</code> / <code>INNER</code> / <code>LEFT</code>）排除把关键字误当别名
+- <code>crates/db-change/src/notifier.rs</code> 在 sqlx 的 <code>after_connect</code> 里装 SQLite 的 <strong><code>set_update_hook</code></strong> 记录每次 Insert/Update/Delete，用 <strong><code>set_commit_hook</code></strong> 在事务提交时 flush 并分配全局单调递增的 <code>seq</code>，通过 <code>tokio::sync::broadcast</code> 广播 <code>TableChange{table, kind, seq}</code>；<strong><code>set_rollback_hook</code> 在回滚时 clear</strong> ——保证只有 committed 变更才触发 UI 刷新
+- <code>DependencyWatchIndex</code> 维护 forward（watch_id → targets）/ reverse（target → watch_ids）双向哈希表，表变更时 O(命中数) 找到受影响订阅
+- <code>ReactiveLifecycle</code> 枚举（<code>Initializing</code> / <code>Active { ignore_through_seq }</code> / <code>Closing</code>）+ <code>ignore_through_seq</code> 处理「刚注册订阅时避免被自己触发的写入重复刷新」
+- 解析失败的查询优雅降级为 <code>NonReactive</code>（一次性返回，不自动刷新）</p>
+<p><strong>价值</strong>：零额外 schema 污染——不用为每张表手动维护 trigger 来通知 UI。<code>ChangeTracker</code> 同时维护 <code>latest_by_table</code>，让「这张表最后变更是第几 seq」成为 O(1) 查询，为增量刷新提供依据。</p>
+<p><strong>脆弱点</strong>：依赖分析依赖 <code>EXPLAIN QUERY PLAN</code> 的 detail 字符串格式，这是 SQLite 的实现细节，不同版本可能有差异（代码里对 <code>SCAN</code> / <code>SEARCH</code> 前缀都做了兼容，但仍是脆点）。</p>
+<h4>2. 「agent 只提案、不能直写」的编辑权限模型（新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5）</h4>
+<p><code>crates/agent-access/src/proposals.rs</code>：agent 不能直接改笔记，只能 <code>propose_summary_edit</code> / <code>propose_memo_edit</code>，产生一条 <code>pending</code> 状态的 proposal（含 <code>base_updated_at</code>、<code>current_markdown</code>、<code>proposed_markdown</code>、<code>diff</code>）。用户在桌面端审核后 apply；agent 可以 <code>list_proposals</code> / <code>get_proposal</code> / <code>decline_proposal</code>。</p>
+<p>MCP instructions 里明确写着：「the result stays pending until a human applies it in the desktop app. Never invent meeting titles, dates, or ids. Never access SQLite directly, or claim a proposal was applied.」</p>
+<p><strong>提案是人机协作的最小安全单元</strong>，比「给 agent 完整写权限 + 靠 undo 兜底」安全，也比「只读」有用。CLI 的 <code>Command::Proposals { Create | List | Show | Decline }</code> 与 MCP 共用同一个 <code>agent-access</code> crate，避免两套查询逻辑漂移。</p>
+<h4>3. 域分离 + AAD 绑定的端到端加密同步（新颖度 4/5 · 实用性 4/5 · 可迁移性 3/5）</h4>
+<p><code>crates/e2ee</code> 用 XChaCha20-Poly1305（24 字节随机 nonce），每个密钥用途一个独立域常量——<code>RECOVERY_KEY_ID_DOMAIN</code>、<code>WORKSPACE_KEY_SALT</code>、<code>FIELD_ID_DOMAIN</code>、<code>VALUE_TAG_DOMAIN</code>、<code>PAYLOAD_AAD_DOMAIN</code> / <code>PAYLOAD_AAD_V2_DOMAIN</code>、<code>DEVICE_ENROLLMENT_*_DOMAIN</code>（6 个）。所有 AAD 用<strong>长度前缀拼接</strong>（<code>part.len() as u64</code> + bytes）避免歧义注入。</p>
+<p>两个细节值得注意：
+- <strong>先压缩后加密</strong>（<code>COMPRESS_FIELD_MIN_BYTES = 256</code> 以下不压），避免加密后密文膨胀；解压有 <code>MAX_DECOMPRESSED_FIELD_BYTES = 16MB</code> 上限防解压炸弹
+- <strong>快照 AAD 绑定 <code>snapshot_sequence</code> + <code>key_id</code></strong>，阻止跨工作区/跨序列重放</p>
+<p>另外 <code>crates/db-sync/src/witness.rs</code> 的 <code>E2eeWitnessClient</code> 引入一个只能看到密文、看不到内容的<strong>见证服务</strong>，让服务器能证明「这个变更被发布过」。取消语义用 <code>tokio::select! { biased; ... }</code> 实现——biased 保证取消分支优先，网络请求不会在取消后还跑一会儿。</p>
+<h4>4. helper 子进程协议 + 版本协商做 OS 级音频采集（新颖度 4/5 · 实用性 4/5 · 可迁移性 3/5）</h4>
+<p><code>crates/audio-actual/src/native_meeting/</code> 起一个独立 helper 进程（<code>anarlog-meeting-capture</code>），用 <strong>line-delimited JSON over stdin/stdout</strong> 通信（<code>PROTOCOL_VERSION = "1"</code>）。启动时先 <code>probe</code>（比对协议版本，不匹配明确报错「the meeting helper speaks protocol {other}」），再 <code>start</code>。</p>
+<p><strong>四档超时</strong>：<code>start</code> 30s / <code>control</code> 8s / <code>stop</code> 120s / <code>probe</code> 5s。stop 给 120s 是因为要等 helper 干净落盘暂存音频。</p>
+<p>录音先写 staging 目录，成功后才 <code>release_staging()</code> 原子发布，崩溃可从 <code>StagedJournal</code> / <code>RecoveredTracks</code> 恢复——避免「录了但没保存」。</p>
+<p><strong>把一整套分布式系统的复杂度搬进一个桌面应用</strong>，但对任何需要从其他应用抢系统音频的软件都是可复制的骨架。</p>
+<h4>5. AEC 参考信号自适应对齐（新颖度 3/5 · 实用性 4/5 · 可迁移性 3/5）</h4>
+<p><code>EchoCanceller</code> 用自研 <code>crates/aec</code> 做声学回声消除，但真正的巧思是 <code>AecReferenceAligner</code>：<strong>当检测到扬声器参考信号与麦克风的对齐关系发生变化（<code>alignment_changed</code>）时，重置 AEC 滤波器并清空线性回声增益估计</strong>。这解决了播放设备切换、蓝牙耳机延迟漂移等真实场景下 AEC 滤波器失效的问题——这是一个「做过实时音频的人」才会写出的补丁。</p>
+<h4>6. <code>CaptureInstant</code> 用整数帧号而非毫秒（新颖度 3/5 · 实用性 4/5 · 可迁移性 4/5）</h4>
+<p><code>CaptureInstant(pub u64)</code> 内部是 48kHz 的帧计数，<code>from_millis</code> / <code>as_millis</code> 做转换。<strong>用整数帧计数避免浮点毫秒在长时间录音中的累积误差</strong>。配套的 <code>CaptureTimeline</code> 用 span 数组处理「音频流中途有缺口 / 中断重连」的时间映射，能检测 <code>Backwards</code>（音频倒退）和 <code>OutOfRange</code>。</p>
+<h4>7. <code>CaptureAuthority</code> 作为多采集源的生命周期仲裁者（新颖度 3/5 · 实用性 4/5 · 可迁移性 3/5）</h4>
+<p>桌面 app、浏览器扩展、企业 SDK worker 可能同时想控制同一次录音。<code>CaptureAuthority</code> trait 提供 <code>is_current</code> / <code>confirmed_call</code> / <code>extension_handles_actions</code>，配合 <code>MeetingLifecycleEvent::Started { owner: LifecycleOwner }</code> 保证同一时刻只有一个 owner 能执行 pause/resume/stop。<strong>多个采集源并存时，权威判定必须唯一</strong>，否则用户点一次暂停可能暂停了错误的轨道。</p>
+<h4>8. CSS 设计 token → Rust 主题的构建期代码生成（新颖度 3/5 · 实用性 4/5 · 可迁移性 4/5）</h4>
+<p><code>build.rs</code> 解析 <code>packages/design-system/src/tokens.css</code> 的 CSS 自定义属性（HSL 三通道），转成 <code>gpui::hsla()</code> 字面量生成 <code>#[derive(Clone, Copy)] pub struct Theme</code>。<strong>light 和 dark 两套 token 的 key 集合完全相等，否则编译失败</strong>——设计 token 单一来源在 CSS，Rust 端零手写重复。</p>
+<h3>可复用的模式与技巧</h3>
+<ol><li><strong>「换壳不换数据」的资产分层：</strong>把长期演进的核心资产（数据库 schema）从会被替换的外壳（UI 框架）里彻底隔离。做法是 schema 权威唯一（<code>db-app</code>）+ 独立 workspace + 独立 lock 文件 + 独立发布节奏。— 适用场景：所有要重写 UI 层但已有大量存量数据的桌面/移动应用</li><li><strong>「用数据库自己的 planner 做活查询依赖分析」</strong> — 适用场景：SQLite + 订阅式 UI 的桌面应用、Electron 应用</li><li><strong>「agent 只提案、人审批」的写权限模型</strong> — 适用场景：任何把 LLM 接入用户私有文档的场景（笔记、邮件、CRM）</li><li><strong>「同一 vendor 的多能力域共享凭据但可独立降级」：</strong><code>ProviderKind</code> 参数化 secret 槽位，共享只在官方域时生效（<code>is_openrouter_url()</code> 要求 https + 无 user/pass + 无 port + host 为官方域），自建中转不会误共享 — 适用场景：多供应商 AI 接入层</li><li><strong>「append-only migration + <code>-- breaking</code> 兼容地板」：</strong>已发布的 migration 永不修改；破坏性变更用文件头注释声明，老版本读到会拒绝打开数据库并提示升级。<strong>Nightly 和 stable 共享一个数据库，所以 nightly 发出的 breaking migration 会把 stable 锁在门外，直到 stable 也发出去</strong> — 适用场景：所有本地优先应用的双轨发布</li><li><strong>「域分离的密钥派生」：</strong>每个用途一个独立域常量 + AAD 长度前缀拼接 + <code>Zeroize</code> / <code>Zeroizing</code> 全程清理密钥材料 — 适用场景：任何自建端到端加密</li><li><strong>「helper 子进程 + 版本协商 + 分级超时」：</strong>把有特权的系统能力隔离到子进程 — 适用场景：需要调用系统级 API 的桌面应用</li><li><strong>「CI 强制单向依赖」的混合许可 monorepo：</strong>独立 workspace + 路径化许可 + 脚本扫描所有 manifest 的依赖表（Rust 的 deps/dev-deps/build-deps/<code>[target.*]</code> + JS 的四种）检查反向引用 — 适用场景：所有 open-core 项目</li><li><strong>「显式状态对象」重构法：</strong>把散落的全局 flag 收敛为单一枚举状态 + 显式迁移，配合穷举 match 查漏 — 适用场景：任何有 3 年以上演进史的代码库</li><li><strong>「构建期把设计 token 和文案编译成二进制」：</strong>CSS 变量 → Rust 常量；<code>.po</code> → 自定义二进制（magic <code>ANLG</code> + version 1 + 共享 msgid 表）→ gzip → <code>include_bytes!</code>；运行时只维护一个 <code>AtomicUsize</code> locale index — 适用场景：多语言 + 多栈的桌面应用</li><li><strong>「本地 MCP over stdio，零端口」</strong> — 适用场景：隐私敏感的本地数据集成</li><li><strong>「本地优先 + 可审计」的诚实文档化：</strong>README 主动列出对手领先之处并声明自己<strong>不</strong>声称的认证；文档里的「What runs where」逐行标注每个环节的执行位置；官方博客主动披露自家方案的失败面 — 适用场景：所有做隐私声明的开源产品</li></ol>
+<h3>关键设计决策</h3>
+<h4>决策 1：GPUI 单进程架构，UI 层与后端彻底分离成两套生命周期模型</h4>
+<ul><li><strong>问题：</strong>Tauri 1.4.x 冷启动 4.4 秒、空闲内存 985 MiB（5,000 笔记），根因是每个窗口都带一个 WebView + JavaScriptCore 运行时</li><li><strong>方案：</strong>2.0 完全删除 Tauri 外壳（<code>chore: remove remaining Tauri desktop code and consolidate onto GPUI (#8335)</code>），<code>apps/desktop-gpui</code> 变成 <strong>362 个 .rs / 414,375 行纯 Rust，0 行 TypeScript</strong>。但关键取舍在于——<strong>不是「Rust UI 直接调 Rust 数据层」，而是在一个进程里跑两套生命周期模型：</strong><code>apps/desktop-gpui/runtime/</code> 是一个独立的 <code>desktop_runtime</code> crate，用 <code>ractor</code> actor 系统（<code>ractor = "0.15.10"</code>）组织后端；GPUI 的 <code>ApplicationView</code> 只通过 <code>RuntimeHandle</code>（<code>submit</code> / <code>service</code> / <code>observe_document</code>）与之通信。数据层完全没动：同一个本地 SQLite，98 个 migration 一字未改</li><li><strong>Trade-off：</strong>赢——冷启动 17.7× 提速、空闲内存 19× 降低、笔记切换中位延迟 13×（911.1 → 70.1 ms）、签名 DMG 反而更小（203.9 → 170.2 MiB）；输——GPUI 生态远小于 Electron/React，团队必须自己写设计系统、i18n 二进制格式、图标导出脚本、可访问性层；headless Linux 软件光栅下 CPU 反升 48.1%</li><li><strong>可迁移性：</strong><strong>高</strong>。「重交互本地应用从 WebView 迁到原生渲染」对任何「本地优先 + 大列表 + 需要秒开」的桌面软件都成立</li></ul>
+<h4>决策 2：142 个 crate 的极端细粒度拆分</h4>
+<ul><li><strong>问题：</strong>超大 Rust 项目里，macOS-only 的 <code>native_meeting</code>、Linux-only 的 <code>notification-linux</code>、Windows-only 的 <code>plugins/windows</code> 会互相污染构建</li><li><strong>方案：</strong><code>crates/audio</code> 只有 trait 定义，<code>crates/audio-actual</code> 才有 rodio/cpal/wasapi 依赖；根 workspace 统一用 <code>alng-*</code> 别名指向 <code>package = "xxx"</code>，规避 crate 名冲突。<code>crates/db-{app,core,change,execute,migrate,reactive,sync}</code> 七个 crate 覆盖一个 SQLite 数据库的全部关注点，每个 crate 单一职责且在各自的 <code>AGENTS.md</code> 里写死归属规则</li><li><strong>Trade-off：</strong>赢——编译期依赖隔离；输——<code>apps/desktop-gpui</code> 被根 workspace <code>exclude</code>（有独立 <code>Cargo.lock</code> 和 <code>rust-toolchain.toml</code>），这解耦了发布节奏（桌面端每周发几个版本，142 个共享 crate 的 API 变更不能每次触发全 workspace 验证），<strong>代价是根 <code>cargo check</code> 覆盖不到桌面端</strong>，AGENTS.md 明确警告这点</li><li><strong>可迁移性：</strong>中</li></ul>
+<h4>决策 3：CLI + MCP 二合一，读同一份 SQLite，开不开端口由 transport 决定</h4>
+<ul><li><strong>问题：</strong>用户想让 agent 读自己的会议记录，可能路径有三条——写 SDK、起 HTTP API、给 agent 一个能读本地 DB 的工具，每条都有代价</li><li><strong>方案：</strong><code>apps/cli</code> 一个二进制同时是 CLI 和 MCP server（<code>anarlog mcp</code>）。本地 MCP 走 <strong>stdio，不开端口</strong>（用 <code>rmcp</code> Rust SDK v3.2），server 直接读桌面端留下的本地 SQLite——README 强调「The local server opens no port and sends no meeting data to Anarlog's servers」。托管 MCP 走 Streamable HTTP + OAuth，并<strong>硬编码 host 白名单</strong>（<code>localhost</code>、<code>127.0.0.1</code>、<code>::1</code>、<code>api.anarlog.so</code>、两个 fly.dev 域名）防 DNS rebinding。MCP server 可按会议 scope 收窄（<code>AnarlogMcpServer::scoped(db, meeting_id)</code> 只暴露 5 个工具，<code>check_meeting()</code> 拒绝访问 scope 外的 meeting_id）</li><li><strong>Trade-off：</strong>赢——零端口是强隐私卖点且真的没有网络代码路径；MCP tool 的 <code>annotations(read_only_hint, destructive_hint, idempotent_hint, open_world_hint)</code> 标注属性，tool 描述本身就是 prompt engineering（<code>DEFAULT_INSTRUCTIONS</code> 是一份完整操作手册）；输——MCP 是新协议，<code>rmcp</code> v3.2 还在演进；本地 MCP 依赖桌面端至少启动过一次来创建数据库；CLI 二进制不在 Mac App Store 版里</li><li><strong>可迁移性：</strong><strong>高</strong>。「本地 MCP over stdio + 只读工具 + 写操作走提案待审」可直接搬到任何「把本地私有数据接给 agent」的桌面应用</li></ul>
+<h4>决策 4：<code>ProviderKind</code> 双枚举 + 四个 resolver 闭包，而非一个大 trait</h4>
+<ul><li><strong>问题：</strong>provider 数量爆炸（4 种 wire protocol × 本地/云 × STT/LLM），用大 trait 会导致 trait 层级膨胀</li><li><strong>方案：</strong>四个独立的 <code>Arc&lt;dyn Fn&gt;</code> resolver 类型——<code>CloudResolver</code> / <code>LocalResolver</code> / <code>OnDeviceResolver</code> / <code>SecretResolver</code>。注意 <code>SecretResolver</code> 的签名带 <code>ProviderKind</code>：<strong>同一 provider（openrouter）的 LLM key 和 STT key 是两个独立的 secret 槽位</strong>。协议适配在传输层：<code>meeting/provider.rs</code> 定义 <code>Protocol { OpenAi, Responses, Anthropic, Google }</code>，统一的 <code>ChatCompletionRequest</code>（OpenAI 形状 + <code>#[serde(flatten)] extra</code> 兜底未知字段）转各家格式</li><li><strong>失败也是一等公民：</strong><code>Setup</code> 枚举（<code>Provider</code> / <code>SignIn</code> / <code>Plan</code> / <code>ApiKey</code> / <code>Model</code>）表示「还没配置好」的 5 种原因，各有专门的 UI 引导文案</li><li><strong>重试策略有细节：</strong><code>retry_delay()</code> 尊重 <code>retry-after-ms</code> / <code>retry-after</code>（秒或 HTTP-date），但超过 <code>MAX_RETRY_AFTER</code>（60s）直接放弃；<code>retryable_send_error()</code> 只对 <code>ConnectionRefused</code> / <code>ConnectionReset</code> / <code>ConnectionAborted</code> 重试，<strong>timeout 不重试</strong>（超时往往是慢模型而非瞬时故障，重试只会浪费配额）</li><li><strong>Trade-off：</strong>赢——provider 爆炸时不需要膨胀 trait 层级；输——resolver 是 <code>Arc&lt;dyn Fn&gt;</code> 而非具名 trait，<strong>编译期无法约束实现契约</strong>，只能靠 runtime 的 <code>Setup</code> 枚举兜底；且 <code>Setup::of</code> 用<strong>错误消息字符串相等</strong>来反推类型，这是脆弱的耦合——重构 <code>Setup::message()</code> 文案会静默破坏这个反推</li><li><strong>可迁移性：</strong>高</li></ul>
+<h4>决策 5：i18n 自研二进制目录 + 构建期主题代码生成</h4>
+<ul><li><strong>问题：</strong>109 种语言 + 桌面 GPUI + Web + 移动端，用现成 i18n crate 要么塞不进 GPUI 的渲染模型，要么运行时解析 <code>.po</code> 太慢</li><li><strong>方案：</strong><code>.po</code> → <code>build.rs</code> → gzip 压缩的自定义二进制 → <code>include_bytes!</code>。自定义格式（<code>apps/desktop-gpui/src/i18n.rs</code>）：magic = <code>b"ANLG"</code>，version = 1，然后是共享的 msgid 字符串表（避免每语言重复存 key）+ 每语言的 (msgid_index, text) 条目表。用 <code>checked_add</code> 做长度溢出检查，用 <code>data.get(*cursor..end)</code> 做边界检查。运行时是 <code>AtomicUsize</code> 的 locale index，切换语言 = 改一个原子整数</li><li><strong>Trade-off：</strong>赢——109 语言在桌面端启动开销几乎为零；输——自研格式没有生态工具链，翻译者贡献需要额外流程；<code>build.rs</code> 里手写的二进制编解码器是典型的重复造轮子风险区（虽有 magic/version 校验和边界检查兜底）</li><li><strong>可迁移性：</strong>中</li></ul>
+<h4>决策 6：TipTap/ProseMirror JSON 为唯一真相 + LCS 块级三方合并</h4>
+<ul><li><strong>问题：</strong>笔记要能被多端编辑、被 agent 提案修改、能导出 Markdown、还要在云同步冲突时合并</li><li><strong>方案：</strong>TipTap-dialect ProseMirror JSON 是唯一真相（<code>crates/tiptap</code>），桌面和移动用同一个 schema。合并（<code>crates/tiptap/src/merge.rs</code>）用 <strong>LCS 对齐 base 和各侧的块序列</strong>得到 hunk，把 local/remote 的 hunk 按 base 区间聚类成 cluster，cluster 内冲突按 <code>prefer</code> 侧解决，同时把 base/local/remote 三方内容记录成 <code>BlockConflict</code> 返回给 UI。冲突 UI（<code>editor/pane/conflict.rs</code>）做乐观并发检查，且 <code>model.composing()</code>（IME 组字中）时禁止操作——这是很多编辑器会踩的坑</li><li><strong>一个细节：</strong>合并代码被 vendor 了——上游 <code>mdast_util_to_markdown</code> 有 Unicode 转义的 byte-index bug（<code>chars().nth(byte_offset)</code>），他们 vendor 了一份修好的版本并在 <code>Cargo.toml</code> 注明</li><li><strong>Trade-off：</strong>赢——块级合并对「以段落/列表项为单位」的会议笔记足够且可解释；输——同一段落内双方各改几个字时会退化成整块冲突；自己实现合并而不是用 CRDT（依赖里有 <code>yrs = "0.26"</code>，说明团队评估过 Yjs 但最终没用）</li><li><strong>可迁移性：</strong>中</li></ul>
+<h4>决策 7：「显式状态化」重构——把隐式全局状态收敛为单一显式状态对象</h4>
+<p>这是最值得其他团队直接借鉴的工程实践。长期演进的大型 Rust 应用里，状态散落在多个 <code>AtomicBool</code> / <code>Arc&lt;Mutex&lt;...&gt;&gt;</code> / <code>OnceLock</code> 里，导致「某个状态到底由谁拥有、什么时候迁移到哪个阶段」无法推理。典型症状是「音频 EOF 后 handle 被 drop，但原来的 trailing-message 截止时间要保留，不能再等五秒宽限期」这类难复现的 bug。</p>
+<p>连续的规范化 commit 把这件事系统性地做掉了：</p>
+<ul><li><code>refactor(ws-client): drive the send loop from one send state (#9020)</code> — 213 行改动</li><li><code>refactor(mobile): track batch transcription jobs in one state machine (#9016)</code></li><li><code>refactor(stripe): run webhook stages from one stage table (#9012)</code></li><li><code>refactor(desktop): route automation delivery through one ledger (#9027)</code></li><li><code>refactor(desktop): make account refresh backoff explicit (#9030)</code></li><li><code>refactor(desktop): track each upload in one session slot (#9036)</code></li><li><code>refactor(supabase-auth): hold the JWKS cache in one explicit state</code></li></ul>
+<p><strong>Trade-off</strong>：赢——状态机可枚举（穷举 match 覆盖所有阶段，编译器帮你查漏），状态迁移可测，且这类重构往往在过程中发现真 bug（<code>#9020</code> 就是在修一个 trailing-message 截止时间被重置的 bug）；输——纯机械收益、不改行为的重构在 142 crate 的仓库里是巨大的 review 负担。<strong>从 commit 密度看，这是团队在有意识地把「每次需求都往全局状态上加一个 flag」的债务一次性还掉。</strong></p>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>anarlog</th>
+<th>Meetily</th>
+<th>Yogurt</th>
+<th>Granola</th>
+<th>Otter.ai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Star 数</td>
+<td>10,859</td>
+<td>33,577</td>
+<td>5,082</td>
+<td>闭源</td>
+<td>闭源</td>
+</tr>
+<tr>
+<td>开源许可</td>
+<td>MIT（+ enterprise 商业层）</td>
+<td>MIT</td>
+<td>MIT</td>
+<td>闭源</td>
+<td>闭源</td>
+</tr>
+<tr>
+<td>GUI 技术栈</td>
+<td>GPUI 原生 Rust（0 行 TS）</td>
+<td>Electron / Tauri</td>
+<td>Electron</td>
+<td>Web</td>
+<td>Web</td>
+</tr>
+<tr>
+<td>冷启动（5,000 笔记）</td>
+<td><strong>248.7 ms</strong></td>
+<td>未公开</td>
+<td>未公开</td>
+<td>Web 架构，不可比</td>
+<td>Web 架构，不可比</td>
+</tr>
+<tr>
+<td>空闲内存</td>
+<td><strong>52.2 MiB</strong></td>
+<td>未公开</td>
+<td>未公开</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>端侧实时转写</td>
+<td>仅 Apple Silicon（Win/Linux 为 beta）</td>
+<td>Parakeet 跨平台覆盖更全</td>
+<td>whisper.cpp（Mac/Win/Linux）</td>
+<td>云端</td>
+<td>云端</td>
+</tr>
+<tr>
+<td>不派 bot 参会</td>
+<td>✅</td>
+<td>✅</td>
+<td>✅</td>
+<td>✅</td>
+<td>❌（Notetaker 反而是可见访客）</td>
+</tr>
+<tr>
+<td>MCP / agent 接入</td>
+<td>✅ MIT 层（stdio 零端口 + 提案制写权限）</td>
+<td>Pro 层</td>
+<td>✅ 本地 MCP</td>
+<td>❌</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>企业能力</td>
+<td>SSO/SCIM/审计/客户自托管采集平面</td>
+<td>❌</td>
+<td>❌</td>
+<td>SOC 2 Type II</td>
+<td>全球企业渗透</td>
+</tr>
+<tr>
+<td>付费层</td>
+<td>Pro $14/人/月</td>
+<td>Pro $10/人/月</td>
+<td><strong>完全无付费层</strong></td>
+<td>订阅制</td>
+<td>订阅制</td>
+</tr>
+<tr>
+<td>独立托管 Demo</td>
+<td>无</td>
+<td>—</td>
+<td>—</td>
+<td>有</td>
+<td>有</td>
+</tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<p><strong>技术护城河（真实但窄）</strong>：GPUI 性能 + 系统音频捕获 + 自研 DSP 栈（aec / vad / voiceprint / resampler）+ 三层许可架构。这个组合很难被快速复制——尤其 GPUI 那部分需要团队有 native UI 的深厚功力，Yogurt 和 Minutes 都没做原生 UI 重写。</p>
+<p><strong>叙事护城河（真实）</strong>：「不派 bot + 数据在本地 + 代码可审计」三件套在合规敏感场景里几乎没有替代品。Otter / Granola 结构上做不到，Meetily 做到了但没有企业层和 agent 集成。</p>
+<p><strong>数据护城河（弱但存在）</strong>：98 个 migration 积累的 schema、TipTap 文档格式、<code>agent-access</code> 访问层、109 语言文案、142 个 crate 的边界划分。这些不是护城河，但<strong>是迁移成本</strong>。</p>
+<h3>竞争风险</h3>
+<p><strong>一、团队注意力转移是最实在的风险。</strong> 外部观察一致指出重心转向 <code>char</code>，一年三次改名说明定位仍在收敛。截至 2026-12-19 anarlog 仍保持日更节奏（当天还有提交），但 bus factor ≈ 2 且其中一个人已经在分心。</p>
+<p><strong>二、隐私叙事比实现更「纯净」。</strong> 第三方实测指出：PostHog 分析与采样脱敏会话回放默认开启、崩溃上报仍会外发；共享笔记与 Cloud API 副本在服务端<strong>仍可读</strong>（非端到端加密存储）；且明确声明未审计网络流量、加密、删除机制。对法律敏感用户这是硬伤。</p>
+<p><strong>三、Yogurt 是最直接的威胁。</strong> 2026-11 出现，同样 YC 背书、同样全本地、同样带 MCP、完全无付费层、零配置。「全本地 AI 会议笔记」这个位置正在变拥挤。</p>
+<p><strong>四、社区体量落后。</strong> Meetily 33.5K vs anarlog 10.8K，接近 3 倍。开源项目的胜负很大程度看社区反馈密度，而 anarlog 关闭了 Issue 只留 Discord——这在「需要公开可检索的问题追踪」的开发者心智里是减分项。</p>
+<p><strong>五、配置复杂度是劝退门槛。</strong> 本地优先意味着用户要自己装模型、配 key、选 provider，对非技术用户是巨大摩擦。</p>
+<p><strong>六、open-core 叙事的持续摩擦。</strong> MIT badge 在 README 顶部很显眼，而 enterprise 的边界要读 <code>LICENSING.md</code> 才知道。</p>
+<h3>生态定位</h3>
+<p>anarlog 在生态里的位置是「<strong>本地优先会议记录的技术标杆 + 企业采集平面的产品化者</strong>」。</p>
+<p>它不打算在「易用性」赛道和 Granola/Otter 正面竞争（那需要企业销售团队和 SOC 2 预算），也不打算在「社区体量」赛道和 Meetily 竞争。它押注的是：<strong>当合规压力和 agent 编程需求同时到来时，会有人需要一个可审计、可编程、性能合格的本地会议记录底座</strong>。这个位置目前没人占。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差：</strong><strong>不存在 star 层面的套利空间</strong>——10.8K star 已是该细分类目第一梯队，且早已 Product Hunt 首日登顶。真正的信息差在<strong>技术细节层面：</strong>几乎没有中文内容系统拆解过它的 <code>crates/db-reactive</code>（SQLite planner 依赖分析）、<code>crates/agent-access</code>（提案制 agent 写权限）、<code>crates/e2ee</code>（域分离 + witness 见证）这三块。这三块与「AI 会议记录」这个品类标签无关，是可以直接拆解复用的通用工程模式。</li><li><strong>技术借鉴：</strong>可迁移性最高的三条——(a) <strong>SQLite 活查询依赖分析</strong>，直接替换掉「每张表手动写 trigger 通知 UI」的脏办法，任何本地数据库 + 订阅式 UI 的桌面/移动应用都能用；(b) <strong>append-only migration + <code>-- breaking</code> 兼容地板</strong>，解决「nightly 与 stable 共享同一数据库」的发布地狱；(c) <strong>agent 提案待审模型</strong>，任何把 LLM 接入用户私有文档的场景都需要。</li><li><strong>生态位：</strong>在「把本地私有数据接给 agent」这条 2026 年的新赛道上，anarlog 是目前最完整的开源实现——本地 stdio MCP、零端口、按 meeting scope 收窄、只读工具 + 提案制写权限、配套发布的 <code>skills/anarlog/</code> agent skill。<strong>没有第二个项目把这套东西凑齐。</strong></li><li><strong>趋势判断：</strong>符合两条明确趋势——(a) <strong>本地优先 AI</strong>（合规压力 + 端侧模型可用性双重驱动）；(b) <strong>Agent 可编程化</strong>（会议记录是 agent 最缺的私有语料）。相比竞品有明确后发优势：GPUI 那套原生性能栈是「先做的人才能拿走」的资产。但窗口正在收窄——Yogurt 在 2026-11 已经站在同一个叙事上。</li></ul>
+<h2>风险与不足</h2>
+<p><strong>一、组织风险高于技术风险。</strong> 工程质量处于「小团队能达到的上限」：4,955 个 Rust 测试函数、38 个 CI workflow、14 个 crate <code>forbid(unsafe_code)</code>、clippy <code>-D warnings</code> + 自定义 deny lint、CI 强制许可边界。真正的短板不在工程，而在于——<strong>这套流程本身需要人来维护，而人正在离开</strong>。142 个 crate + 38 个 workflow 的系统对 2 个核心维护者的依赖度是结构性风险。</p>
+<p><strong>二、Issue 与 Discussions 全部关闭是双刃剑。</strong> 官方把「单一信息入口 + 直接对话用户」看得比「公开可检索的问题追踪」更重要，这是小团队控制支持成本的合理取舍。但代价是反馈不再公开沉淀，第三方无法判断 roadmap 的争议点，社区透明度低于同规模项目。</p>
+<p><strong>三、隐私叙事与实现的差距。</strong> 第三方评测明确指出：PostHog 分析 + 采样脱敏会话回放默认开启、崩溃上报外发、共享笔记服务端可读。对一个把「隐私」写在首页的产品，这是叙事风险。</p>
+<p><strong>四、平台覆盖不均。</strong> 原生系统音频捕获（native meeting engine）是 <strong>macOS-only</strong>（<code>supported: cfg!(target_os = "macos")</code>，非 macOS 直接返回 <code>Unavailable { reason: "the native meeting engine is macOS-only" }</code>）。Linux/Windows 用户拿不到系统音频，只能用 legacy 引擎或浏览器扩展。实时端侧转写在 Windows/Linux 也仍是 beta。</p>
+<p><strong>五、配置门槛。</strong> 首次使用要自己装 Whisper 模型（Apple Silicon 上跑）或选 provider、建 API key、选 LLM。对非技术用户是巨大摩擦——Granola 装完就能用。</p>
+<p><strong>六、技术上的脆点。</strong> <code>db-reactive</code> 依赖 <code>EXPLAIN QUERY PLAN</code> 的 detail 字符串格式（SQLite 实现细节，不同版本可能变化）；<code>Setup::of</code> 依赖错误消息字符串相等做反推（重构文案会静默破坏）；<code>Setup</code> 是 runtime 兜底而非编译期约束（resolver 用 <code>Arc&lt;dyn Fn&gt;</code> 而非具名 trait）。</p>
+<p><strong>七、粒度成本。</strong> 142 个 crate 的细粒度拆分带来编译期依赖隔离的好处，但也让 <code>apps/desktop-gpui</code> 落在根 workspace 的 <code>exclude</code> 之外——根 <code>cargo check</code> 覆盖不到桌面端，AGENTS.md 明确警告这点。</p>
+<p><strong>八、无扩展者示例。</strong> 没有 <code>examples/</code> 目录，142 个 crate 没有面向扩展者的示例代码。对「怎么用」够（CLI 文档 + MCP JSON 配置示例 + 发布的 agent skill），对「怎么扩展」不够。</p>
+<h2>行动建议</h2>
+<ul><li>
+<p><strong>如果你要用它：</strong></p>
+<ul><li><strong>适合：</strong>macOS 上做技术型工作、会议合规敏感、希望 agent 读自己会议记录的人；愿意自己配 provider 和模型的人</li><li><strong>不适合：</strong>非技术用户（配置门槛）、Linux/Windows 需要系统级音频捕获的用户（native engine 是 macOS-only）、需要 SOC 2 才能采购的企业、需要 SaaS 生态（Slack/Notion/Salesforce）集成的团队</li><li><strong>对比选择：</strong>想要零配置和最好输出质量 → Granola；要最大开源社区和跨平台端侧转写 → Meetily；要完全离线无付费层 → Yogurt；要日常听写 → OpenWhispr；只需要一个能替你会中的 bot → Otter Notetaker</li><li><strong>上手路径：</strong>先跑 <code>brew install --cask anarlog</code> 装好桌面端（本地 MCP 依赖数据库已存在），再从源码 build CLI 跑 <code>anarlog mcp</code> 接入 agent；或者直接用 <code>skills/anarlog/</code> 发布的 agent skill</li><li><strong>注意：</strong>先在 AI 设置里确认「Share usage data」和崩溃上报的开关状态，再决定要不要用于敏感会议</li></ul>
+</li><li>
+<p><strong>如果你要学它：</strong></p>
+<ul><li><strong>必读 1：</strong><code>crates/db-reactive/src/explain.rs</code> + <code>schema.rs</code> + <code>crates/db-change/src/notifier.rs</code> —— SQLite 活查询依赖分析的完整实现，是全仓库最值得学的一块</li><li><strong>必读 2：</strong><code>crates/agent-access/src/proposals.rs</code> + <code>crates/mcp/</code> —— agent 提案制写权限模型，以及 MCP tool 描述怎么当 prompt engineering 用</li><li><strong>必读 3：</strong><code>crates/db-app/AGENTS.md</code> + <code>.sql</code> migration 的 <code>-- breaking</code> 标记 —— 本地优先应用的 schema 治理规则</li><li><strong>必读 4：</strong><code>crates/audio-actual/src/native_meeting/wire.rs</code> —— helper 子进程协议、版本协商、四档超时</li><li><strong>必读 5：</strong><code>crates/e2ee/src/lib.rs</code> —— 域分离 + AAD 长度前缀拼接的标准实现</li><li><strong>必读 6：</strong><code>apps/desktop-gpui/runtime/</code> —— 一个进程里跑 GPUI 和 ractor actor 两套生命周期模型的完整样例</li><li><strong>工程实践必读：</strong>23KB 的 <code>AGENTS.md</code>（分组件验证命令表、归属规则表、注释政策）+ 连续的 <code>#9020</code> / <code>#9016</code> / <code>#9012</code> 显式状态化重构 commit</li><li><strong>配套阅读：</strong>官方博客《Rebuilding Anarlog in GPUI》（含完整基准方法论与失败面披露）和《How to Feed Local Meeting Transcripts into Claude Code and Cursor via MCP or CLI》</li></ul>
+</li><li>
+<p><strong>如果你要 fork 它：</strong></p>
+<ul><li><strong>优先改的方向：</strong>补 <code>examples/</code> 目录和面向扩展者的 crate 文档；把 <code>db-reactive</code> 的 <code>EXPLAIN QUERY PLAN</code> 解析改成版本无关的依赖推导（避免绑定 SQLite 实现细节）；给 <code>Setup</code> 枚举换成结构化错误类型而非字符串相等反推</li><li><strong>绕不开的坑：</strong><code>enterprise/</code> 的边界——fork 后要么删掉（注意 <code>check_license_boundary.py</code> 的 CI 门禁需要一并处理），要么保留商业许可。共享契约在 MIT 层的规则意味着你的 fork 需要自己决定哪些 crate 属于「两边都要用」</li><li><strong>技术债：</strong>Rust 代码注释率仅 1.4%（<code>AGENTS.md</code> 明确政策：「Do not add code comments; they go stale. Keep only comments a tool reads or a license requires」）。如果你团队习惯写注释，这套政策需要先对齐——否则 fork 出来的代码可读性会对你不友好</li><li><strong>数据库兼容：</strong>98 个 append-only migration 意味着你的 schema 变更必须同样遵守「additive only + <code>-- breaking</code> 标记」规则，不能修改已发布的 SQL</li><li><strong>CI 成本：</strong>38 个 workflow + SHA-pinned actions，fork 后需要配好所有签名/发布凭据才有意义，纯本地开发可以只留 <code>desktop_ci</code> / <code>db_ci</code></li></ul>
+</li></ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td><a href="https://deepwiki.com/fastrepl/anarlog">fastrepl/anarlog</a>（已收录，含 data-layer、supabase-backend 等分册）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td>未收录（<code>https://zread.ai/fastrepl/anarlog</code> 返回 403）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td>无（未找到 arXiv 相关论文）</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>无独立托管 Demo；官方提供 <a href="https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif">Demo GIF</a> 与本地安装即用（<code>brew install --cask anarlog</code>）</td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td><a href="https://docs.anarlog.so">docs.anarlog.so</a> · 官网 <a href="https://anarlog.so">anarlog.so</a></td>
+</tr>
+<tr>
+<td>官方博客</td>
+<td><a href="https://anarlog.so/blog">https://anarlog.so/blog</a> —— 20+ 篇 SEO 型矩阵内容，技术含量集中在 GPUI 重写与 MCP/CLI 两篇</td>
+</tr>
+<tr>
+<td>社区</td>
+<td>Discord · Reddit r/anarlog · Product Hunt（首日登顶）</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<blockquote>
+<p><strong>数据来源与口径说明</strong>：本报告的事实层由 <code>collect_repo_facts.py</code> 确定性采集（<code>tmp/repo-facts-anarlog.json</code>），分析层经三阶段深度挖掘。中间产物见 <code>tmp/anarlog-phase{1,2,3}-analysis.md</code>。</p>
+<p>三处需要注意的口径修正：(1) facts JSON 的 <code>dependencies</code> 只读了根 <code>package.json</code>，实际为 Rust 327 crate / TS 127 runtime 依赖；(2) <code>release_count</code> 记为 100 是采集脚本截断，实际 GitHub Release 为 <strong>364</strong>（已用分页确认）；(3) <code>version_strategy</code> 标注「无明显规律」是未识别 <code>{component}_v{version}</code> 结构的默认判定，实际为 7 条独立组件版本轨。</p>
+<p>两处无法采集的维度：star 时间序列采样被 GitHub API 403 拒绝（<code>Resource not accessible by integration</code>），增长曲线用第三方评测快照反推；GitHub Issues 与 Discussions 被官方主动关闭（<code>has_issues: false</code>），故无 issue 列表，改用 17 个开放 PR 与 README 显式声明作为替代信号。</p>
+</blockquote>
+</body>
+</html>
