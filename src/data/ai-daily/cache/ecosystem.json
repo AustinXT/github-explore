@@ -1,51 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-18",
+    "last_run": "2026-12-19",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/jingyaogong/minimind",
-      "canonical_url": "https://github.com/jingyaogong/minimind",
-      "event_date": "2026-11-17",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/thedotmack/claude-mem",
-      "canonical_url": "https://github.com/thedotmack/claude-mem/releases/tag/v16.0.0",
-      "event_date": "2026-11-18",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/withcoral/coral",
-      "canonical_url": "https://github.com/withcoral/coral",
-      "event_date": "2026-11-18",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/abhigyanpatwari/gitnexus",
-      "canonical_url": "https://github.com/abhigyanpatwari/GitNexus/releases/tag/v1.6.13-rc.240",
-      "event_date": "2026-11-17",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/ruvnet/ruflo",
-      "canonical_url": "https://github.com/ruvnet/ruflo/releases/tag/v3.77.2",
-      "event_date": "2026-11-17",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/vaibhaav-tiwari/deepseek-v3-jax",
-      "canonical_url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-      "event_date": "2026-11-14",
-      "date_seen": "2026-11-18"
-    },
-    {
-      "key": "github.com/didi/helixharness",
-      "canonical_url": "https://github.com/didi/helixharness",
-      "event_date": "2026-11-18",
-      "date_seen": "2026-11-18"
-    },
     {
       "key": "github.com/tencent-hunyuan/hy4-flash",
       "canonical_url": "https://github.com/Tencent-Hunyuan/Hy4-flash",
@@ -1989,6 +1947,78 @@
       "canonical_url": "https://github.com/bigai-nlco/Doppio",
       "event_date": "2026-12-17",
       "date_seen": "2026-12-18"
+    },
+    {
+      "key": "github.com/leonxlnx/cinetic",
+      "canonical_url": "https://github.com/Leonxlnx/cinetic",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/unitycatalog/unitycatalog",
+      "canonical_url": "https://github.com/unitycatalog/unitycatalog",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/fastrepl/anarlog",
+      "canonical_url": "https://github.com/fastrepl/anarlog",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/nvidia/physicsnemo",
+      "canonical_url": "https://github.com/NVIDIA/physicsnemo",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/wei-shaw/sub2api",
+      "canonical_url": "https://github.com/Wei-Shaw/sub2api",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/radixark/miles",
+      "canonical_url": "https://github.com/radixark/miles",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/rhys-lindmark/open-aeo",
+      "canonical_url": "https://github.com/Rhys-Lindmark/open-aeo",
+      "event_date": "2026-12-19",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/anthropics/rattle",
+      "canonical_url": "https://github.com/anthropics/rattle",
+      "event_date": "2026-12-17",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/meituan-longcat/embodigrade",
+      "canonical_url": "https://github.com/meituan-longcat/EmbodiGrade",
+      "event_date": "2026-12-17",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/czg1225/pear-go",
+      "canonical_url": "https://github.com/czg1225/PEAR-Go",
+      "event_date": "2026-12-16",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/knapcio/ds41-fast",
+      "canonical_url": "https://github.com/knapcio/ds41-fast",
+      "event_date": "2026-12-16",
+      "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/alibabaresearch/sparkdiffusion",
+      "canonical_url": "https://github.com/AlibabaResearch/SparkDiffusion",
+      "event_date": "2026-12-17",
+      "date_seen": "2026-12-19"
     }
   ]
 }
