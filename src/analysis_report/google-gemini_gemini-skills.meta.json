@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：6.8% → 96%：Google 用 3,071 行 Markdown 驯服 Gemini API",
+  "digest": "几乎没有代码的 Google 仓库，3,071 行 Markdown 把 AI 写 Gemini API 的正确率从 6.8% 拉到 96%。本质是把模型知识封装成 Agent 可按需加载的技能包。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
