@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：31 岁 PHP 统治 67% 网页：解释器如何把自己改造成 IR 编译器",
+  "digest": "31 岁、统治 67% 网页的 PHP，正用 sea-of-nodes IR 编译器和 Io\\Poll 原语把 1995 年的解释器改造成现代编译器。它的文档成本是引擎核心的 2.4 倍——这是「27 年不破坏契约」的价格。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
