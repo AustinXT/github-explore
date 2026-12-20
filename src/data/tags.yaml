@@ -1098,6 +1098,10 @@ entries:
   - ai-agent
   - ai-coding
   - devtools
+  google-gemini_gemini-skills:
+  - ai-agent
+  - video-audio
+  - protocol-spec
   google-labs-code_design.md:
   - ai-agent
   - design-ui
