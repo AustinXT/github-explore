@@ -455,3 +455,4 @@
 {"recorded_at": "2026-12-19T18:17:49.752315+00:00", "slug": "radixark_miles", "title": null, "state": "published", "published_at": "2026-12-19", "reason": "自动生成", "ci_run_id": "50520429568"}
 {"recorded_at": "2026-12-19T21:16:55.608190+00:00", "slug": "php_php-src", "title": null, "state": "published", "published_at": "2026-12-19", "reason": "自动生成", "ci_run_id": "50538326173"}
 {"recorded_at": "2026-12-19T23:51:47.580454+00:00", "slug": "google-gemini_gemini-skills", "title": null, "state": "published", "published_at": "2026-12-19", "reason": "自动生成", "ci_run_id": "50554751438"}
+{"recorded_at": "2026-12-21T08:36:21.191053+00:00", "slug": "sickn33_agentic-awesome-skills", "title": null, "state": "published", "published_at": "2026-12-21", "reason": "自动生成", "ci_run_id": "50756566827"}
