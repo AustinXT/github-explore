@@ -1,69 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-19",
+    "last_run": "2026-12-21",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/firecrawl/firecrawl",
-      "canonical_url": "https://github.com/firecrawl/firecrawl",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "github.com/simplexai-labs/linger",
-      "canonical_url": "https://github.com/simplexai-labs/linger",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "github.com/cathrynlavery/diagram-design",
-      "canonical_url": "https://github.com/cathrynlavery/diagram-design",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "github.com/tracer-cloud/opensre",
-      "canonical_url": "https://github.com/Tracer-Cloud/opensre",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "canonical_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "github.com/mjmirza/app-store-compliance",
-      "canonical_url": "https://github.com/mjmirza/app-store-compliance",
-      "event_date": "2026-11-19",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/rasbt_llms-from-scratch",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/rasbt_llms-from-scratch/",
-      "event_date": "2026-11-20",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/microsoft_markitdown",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/microsoft_markitdown/",
-      "event_date": "2026-11-20",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/microsoft_ai-agents-for-beginners",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/microsoft_ai-agents-for-beginners/",
-      "event_date": "2026-11-20",
-      "date_seen": "2026-11-20"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/anomalyco_opencode",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/anomalyco_opencode/",
-      "event_date": "2026-11-20",
-      "date_seen": "2026-11-20"
-    },
     {
       "key": "github.com/nexu-io/openmotion",
       "canonical_url": "https://github.com/nexu-io/openmotion",
@@ -1965,6 +1905,156 @@
       "canonical_url": "https://github.com/AlibabaResearch/SparkDiffusion",
       "event_date": "2026-12-17",
       "date_seen": "2026-12-19"
+    },
+    {
+      "key": "github.com/ag-ui-protocol/ag-ui",
+      "canonical_url": "https://github.com/ag-ui-protocol/ag-ui",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/1jehuang/jcode",
+      "canonical_url": "https://github.com/1jehuang/jcode",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/google-research/harness2",
+      "canonical_url": "https://github.com/google-research/harness2",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/snailsploit/claude-red",
+      "canonical_url": "https://github.com/SnailSploit/Claude-Red",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/hiveforensics-ai/knolo-core",
+      "canonical_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/google/gnm",
+      "canonical_url": "https://github.com/google/GNM",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/antirez/ds4",
+      "canonical_url": "https://github.com/antirez/ds4",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/openhackai/openhack",
+      "canonical_url": "https://github.com/openhackai/OpenHack",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/sickn33/agentic-awesome-skills",
+      "canonical_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/sudhendra/pretrain-index",
+      "canonical_url": "https://github.com/Sudhendra/pretrain-index",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/qwenlm/qwen-code",
+      "canonical_url": "https://github.com/QwenLM/qwen-code",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/ccch1mneyyy/dsh-go",
+      "canonical_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/shuaixinhuang/sculta-rattle",
+      "canonical_url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/tt-a1i/html-canvas",
+      "canonical_url": "https://github.com/tt-a1i/html-canvas",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/thedotmack/claude-mem",
+      "canonical_url": "https://github.com/thedotmack/claude-mem",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/anthropics/claude-code",
+      "canonical_url": "https://github.com/anthropics/claude-code",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/mvanhorn/last30days-skill",
+      "canonical_url": "https://github.com/mvanhorn/last30days-skill",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/cathrynlavery/diagram-design",
+      "canonical_url": "https://github.com/cathrynlavery/diagram-design",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/hkuds/cli-anything",
+      "canonical_url": "https://github.com/HKUDS/CLI-Anything",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/jingyaogong/minimind",
+      "canonical_url": "https://github.com/jingyaogong/minimind",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/nousresearch/hermes-agent",
+      "canonical_url": "https://github.com/NousResearch/hermes-agent",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/mattpocock/skills",
+      "canonical_url": "https://github.com/mattpocock/skills",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "github.com/ruvnet/ruflo",
+      "canonical_url": "https://github.com/ruvnet/ruflo",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/copilotkit_copilotkit",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/copilotkit_copilotkit/",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/revfactory_harness",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/revfactory_harness/",
+      "event_date": "2026-12-21",
+      "date_seen": "2026-12-21"
     }
   ]
 }
