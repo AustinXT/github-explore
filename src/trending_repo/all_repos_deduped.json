@@ -23,11 +23,11 @@
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ecc",
     "language": "JavaScript",
-    "stars": 306348,
-    "forks": 45099,
+    "stars": 326216,
+    "forks": 47644,
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "last_seen": "2026-11-18",
-    "trending_days": 41
+    "last_seen": "2026-12-21",
+    "trending_days": 42
   },
   {
     "name": "nvm-sh/nvm",
@@ -310,6 +310,16 @@
     "trending_days": 22
   },
   {
+    "name": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/voicestudio",
+    "language": "Python",
+    "stars": 132924,
+    "forks": 14945,
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "last_seen": "2026-12-21",
+    "trending_days": 22
+  },
+  {
     "name": "harry0703/MoneyPrinterTurbo",
     "url": "https://github.com/harry0703/moneyprinterturbo",
     "language": "Python",
@@ -378,16 +388,6 @@
     "description": "Frame profiler",
     "last_seen": "2025-12-04",
     "trending_days": 22
-  },
-  {
-    "name": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/voicestudio",
-    "language": "Python",
-    "stars": 130971,
-    "forks": 14775,
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "last_seen": "2026-12-20",
-    "trending_days": 21
   },
   {
     "name": "DietrichGebert/ponytail",
@@ -690,6 +690,16 @@
     "trending_days": 15
   },
   {
+    "name": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "language": "Rust",
+    "stars": 23385,
+    "forks": 2753,
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "last_seen": "2026-12-21",
+    "trending_days": 14
+  },
+  {
     "name": "666ghj/BettaFish",
     "url": "https://github.com/666ghj/bettafish",
     "language": "Python",
@@ -860,16 +870,6 @@
     "trending_days": 14
   },
   {
-    "name": "1jehuang/jcode",
-    "url": "https://github.com/1jehuang/jcode",
-    "language": "Rust",
-    "stars": 22912,
-    "forks": 2710,
-    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "last_seen": "2026-12-20",
-    "trending_days": 13
-  },
-  {
     "name": "D4Vinci/Scrapling",
     "url": "https://github.com/d4vinci/scrapling",
     "language": "Python",
@@ -977,6 +977,16 @@
     "forks": 2537,
     "description": "None",
     "last_seen": "2026-09-12",
+    "trending_days": 12
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/hkuds/vibe-trading",
+    "language": "Python",
+    "stars": 41586,
+    "forks": 6695,
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "last_seen": "2026-12-21",
     "trending_days": 12
   },
   {
@@ -1100,6 +1110,16 @@
     "trending_days": 12
   },
   {
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "url": "https://github.com/zhulinsen/daily_stock_analysis",
+    "language": "Python",
+    "stars": 78067,
+    "forks": 60253,
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "last_seen": "2026-12-21",
+    "trending_days": 12
+  },
+  {
     "name": "block/goose",
     "url": "https://github.com/block/goose",
     "language": "Rust",
@@ -1167,16 +1187,6 @@
     "forks": 2061,
     "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
     "last_seen": "2026-02-12",
-    "trending_days": 11
-  },
-  {
-    "name": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/hkuds/vibe-trading",
-    "language": "Python",
-    "stars": 40460,
-    "forks": 6560,
-    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "last_seen": "2026-12-19",
     "trending_days": 11
   },
   {
@@ -1267,16 +1277,6 @@
     "forks": 34650,
     "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
     "last_seen": "2026-06-13",
-    "trending_days": 11
-  },
-  {
-    "name": "ZhuLinsen/daily_stock_analysis",
-    "url": "https://github.com/zhulinsen/daily_stock_analysis",
-    "language": "Python",
-    "stars": 71460,
-    "forks": 57255,
-    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-    "last_seen": "2026-11-13",
     "trending_days": 11
   },
   {
@@ -4210,6 +4210,16 @@
     "trending_days": 4
   },
   {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "language": "Rust",
+    "stars": 12414,
+    "forks": 964,
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "last_seen": "2026-12-21",
+    "trending_days": 4
+  },
+  {
     "name": "FFmpeg/asm-lessons",
     "url": "https://github.com/ffmpeg/asm-lessons",
     "language": "Unknown",
@@ -4517,6 +4527,16 @@
     "forks": 570,
     "description": "~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
     "last_seen": "2026-05-08",
+    "trending_days": 4
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/leonxlnx/cinetic",
+    "language": "TypeScript",
+    "stars": 8586,
+    "forks": 557,
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "last_seen": "2026-12-21",
     "trending_days": 4
   },
   {
@@ -5620,16 +5640,6 @@
     "trending_days": 3
   },
   {
-    "name": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "language": "Rust",
-    "stars": 11463,
-    "forks": 919,
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "last_seen": "2026-12-20",
-    "trending_days": 3
-  },
-  {
     "name": "floci-io/floci",
     "url": "https://github.com/floci-io/floci",
     "language": "Java",
@@ -5760,6 +5770,16 @@
     "trending_days": 3
   },
   {
+    "name": "google/GNM",
+    "url": "https://github.com/google/gnm",
+    "language": "Python",
+    "stars": 6361,
+    "forks": 564,
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "last_seen": "2026-12-21",
+    "trending_days": 3
+  },
+  {
     "name": "google/guava",
     "url": "https://github.com/google/guava",
     "language": "Java",
@@ -5867,6 +5887,16 @@
     "forks": 8720,
     "description": "Hindsight: Agent Memory That Learns",
     "last_seen": "2026-12-12",
+    "trending_days": 3
+  },
+  {
+    "name": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/hiveforensics-ai/knolo-core",
+    "language": "JavaScript",
+    "stars": 1143,
+    "forks": 362,
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "last_seen": "2026-12-21",
     "trending_days": 3
   },
   {
@@ -6047,16 +6077,6 @@
     "forks": 231,
     "description": "OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.",
     "last_seen": "2026-03-14",
-    "trending_days": 3
-  },
-  {
-    "name": "Leonxlnx/cinetic",
-    "url": "https://github.com/leonxlnx/cinetic",
-    "language": "TypeScript",
-    "stars": 6337,
-    "forks": 417,
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "last_seen": "2026-12-20",
     "trending_days": 3
   },
   {
@@ -6607,6 +6627,16 @@
     "forks": 1767,
     "description": "🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration",
     "last_seen": "2026-02-27",
+    "trending_days": 3
+  },
+  {
+    "name": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills",
+    "language": "Python",
+    "stars": 5580,
+    "forks": 539,
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "last_seen": "2026-12-21",
     "trending_days": 3
   },
   {
@@ -8300,16 +8330,6 @@
     "trending_days": 2
   },
   {
-    "name": "google/GNM",
-    "url": "https://github.com/google/gnm",
-    "language": "Python",
-    "stars": 3755,
-    "forks": 353,
-    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "last_seen": "2026-12-20",
-    "trending_days": 2
-  },
-  {
     "name": "GoogleCloudPlatform/agent-starter-pack",
     "url": "https://github.com/googlecloudplatform/agent-starter-pack",
     "language": "Python",
@@ -8367,16 +8387,6 @@
     "forks": 934,
     "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
     "last_seen": "2026-09-20",
-    "trending_days": 2
-  },
-  {
-    "name": "HiveForensics-AI/knolo-core",
-    "url": "https://github.com/hiveforensics-ai/knolo-core",
-    "language": "JavaScript",
-    "stars": 659,
-    "forks": 299,
-    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-    "last_seen": "2026-12-20",
     "trending_days": 2
   },
   {
@@ -9440,6 +9450,16 @@
     "trending_days": 2
   },
   {
+    "name": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/openhack",
+    "language": "TypeScript",
+    "stars": 3905,
+    "forks": 645,
+    "description": "The #1 Open Source Pentest Harness",
+    "last_seen": "2026-12-21",
+    "trending_days": 2
+  },
+  {
     "name": "OpenZeppelin/openzeppelin-contracts",
     "url": "https://github.com/openzeppelin/openzeppelin-contracts",
     "language": "Solidity",
@@ -9737,16 +9757,6 @@
     "forks": 495,
     "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
     "last_seen": "2026-03-28",
-    "trending_days": 2
-  },
-  {
-    "name": "scenario-labs/skills",
-    "url": "https://github.com/scenario-labs/skills",
-    "language": "Python",
-    "stars": 2925,
-    "forks": 263,
-    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-    "last_seen": "2026-11-05",
     "trending_days": 2
   },
   {
@@ -11320,6 +11330,16 @@
     "trending_days": 1
   },
   {
+    "name": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "language": "C++",
+    "stars": 11527,
+    "forks": 1262,
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "last_seen": "2026-12-21",
+    "trending_days": 1
+  },
+  {
     "name": "deepseek-ai/awesome-deepseek-agent",
     "url": "https://github.com/deepseek-ai/awesome-deepseek-agent",
     "language": "Unknown",
@@ -12210,6 +12230,16 @@
     "trending_days": 1
   },
   {
+    "name": "HuskerMinion/techo5",
+    "url": "https://github.com/huskerminion/techo5",
+    "language": "Go",
+    "stars": 1662,
+    "forks": 223,
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "last_seen": "2026-12-21",
+    "trending_days": 1
+  },
+  {
     "name": "huxingyi/autoremesher",
     "url": "https://github.com/huxingyi/autoremesher",
     "language": "C++",
@@ -12900,6 +12930,16 @@
     "trending_days": 1
   },
   {
+    "name": "MengTo/Skills",
+    "url": "https://github.com/mengto/skills",
+    "language": "HTML",
+    "stars": 12204,
+    "forks": 1343,
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "last_seen": "2026-12-21",
+    "trending_days": 1
+  },
+  {
     "name": "meshtastic/firmware",
     "url": "https://github.com/meshtastic/firmware",
     "language": "C++",
@@ -13350,6 +13390,16 @@
     "trending_days": 1
   },
   {
+    "name": "NVIDIA/garak",
+    "url": "https://github.com/nvidia/garak",
+    "language": "Python",
+    "stars": 11734,
+    "forks": 1808,
+    "description": "the LLM vulnerability scanner",
+    "last_seen": "2026-12-21",
+    "trending_days": 1
+  },
+  {
     "name": "NVIDIA/Megatron-LM",
     "url": "https://github.com/nvidia/megatron-lm",
     "language": "Python",
@@ -13447,16 +13497,6 @@
     "forks": 118,
     "description": "🌤️This is the main repository of the OpenCloud server. It contains the golang codebase for the backend services.",
     "last_seen": "2025-11-11",
-    "trending_days": 1
-  },
-  {
-    "name": "openhackai/OpenHack",
-    "url": "https://github.com/openhackai/openhack",
-    "language": "TypeScript",
-    "stars": 2563,
-    "forks": 497,
-    "description": "The #1 Open Source Pentest Harness",
-    "last_seen": "2026-12-20",
     "trending_days": 1
   },
   {

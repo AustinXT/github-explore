@@ -1565,6 +1565,9 @@ entries:
   - rag-search
   - education
   - security
+  leonxlnx_cinetic:
+  - ai-agent
+  - video-audio
   leonxlnx_taste-skill:
   - ai-agent
   - ai-coding
@@ -2492,6 +2495,10 @@ entries:
   - llm-framework
   - education
   - protocol-spec
+  sickn33_agentic-awesome-skills:
+  - ai-agent
+  - llm-inference
+  - trading-finance
   siddharthvaddem_openscreen:
   - video-audio
   significant-gravitas_autogpt:
