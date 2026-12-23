@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+/* 表格 */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 14px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px 12px !important;
+    text-align: left !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f5f5f5 !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+td {
+    color: #3e3e3e !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/openhackai/openhack">https://github.com/openhackai/openhack</a></p>
+</blockquote>
+
+<h2>一句话总结</h2>
+
+<p>OpenHack 是一个全本地、零账号的 AI 安全扫描器，它不满足于「模型说这里有漏洞」，而是用三审陪审团裁决 + 逐字证据核对 + 对照组脚本双跑，把每一个漏洞结论都压成可被机器复核的断言。</p>
+
+<h2>值得关注的理由</h2>
+
+<ol>
+<li>
+<strong>它把 LLM 安全工具最致命的两个问题做成了机械机制</strong>。AI 扫描器最大的两个结构性缺陷是「误报不可控」和「边界不可控」——前者因为 finding 的真伪由同一个模型的同一个上下文决定，后者因为 scope 只是 prompt 里的一句话、模型拿着 shell 可以越界。OpenHack 分别用「Advocate / Skeptic / Judge 三审陪审团 + 逐字摘录必须落在被引行号上」和「Docker 无网关内部网络 + 白名单 egress proxy + DNS 首次解析钉死」来回答，前者是代码判定，后者是基础设施强制，都不依赖模型自律。
+</li>
+<li>
+<strong>「对照组脚本」是全项目最值得抄的一个设计</strong>。渗透引擎的 poc.py:check_script() 让 harness 自己把模型写的 PoC 跑两遍——无参跑是攻击，必须打印 POC-CONFIRMED 并退出 0；带 control 参数跑是良性对照，必须退出 1 且不打印该标记。任一不满足就判 unproven。这把「这脚本能不能证明漏洞」从模型判断变成了进程退出码判断，源码注释直白地写着 "No model is involved."
+</li>
+<li>
+<strong>工程纪律远超 star 数所暗示的水平</strong>。44,507 行代码只有 11 个运行时依赖，无数据库、无 Web 框架、无 AI SDK、无 Docker SDK；AGENTS.md 是一份带负面清单的架构规约（「不要弱化授权确认」「不要加额外遥测」「不要自动修复」「这些测试不许为了通过而删掉」）；自更新用 Ed25519 签名且「文件名和摘要一起签」，无签名直接拒绝安装；容器镜像只按 digest 拉取、容器内工具按 commit 钉死。同赛道 Strix 有 80k star 而 OpenHack 只有 5.2k，<strong>star 数在 AI 渗透这个赛道几乎完全失效</strong>。
+</li>
+</ol>
+
+<h2>项目展示</h2>
+
+<p><a href="https://raw.githubusercontent.com/openhackai/openhack/main/docs/assets/openhack-v2-demo.gif"><img src="https://raw.githubusercontent.com/openhackai/openhack/main/docs/assets/openhack-v2-demo.gif" alt="OpenHack v2 demo：onboarding → 扫描 → 审阅 findings 全流程"/></a></p>
+
+<p><em>项目官方 v2 演示动图：本地仪表盘完成四步 onboarding（接入 provider → 选模型 → 选项目 → 开始扫描），再到 findings 审阅页。</em></p>
+
+<p><a href="https://openhack.com/videos/openhack-pentest-launch.mp4">OpenHack 渗透测试发布演示（官方视频）</a></p>
+
+<p><em>渗透测试侧的发布演示：映射目标 → 攻击 → 独立 agent 复现 → harness 亲自跑 PoC。</em></p>
+
+<p><a href="https://openhack.com/videos/openhack-slack-demo.mp4">OpenHack Slack 工作流演示（官方视频）</a></p>
+
+<p><em>Slack 侧的 triage 工作流演示。</em></p>
+
+<blockquote>
+<p>值得说明的短板：README 和官网<strong>都没有产品界面截图，也没有架构图</strong>。这个项目的架构信息几乎全靠 24KB 的 README 和 9KB 的 AGENTS.md 两份文字承载，视觉层表达是其明显弱项。</p>
+</blockquote>
+
+<h2>项目画像</h2>
+
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/openhackai/openhack">https://github.com/openhackai/openhack</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>5,263 / 806（Watcher 19）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>44,507（TypeScript 30.0% + TSX 27.8%、Python 22.8%、CSS 17.7%）</td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>6.7 个月（2026-05-23 建仓，2026-05-31 首次提交即开源）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>稳定维护（近 30 天 28 个 commit，近 90 天 31 个；最新 v2.1.1 于 12-18 发布）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>独立主导（主作者 ananay 提交占比 95.5%，组织下仅 2 个公开仓库）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>大众热门（两周内 star 从 ~500 涨到 ~5,100；GitHub Trending 全球 #3、TypeScript 榜 #1 连续 3 天）</td>
+</tr>
+<tr>
+<td>License</td>
+<td>AGPL-3.0-only（v2.0.0 起由 MIT 变更而来）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码 良好 / 文档 良好（AGENTS.md 出色但无设计文档与 CHANGELOG）/ 测试 良好（TS 44 文件 5,622 行 + Python 18 文件 3,718 行）</td>
+</tr>
+</tbody>
+</table>
+
+<h2>作者视角：为什么存在这个项目</h2>
+
+<h3>创始人/作者背景</h3>
+
+<p>创始人兼主程 <strong>Ananay Arora</strong>，GitHub 账号 ananay，149 次提交占全仓 95.5%，第二名只有 7 次——<strong>这是一个 1～2 人团队的产物</strong>。背后是真实商业实体 <strong>OpenHack, Inc.（YC Fall 2026）</strong>，有面向企业的 OpenHack Pro 版本（业务影响评估、triage、自动修复、Slack 集成），另有同团队的基准项目 openhackai/pentestbench（17 个应用 / 761 个漏洞）。</p>
+
+<p>最能说明团队水平的是 AGENTS.md。它不是普通的贡献指南，而是一份<strong>架构规约</strong>，包含明确的负面清单与不可弱化条款：</p>
+
+<blockquote>
+<p>「不要添加账号要求、部署密钥、其他扫描引擎或自动修复。」<br/>「不要移除、弱化、绕过或设为可选任何一条 pentest 护栏，也不要添加任何能关掉它们的设置、flag、环境变量或代码路径。」<br/>「不要为了让某个改动通过而删除或放松这些测试。」</p>
+</blockquote>
+
+<p>并且把「源码扫描只读不执行」「容器内引擎拿不到邮箱 token」「凭证不得进入报告」「账户 token 只发给 OpenHack 应用、绝不出现在报告/日志/提示词/engagement 文件/容器里」这些约束写成了物理落点，而不是口号。这是工程级约束写作，不是 prompt 拼装式实现的标志。</p>
+
+<h3>问题判断</h3>
+
+<p>作者看到的是别人没认真处理的两件事：</p>
+
+<p><strong>其一，AI 扫描器的 finding 不可信</strong>。传统 SAST（Semgrep/Snyk）确定性但检出率数量级落后；LLM agent 扫描器检出率高，但「finding 的真伪由发现它的那个模型、在那个上下文里自己决定」——无法区分「模型很自信」和「漏洞真的存在」。作者的判断是：<strong>发现不稀缺，独立验证才稀缺</strong>（cn-sec 的独立复现实验印证了这点：29 个候选 → 21 个 finding → 只有 7 个通过验证）。</p>
+
+<p><strong>其二，让 LLM 拿着 shell 时，scope 是纸老虎</strong>。OpenHack 的解法是承认「prompt 里的规则只是建议」，于是把范围下沉到网络层。</p>
+
+<p><strong>时机为什么是现在</strong>：2026 年底模型的长上下文、结构化输出和工具调用能力刚好跨过「让 agent 做陪审团复核」的门槛。同时一次 arXiv 综述给出了反向警示——成熟 coding-agent 底座（如 Claude Code）拿 101.3 分，自建 agent scaffold 只有 72.0 分，8/20 个框架甚至低于裸工具调用。OpenHack 的对策不是自建更强的底座，而是<strong>把验证做在 harness 层</strong>。</p>
+
+<p><strong>关键的演化路径</strong>：2026-05-23 建仓，2026-05-31 首次提交就写着 "Initial commit - open-source release"——<strong>产品先做完再开源</strong>。v1 是 Python（5 月至 11 月），2026-11-23 用 TypeScript + Bun <strong>全量重写</strong>为 v2（单提交 317 个文件、删除 47,152 行、新增 13,126 行），版本号从 v0.2.4 直接跳到 <strong>v2.0.0，跳过 v1.0.0</strong>。这是一个刻意的信号：v2 标记的不是「第二个大版本」，而是「换语言栈 + 换产品形态」（托管多 agent 服务 → 本地 CLI + 仪表盘）。Python 引擎的 README 也写明："It was copied from openhackai/pentest-harness without the hosted Cloudflare service and the benchmark scripts."——<strong>先有商业托管服务，再抽出开源引擎</strong>。</p>
+
+<h3>解法哲学</h3>
+
+<p><strong>作者明确不做什么，比做了什么更有信息量</strong>：</p>
+
+<table>
+<thead>
+<tr>
+<th>选择</th>
+<th>明确放弃的东西</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>验证优先于发现</td>
+<td>宁可漏报也不让未经验证的 finding 进 validated；模型三方不一致就落 uncertain，不做平均、不让上游赢</td>
+</tr>
+<tr>
+<td>范围靠基础设施强制</td>
+<td>不用 prompt 管约束，改用无网关 Docker 网络 + 白名单代理 + DNS 钉死</td>
+</tr>
+<tr>
+<td>本地优先、零账号</td>
+<td>无数据库（状态全是本地 JSON 文件树）、无部署密钥、无账号强制</td>
+</tr>
+<tr>
+<td>遥测自我约束</td>
+<td>只有「安装」和「更新」两个事件，且源码检出、CI、DO_NOT_TRACK、OPENHACK_TELEMETRY=0 下自动关闭</td>
+</tr>
+<tr>
+<td>不自动修复</td>
+<td>AGENTS.md 明令禁止；源码扫描侧只读，inventory() 用 O_NOFOLLOW | O_NONBLOCK 打开文件，工具只有 list_files / read_file / search 三个只读入口</td>
+</tr>
+<tr>
+<td>不多给 token</td>
+<td>每条候选 3 次模型调用（advocate + skeptic + judge），但 research 角色只给 1 轮工具预算</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>性能 vs 易用性</strong>：作者明确偏向可解释性。宁可牺牲检出率也要保证每条 finding 都带（文件、行号、逐字摘录）且被 harness 核对过，因为审计一个误报的成本远高于漏报一条。</p>
+
+<p><strong>开放 vs 封闭</strong>：AGPL-3.0-only（2026-11-23 从 MIT 改来）。AGPL 的网络条款意味着托管 SaaS 必须开源，这与「有商业化意图」存在张力——作者选择放弃「把 AGPL 核心做成闭源 SaaS」这条路，保留 AGPL 允许的企业版口子。这说明<strong>生态控制权的优先级高于企业渗透率</strong>。</p>
+
+<h3>战略意图</h3>
+
+<ul>
+<li>
+<strong>定位</strong>：核心产品，不是 demo。开源本地版就是产品本体，README 是完整的产品文档。
+</li>
+<li>
+<strong>开源策略</strong>：genuinely open，但受 AGPL 约束。
+</li>
+<li>
+<strong>商业化路径</strong>：OpenHack Pro（业务影响评估、triage、自动修复、Slack 集成，明确标注「这些是 Pro 能力，不是本地扫描器已启用的集成」）；另有一条门控中的托管邮箱（OPENHACK_ACCOUNT=1）——因为大量应用注册需要邮箱验证码，这是黑盒渗透的真实阻塞点。
+</li>
+<li>
+<strong>明确的负向路线图</strong>：不加账号强制、不加部署密钥、不加其他扫描引擎、不做自动修复、不加额外遥测。这份「不做什么」清单本身就是作者的长期承诺，也是这个项目区别于竞品的地方。
+</li>
+</ul>
+
+<h2>核心价值提炼</h2>
+
+<h3>创新之处</h3>
+
+<p>按「新颖度 × 实用性」排序：</p>
+
+<ol>
+<li>
+<strong>对照组（control run）式的 PoC 机械判定</strong> — 新颖度 5 / 实用性 5 / 可迁移性 5<br/>poc.py:check_script() 让 harness 自己把脚本跑两遍：无参 = 攻击（须打印 POC-CONFIRMED 且退出 0），带 control = 良性对照（须退出 1 且不打印该标记）。任一不满足即 unproven。注释写明 "The mechanical part: run the script both ways and decide. <strong>No model is involved</strong>." 适用场景：AI 生成 SQL、脚本、测试用例的验收。
+</li>
+<li>
+<strong>消融实验即代码</strong> — 新颖度 5 / 实用性 5 / 可迁移性 5<br/>engine/src/ph4/variants.py 是一份命名配置登记表，16 个 variant 每个是「基线 + 一段提示词增量」，注释里写的是<strong>实测结论</strong>而非猜测。例如：GENTLE 记录「17 个应用中有 5 个被 tester 自己的流量打挂」（一次发现脚本并发打出 22,147 个路径）；AUTHORIZATION_PASS 记录「60 个授权漏洞每次跑只发现 9 个，只有部分跑能发现 24 个」。这是把 prompt engineering 变成可测量科学的做法，<strong>任何 prompt 驱动的 agent 产品都能直接抄</strong>。
+</li>
+<li>
+<strong>DNS 首次解析钉死 + 通配符只给公网</strong> — 新颖度 5 / 实用性 4 / 可迁移性 5<br/>pick_addresses 用 PINNED 字典记录「这个名字第一次解析时是不是内网」，一旦定为公网，后续解析到内网地址一律拒绝；且只有 engagement <strong>精确点名</strong>的 host 才允许解析到内网，*.example.com 一律公网——理由是「目标方控制着自己的 DNS」。直接防住 SSRF-through-DNS 这类攻击。
+</li>
+<li>
+<strong>从实际命令反推覆盖率的 ledger</strong> — 新颖度 5 / 实用性 4 / 可迁移性 4<br/>engine/src/ph4/coverage.py 不问 agent「你测了什么」，而是让另一个<strong>无工具的分析师 agent</strong> 去读 tester 实际跑过的 shell 命令日志，反推出（路由 × 攻击类别 × 身份）三元组，把「从未尝试过的攻击类别」回灌进 tester 的下一轮 prompt。覆盖率从「自述」变成「从流量反推」。
+</li>
+<li>
+<strong>机械证据校验 + 唯一匹配重定位</strong> — 新颖度 4 / 实用性 5 / 可迁移性 5<br/>checkEvidence() 要求 finding 携带文件 + 行号 + 逐字摘录，harness 核对摘录是否真的在该行范围内（lines.slice(line-1, endLine).join("\n").includes(evidence)）。若内容在文件里<strong>唯一匹配</strong>但行号偏移，canonicalizeEvidence() 只重定位行号，且仅当 matches.length === 1（有歧义就放弃）。并且注释明确「绝不归一化 token、字符串内容、省略的行或臆造文本」。
+</li>
+<li>
+<strong>在容器内核层面接管 HTTP 客户端以强制标记头</strong> — 新颖度 5 / 实用性 4 / 可迁移性 3<br/>marker.py 生成 usercustomize.py，monkey-patch http.client.HTTPConnection.putrequest/putheader（这一层同时覆盖 requests / urllib3 / urllib / sqlmap / jwt_tool），并用 importlib 的 MetaPathFinder 包装 playwright 的 new_context / launch_persistent_context（同时兼容 extra_http_headers 与 extraHTTPHeaders 两种命名）。配置完还要<strong>读回验证</strong>（grep 三个文件 + 计数 + import 测试），失败则整个 run 不启动。
+</li>
+<li>
+<strong>订阅型 CLI 的「只当 LLM 用」适配层</strong> — 新颖度 5 / 实用性 4 / 可迁移性 4<br/>复用 Codex CLI / Claude Code CLI 的登录态，但把它们的<strong>一切执行能力关掉</strong>：Codex 侧 --disable 21 个特性（含 shell_tool、code_mode、hooks、plugins、browser_use、multi_agent 等）+ --sandbox read-only；Claude Code 侧 --safe-mode --restricted --tools "" --strict-mcp-config --mcp-config {"mcpServers":{}} --permission-mode dontAsk。再用 JSON Schema 信封把工具调用拉回 OpenHack 自己执行，并对 CLI 的流式事件<strong>逐行 fail-closed 校验</strong>——出现任何未声明事件或原生 tool_use 就抛错停止扫描。
+</li>
+<li>
+<strong>覆盖率的「强制回执 + 恢复 agent」模式</strong> — 新颖度 4 / 实用性 5 / 可迁移性 4<br/>coverage.ts 的 planSource() 保证「每个源字符都有归属」（长文件按 16,000 字符切片，切在换行边界，批上限 32,000 字符 / 6 segments）；模型必须为每个 key 返回 reviews[key] 回执；缺回执的 segment 判为未完成并派专职恢复 agent，父任务合并后才算 complete；任一 gap → 整个 scan 落 partial。
+</li>
+<li>
+<strong>link() 实现的崩溃安全进程锁</strong> — 新颖度 4 / 实用性 5 / 可迁移性 5<br/>processLock() 用 open(tmp, "wx") + link(tmp, path)——link 是原子的且 EEXIST 明确。锁文件带 pid:token，释放时只有 token 匹配才 unlink（防误删他人锁）；崩溃恢复用 .recovery 门控 + processAlive(pid) + 锁内容格式校验，递归深度上限 8。
+</li>
+<li>
+<strong>link() 之外的自更新安全基线</strong> — 新颖度 3 / 实用性 5 / 可迁移性 5<br/>签名消息是 archive\nsha256\n（<strong>文件名和摘要一起签</strong>，注释说 "one release cannot stand in for another"）；无签名直接拒绝安装；解压用 tar -xOzf <strong>只提取指定成员</strong>而非 tar -x（防路径穿越）；换手前先跑 --version 自证版本号；临时目录与目标<strong>同文件系统</strong>以保证 rename 原子；扫描进行中拒绝更新。
+</li>
+<li>
+<strong>PoC 静态安全警告</strong> — 新颖度 4 / 实用性 4 / 可迁移性 4<br/>源码扫描侧从不执行 PoC，但 pocWarnings() 静态扫出脚本里硬编码的非 localhost 主机名，以及 curl | sh / eval / base64 -d / rm -rf 等模式，作为警告展示在 finding 上方。<strong>承认「prompt 的规则不是保证，所以这里用代码检查」</strong>。
+</li>
+</ol>
+
+<h3>可复用的模式与技巧</h3>
+
+<ol>
+<li>
+<strong>断言的机械可复核性</strong>：任何 AI 产出的断言都应携带（权威源标识 + 定位符 + 逐字摘录），由 harness 而非模型核对；不通过即<strong>降级而非丢弃</strong>。
+</li>
+<li>
+<strong>对照组验证（control run）</strong>：证明「X 成立」的脚本必须同时能证明「良性版本上 X 不成立」，两者都跑，看退出码。
+</li>
+<li>
+<strong>一致即确认，不一致即 uncertain</strong>：多来源结论冲突时降级并保留全部理由，不取平均、不让上游赢。适用于代码评审、事实核查、风险评级。
+</li>
+<li>
+<strong>第三方结论以 untrusted 数据注入</strong>：把其他 agent 的评估当<strong>数据</strong>而非指令传给裁决者，防提示注入污染裁决。
+</li>
+<li>
+<strong>强制回执 + 恢复 agent</strong>：把工作切成有唯一键的单元，要求模型逐键回执；缺回执派专职恢复；任何未完成 → 上层状态降级为 partial 而不是 complete。
+</li>
+<li>
+<strong>范围靠基础设施强制</strong>：网络出口用无网关内部网络 + 白名单代理 + DNS 钉死，而不是靠 prompt 说「只测这些主机」。
+</li>
+<li>
+<strong>失败即停（fail closed）的流式协议校验</strong>：逐行校验子进程事件流，出现未声明事件或越权动作立即终止整个任务。
+</li>
+<li>
+<strong>原子 JSON 状态层</strong>：临时文件 + rename 原子替换 + link() 进程锁 + schema 逐项容错解析（单个设置项坏掉不阻止启动）+ O_NOFOLLOW 防符号链接逃逸 + O_NONBLOCK 防 FIFO 挂起。
+</li>
+<li>
+<strong>自更新的安全基线</strong>：文件名+摘要一起签名 / 无签名拒绝安装 / 白名单成员解压 / 换手前自证版本 / 同文件系统 rename / 运行中拒绝。
+</li>
+<li>
+<strong>消融即代码</strong>：把每个提示词增量做成命名 variant + 记录实测结论，让 prompt 迭代可测量。
+</li>
+<li>
+<strong>不读登录凭据，只问 CLI</strong>：codex login status / claude auth status --json，只问 CLI 状态，不复制 token 文件。
+</li>
+</ol>
+
+<h3>关键设计决策</h3>
+
+<p><strong>决策 1：三审陪审团（Advocate / Skeptic / Judge）</strong></p>
+
+<ul>
+<li>
+<strong>问题</strong>：单个 agent 自我确认 → 误报率高，且无法区分「模型很自信」与「漏洞真的存在」
+</li>
+<li>
+<strong>方案</strong>：scanner.ts 的 runTask()。三个角色定义在 prompt 里而非不同模型实例；上下文相互隔离（judge 拿到的是候选本身 + 前两者的结论，不共享历史对话）；裁决靠 confirmationGap()——必须 advocate 与 validator 都 validated、三者 severity 完全一致、且不为 low，否则落 uncertain；judge 只在另两方都出结论后才被调度
+</li>
+<li>
+<strong>Trade-off</strong>：token 成本 ×3；换来「未经三方一致确认的 finding 一律不进 validated」，且 uncertain 仍然可见不丢弃
+</li>
+<li>
+<strong>可迁移性</strong>：<strong>高</strong>
+</li>
+</ul>
+
+<p><strong>决策 2：机械证据校验</strong></p>
+
+<ul>
+<li>
+<strong>问题</strong>：LLM 常把行号记错、把代码「美化」后再引用
+</li>
+<li>
+<strong>方案</strong>：checkEvidence() 在候选入库时立即执行，不通过就不进陪审团；第二道校验在 onTool 回调——read_file 返回的实际片段必须包含全部 evidence 才置 readCandidate，若 advocate/validator 判 validated 但 !readCandidate 或触到工具上限，<strong>强制降级为 uncertain</strong>（注释："Agent did not independently read the full cited evidence."）
+</li>
+<li>
+<strong>Trade-off</strong>：模型常因行号偏移被误判 → 用唯一匹配重定位补偿；但虚构的 evidence 无法通过
+</li>
+<li>
+<strong>可迁移性</strong>：<strong>极高</strong>
+</li>
+</ul>
+
+<p><strong>决策 3：PoC 双重判定——以及「不执行代码」承诺的边界</strong><br/>这是本项目最微妙的设计，源码把矛盾化解得很清楚：</p>
+
+<ul>
+<li>
+<strong>源码扫描侧（TS）从不执行代码</strong>。PoC 阶段只是写一段文本给用户自己跑，proofSchema 的 status 只有 written / unavailable，并用 pocWarnings() 静态检查危险模式
+</li>
+<li>
+<strong>渗透测试侧（Python）才真跑</strong>，而且跑在<strong>容器内</strong>：shell.py 强制要求隔离前缀 ["docker", "exec", &lt;container&gt;]，否则直接抛错
+</li>
+<li>
+<strong>所以「不执行代码」在各自世界里都成立</strong>：扫描器不跑被扫代码；渗透器的脚本跑在隔离容器里，只打 in-scope 目标
+</li>
+<li>
+<strong>Trade-off</strong>：每个 finding 多两次真实请求 + 一次模型写脚本
+</li>
+</ul>
+
+<p><strong>决策 4：egress proxy 强隔离与 scope 强制</strong></p>
+
+<ul>
+<li>
+<strong>问题</strong>：让 LLM 自由调 shell 时，「只测授权目标」必须由基础设施保证
+</li>
+<li>
+<strong>方案</strong>：docker network create --internal（agent 容器所在网络无网关，唯一出口是 proxy 容器）+ agent 容器 --read-only --cap-drop ALL --security-opt no-new-privileges:true + 无 host mount + <strong>无 docker socket</strong>；白名单匹配支持精确 host / host:port / *.example.com；<strong>裸通配符被拒</strong>（引擎与 TS 侧各有一份镜像校验）；DNS 解析后用 ipaddress 拦内网/link-local（云 metadata!）/保留地址；<strong>首次解析钉死</strong>防 DNS rebinding；HTTP 侧 proxy <strong>替换</strong> agent 自设的 Host 头并<strong>丢弃</strong> agent 自设的标记头
+</li>
+<li>
+<strong>Trade-off / 护栏的真实强度</strong>：强在网络层（不是 prompt），弱在<strong>只约束出站流量</strong>——若模型把某个 in-scope 主机上的某条路由误判为「目标应用的一部分」，它对该主机可以任意攻击，包括写操作。剩下只有 guardrails.refuse_damage（正则黑名单）。README 自己承认：<strong>「非破坏行为是对模型的指令，辅以 replay 与 proxy 日志，不是技术保证」</strong>
+</li>
+<li>
+<strong>可迁移性</strong>：<strong>高</strong>（「网络层强制 + DNS 钉死 + 标记头防篡改」三件套）
+</li>
+</ul>
+
+<p><strong>决策 5：双语言边界「谁执行代码」</strong></p>
+
+<ul>
+<li>
+<strong>问题</strong>：全用一种语言还是分家
+</li>
+<li>
+<strong>方案</strong>：TS 做只读审计与编排，Python 做容器内动态攻击；两者唯一接口是 engagement JSON schema
+</li>
+<li>
+<strong>Trade-off</strong>：<strong>两套语言、两套测试、两套构建链</strong>。Python 侧 7,973 行源码 + 18 个 pytest（3,718 行）；TS 侧 44 个 test 文件（5,622 行）。且 runner.ts 的 EngagementInput 与 engagement.py 的 dataclass 是<strong>手工镜像，无生成、无契约测试</strong>——改一个字段要记得改另一侧
+</li>
+<li>
+<strong>可迁移性</strong>：<strong>低</strong>（特定历史约束下的选择，不是通用模式）
+</li>
+</ul>
+
+<p><strong>决策 6：本地优先 / 零账号 / 无数据库</strong></p>
+
+<ul>
+<li>
+<strong>方案</strong>：状态全是本地 JSON 文件树；atomicJson() 用临时文件 + rename（POSIX 原子替换）+ 可选 fsync；processLock() 用 link 原子性实现进程锁；getConfiguration() 对每个设置项<strong>单独 safeParse</strong>，坏配置用默认值并警告，<strong>旧配置文件永远不会阻止程序启动</strong>
+</li>
+<li>
+<strong>Trade-off</strong>：无事务、无查询能力；换来零安装、零服务、rm -rf ~/.openhack 即可卸载
+</li>
+<li>
+<strong>可迁移性</strong>：<strong>高</strong>
+</li>
+</ul>
+
+<p><strong>决策 7：confirm 卡片机制</strong><br/>src/core/chat-tools.ts 的 confirmedTools 集合把 create_pentest / update_pentest / delete_pentest / start_pentest_run / resume_pentest_run 五个危险工具变成 UI 上的 Run / Cancel 卡片，人点了才跑。API key 从不经过 chat。<strong>「让 agent 能提议危险动作，但执行权在人」</strong>是通用模式。</p>
+
+<h2>竞品格局与定位</h2>
+
+<h3>竞品对比矩阵</h3>
+
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>OpenHack</th>
+<th>Strix</th>
+<th>ARTEX</th>
+<th>PentAGI</th>
+<th>Semgrep 等确定性 SAST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心方法</td>
+<td>三审陪审团 + 逐字证据核对 + 对照组 PoC 双跑</td>
+<td>Agent 图谱 + Docker 沙箱</td>
+<td>MITM 录制代理</td>
+<td>分层多智能体 + 20+ 工具</td>
+<td>规则匹配</td>
+</tr>
+<tr>
+<td>验证层</td>
+<td><strong>有</strong>（三方裁决 + 进程退出码判定）</td>
+<td>依赖模型输出</td>
+<td>依赖流量录制</td>
+<td><strong>缺</strong>陪审团与机械校验</td>
+<td>无运行时验证</td>
+</tr>
+<tr>
+<td>Scope 强制</td>
+<td><strong>网络层强制</strong>（无网关 + 白名单代理 + DNS 钉死）</td>
+<td>沙箱隔离</td>
+<td>代理录制</td>
+<td>依赖 agent 自觉</td>
+<td>不适用</td>
+</tr>
+<tr>
+<td>部署形态</td>
+<td>全本地、零账号、零遥测（除两个事件）</td>
+<td>CLI / Docker</td>
+<td>自托管 Web 控制台</td>
+<td>本地模型自治</td>
+<td>SaaS / CLI</td>
+</tr>
+<tr>
+<td>许可</td>
+<td>AGPL-3.0-only</td>
+<td>Apache-2.0</td>
+<td>MIT</td>
+<td>—</td>
+<td>商用</td>
+</tr>
+<tr>
+<td>Star 量级</td>
+<td>5,263</td>
+<td>~80,000</td>
+<td>~45,000</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>官方基准检出率</td>
+<td>43.21% catalog F1</td>
+<td>17.2% / 17.3%</td>
+<td>17.3% / 22.7%</td>
+<td>—</td>
+<td>265/768 口径不同</td>
+</tr>
+</tbody>
+</table>
+
+<h3>差异化护城河</h3>
+
+<ol>
+<li>
+<strong>机械证据链</strong> —— checkEvidence + 三方裁决 + 对照组 PoC，竞品里没有等价物。Strix 与 ARTEX 的 finding 信任模型输出；OpenHack 的每条 validated finding 都带 （file, line, 逐字 evidence） 且被 harness 核对过。
+</li>
+<li>
+<strong>基础设施级 scope 强制</strong> —— Strix/PentAGI 的 sandbox 做不到网络层这一层。
+</li>
+<li>
+<strong>证据与工具的供应链钉死</strong> —— 镜像<strong>只按 digest 拉取</strong>（images.ts 注释："a tag can be overwritten by anyone with push access, and the runner image is started with the Docker socket, so a replaced image would control the tester's machine"），容器内 sqlmap/jwt_tool/ffuf/SecLists 全部<strong>按 commit 钉死</strong>（Dockerfile ARG + git rev-parse HEAD 校验）。
+</li>
+<li>
+<strong>消融实验即代码</strong> —— 作者的迭代速度来自这个。
+</li>
+<li>
+<strong>AGPL + 零账号 + 无遥测</strong> —— 对纯商业竞品构成合法性优势，「数据不出本地」是被审计场景的硬需求。
+</li>
+</ol>
+
+<h3>竞争风险</h3>
+
+<ol>
+<li>
+<strong>基准不可比、无第三方复现</strong>（最实的一处短板）。The Terminal 指出：OpenHack 每应用只跑 1 次而对手取 3 次平均，比较不对等；judge 未具名；基准厂商自跑自判；即便照收仍漏 509/761；ARTEX 在三个应用上反超。缓解措施是 variants.py 的多 variant 消融与 review.py 的四种 merge policy——说明作者自己也意识到「计分口径会改变结论」，但<strong>没有公开的第三方复现</strong>。
+</li>
+<li>
+<strong>星标量级差 15 倍</strong>（5.2k vs Strix 80k），生态、文档、集成度、CI 友好度全面落后；AGPL 进一步劝退企业采用——与「目标用户含大型企业」存在张力。
+</li>
+<li>
+<strong>单人主导，巴士因子 1</strong>（95.5% 提交）。
+</li>
+<li>
+<strong>能力矩阵不对称</strong>（Issue #64）：source scan 支持 6 类 provider，pentest 只支持 OpenAI/Morph/兼容端点——订阅用户在渗透侧根本用不了。
+</li>
+<li>
+<strong>架构风险：guardrails 管命令不管脚本</strong>。guardrails.refuse_damage 是正则黑名单，拦得住 DROP TABLE / rm -rf / 改 package.json，但<strong>拦不住 agent 自己写的 PoC 脚本在生产上写数据</strong>——PoC 阶段执行的是模型写的脚本文件，而 guardrails 只检查命令字符串。Sprocket Security 报告的「agent 在验证阶段写入生产库、团队通宵恢复」正是这个缺口的现实版本。这是<strong>当前设计里最尖锐的架构缺口</strong>。
+</li>
+</ol>
+
+<h3>生态定位</h3>
+
+<p><strong>「本地优先、可审计的 AI 安全工程工作台」</strong>——不是「又一个扫描器」，而是<strong>证据链生产工具</strong>。最接近的定位对标不是 Strix，而是漏洞管理平台里的 evidence pipeline（Wiz/xsiam 那一侧的输入端）。</p>
+
+<p>赛道是<strong>红海中的技术蓝海</strong>：参与者密集，但「三审对抗验证 + 机械证据校验 + 基础设施级范围强制 + 全本地零账号 + 模型自选」这组组合在竞品中无等价物。赛道整体的信任危机（ARTEX 被 FBI 通报、公网控制台暴露、fork 投毒）反而利好「本地优先 + 默认不破坏 + 有证据链」的合规型项目。</p>
+
+<h2>套利机会分析</h2>
+
+<ul>
+<li>
+<strong>信息差</strong>：<strong>star 数在 AI 渗透赛道几乎完全失效</strong>。OpenHack 只有 Strix 的 1/16 star，却在官方基准中检出率反超。更妙的是 Trending 红利已经释放完毕（12-18 单日 +1,196，之后四天每天 +600~1,150），<strong>追 star 的窗口已经关了，但读代码的窗口正开着</strong>——社区认知与实际工程水平不匹配，这才是真正的机会点。
+</li>
+<li>
+<strong>技术借鉴</strong>：本项目至少有 6 个可以直接搬走的模式——对照组验证、断言的机械可复核性、第三方结论以 untrusted 数据注入、强制回执 + 恢复 agent、网络层 scope 强制、link() 进程锁 + 原子 JSON 状态层。<strong>即便你完全不做安全产品</strong>，第 2、4、8 条适用于任何「LLM 产出断言」的系统（代码审计、文档事实核查、尽调报告、法律证据链）。
+</li>
+<li>
+<strong>生态位</strong>：填补了「LLM agent 扫描器有检出率但没有可审计证据」这个空白。这个位置在工具链里是<strong>证据生产端</strong>，天然对接漏洞管理平台、SOC、CI 门禁。
+</li>
+<li>
+<strong>趋势判断</strong>：符合两大趋势——AI agent 渗透测试从玩具走向可用工具；以及合规驱动的「数据不出本地」需求。<strong>后发优势明显</strong>：v1 用 Python 探索了半年（variants.py 里的消融结论都是那半年攒的），重写后两个月就把工程化补齐。AGPL + YC F26 的组合说明团队还在投入期。
+</li>
+<li>
+<strong>额外观察</strong>：官方基准脚本<strong>没有开源</strong>（engine README 明说 "without ... the benchmark scripts"），这既是保护也是遗憾——外部无法复现 43.21% 这个数字。
+</li>
+</ul>
+
+<h2>风险与不足</h2>
+
+<ol>
+<li>
+<strong>基准不可信是最需要警惕的一点</strong>。厂商自跑自判、比较不对等、judge 未具名、无第三方复现。同赛道已有项目（ARTEX）因类似问题被社区信任危机反噬。
+</li>
+<li>
+<strong>guardrails 的作用域漏洞</strong>（上文已述）：命令级正则黑名单管不住模型自写脚本对生产数据的写入。README 自己承认非破坏行为「是指令而非技术保证」。
+</li>
+<li>
+<strong>scope 只约束出站流量</strong>。Starlog 的批评成立：模型若把 in-scope 主机上的某条路由误判为「应用的一部分」，可对该主机任意攻击。
+</li>
+<li>
+<strong>AGPL 的采用阻力</strong>。v2.0.0 起从 MIT 改 AGPL，且 README 只以「从 license-change commit 起生效」一句带过，未显著提示——这对嵌入式商用是实质影响。
+</li>
+<li>
+<strong>单点风险</strong>：95.5% 提交集中在一人；巴士因子 1。
+</li>
+<li>
+<strong>工程债</strong>：<strong>完全没有 lint / format 配置</strong>（无 ESLint / Prettier / Biome / ruff / pre-commit）。5.8 万行代码完全依赖人工一致性。TypeScript 侧靠 strict + noUncheckedIndexedAccess 兜住大半，<strong>Python 侧 7,973 行零类型检查</strong>，是全仓最脆弱的部分。
+</li>
+<li>
+<strong>文档缺口</strong>：无设计文档、无 ADR、无 CHANGELOG、无 CONTRIBUTING.md、无 issue/PR 模板（.github/ 下只有 workflows/）。AGENTS.md 是全仓库最有价值的文档，但不能替代变更历史。
+</li>
+<li>
+<strong>自身攻击面</strong>：Issue #110（渗透 finding 证据回吐测试凭证）与 #123（少于 4 个字符的密钥不脱敏，activity.ts 里的 secret.length &gt;= 4）都直接违背 AGENTS.md 的承诺。凭据还是<strong>明文存 credentials.json</strong>（非 keychain）。
+</li>
+<li>
+<strong>HTTPS 隧道内速率限制按连接而非按请求</strong>（README 自陈）。且 X-OpenHack-Engagement 自定义头会触发 CORS 预检，改变目标应用行为。
+</li>
+<li>
+<strong>能力矩阵不对称</strong>：订阅型 provider 完全不能跑 pentest。
+</li>
+<li>
+<strong>无浏览器级 E2E 测试</strong>（无 Playwright/Cypress），仪表盘层约 45% 的代码量（TSX 27.8% + CSS 17.7%）没有端到端保护。
+</li>
+<li>
+<strong>平台覆盖</strong>：仅 macOS/Linux glibc，Alpine/musl 不支持，Windows 待 publisher 签名。
+</li>
+</ol>
+
+<h2>行动建议</h2>
+
+<h3>如果你要用它</h3>
+
+<ul>
+<li>
+<strong>适合</strong>：需要「finding 必须可复核」的场景——合规审计、给客户或监管方的证据材料、渗透授权留痕、团队内部深度审计（而非 CI 门禁）。
+</li>
+<li>
+<strong>不适合</strong>：CI 强制门禁。确定性 SAST（Semgrep 等）才是那个位置，两者互补而非竞争。OpenHack 每次扫描花 token（默认上限 $50）且结果有概率性。
+</li>
+<li>
+<strong>替代方案</strong>：如果你只是要「AI 帮你找漏洞」，本项目未必是当下最优选——同赛道 Strix 生态更大、CI 友好、Apache-2.0 更适合商用。OpenHack 的价值集中在<strong>证据链与授权合规</strong>，用之前先确认你缺的是这个。
+</li>
+<li>
+<strong>务实建议</strong>：本地扫描 + 只读审计这条线值得直接用；渗透那条线建议只在<strong>你有 Docker、有授权、有隔离环境</strong>的前提下用，并先读 engine/README.md 的 "Limits to know about"。
+</li>
+<li>
+<strong>注意</strong>：MIT→AGPL 的实质变更，若要嵌入商用产品，先做法务评估。
+</li>
+</ul>
+
+<h3>如果你要学它</h3>
+
+<p><strong>优先读这几个文件</strong>（按性价比排序）：</p>
+
+<table>
+<thead>
+<tr>
+<th>想学什么</th>
+<th>看哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>机械证据校验</td>
+<td>src/harnesses/code-scanning/scanner.ts（checkEvidence / canonicalizeEvidence / confirmationGap）</td>
+</tr>
+<tr>
+<td>对照组验证</td>
+<td>src/harnesses/pentest/engine/src/ph4/poc.py（check_script）</td>
+</tr>
+<tr>
+<td>覆盖率强制回执</td>
+<td>src/harnesses/code-scanning/coverage.ts（planSource）+ types.ts 的 sourceReviewSchema</td>
+</tr>
+<tr>
+<td>从日志反推覆盖率</td>
+<td>src/harnesses/pentest/engine/src/ph4/coverage.py</td>
+</tr>
+<tr>
+<td>网络层 scope 强制</td>
+<td>src/harnesses/pentest/engine/docker/egress_proxy.py + ph4/sandbox.py</td>
+</tr>
+<tr>
+<td>DNS rebinding 防护</td>
+<td>ph4/ 中的 pick_addresses / is_internal / PINNED</td>
+</tr>
+<tr>
+<td>标记头强制注入</td>
+<td>ph4/marker.py（usercustomize.py + playwright 的 MetaPathFinder）</td>
+</tr>
+<tr>
+<td>prompt 消融方法论</td>
+<td>src/harnesses/pentest/engine/src/ph4/variants.py</td>
+</tr>
+<tr>
+<td>复用订阅 CLI 只当 LLM 用</td>
+<td>src/providers/subscription.ts + cli-protocol.ts</td>
+</tr>
+<tr>
+<td>原子 JSON 状态层</td>
+<td>src/core/files.ts（atomicJson / processLock）</td>
+</tr>
+<tr>
+<td>自更新安全基线</td>
+<td>src/core/updates.ts</td>
+</tr>
+<tr>
+<td>模型输出边界</td>
+<td>src/providers/bounded-json.ts</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>还必须读 AGENTS.md</strong>——它不是文档，是这个项目的方法论本体：负面清单、不可弱化的护栏、以及「这些测试不许为了通过而删掉」的态度。</p>
+
+<p><strong>最值得直接抄走的三件事</strong>：对照组验证（control run）、断言的机械可复核性、网络层 scope 强制。这三条在任何「LLM 能动手」的系统里都成立，且与安全领域无关。</p>
+
+<h3>如果你要 fork 它</h3>
+
+<ul>
+<li>
+<strong>先修的三个洞</strong>（按优先级）：① guardrails 从命令级扩展到<strong>脚本内容级</strong>（当前 PoC 阶段执行的模型自写脚本绕过了命令黑名单，这是最尖锐的缺口）；② Issue #110 凭证回吐 + #123 短密钥不脱敏，顺手把凭据迁到系统 keychain；③ EngagementInput（TS）与 engagement.py（dataclass）之间加<strong>契约测试或代码生成</strong>，别再手工镜像。
+</li>
+<li>
+<strong>补齐工程债</strong>：加 ESLint/Prettier 或 Biome；给 Python 侧加 mypy 或 pyright（7,973 行零类型检查）；补 CHANGELOG（v0.2.4→v2.0.0 这种跳过 v1.0.0 的大版本变更目前完全无记录）。
+</li>
+<li>
+<strong>补文档</strong>：ADR（为什么双语言、为什么 AGPL、为什么跳过 v1.0.0）、issue/PR 模板、CONTRIBUTING。
+</li>
+<li>
+<strong>如果你想要商业化友好许可</strong>：这是 AGPL，fork 不会让你更好用；但 variants.py 里的消融结论是<strong>这个项目真正的资产</strong>，独立复现它们比 fork 更有价值。
+</li>
+</ul>
+
+<h3>知识入口</h3>
+
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td>未收录（直接访问返回 429，搜索亦无该仓库页面）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td>未收录（403；可用 zread submit openhackai/OpenHack 申请收录）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td>无直接关联论文。PentestBench 是基准不是论文；相关的反向警示是一篇 2026-12 的 arXiv 综述（20 个 LLM 渗透框架横向对比，指出成熟 coding-agent 底座 101.3 分 vs 自建 agent 72.0 分）</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>无托管 Demo（<strong>产品设计上就是本地运行</strong>）。本地仪表盘 <a href="http://127.0.0.1:6969">http://127.0.0.1:6969</a>；官方演示视频 <a href="https://openhack.com/videos/openhack-pentest-launch.mp4">https://openhack.com/videos/openhack-pentest-launch.mp4</a></td>
+</tr>
+<tr>
+<td>官方博客</td>
+<td><a href="https://openhack.com/blog">https://openhack.com/blog</a> （11 篇）；重点读 Introducing OpenHack v2、Open-source pentester、Introducing PentestBench</td>
+</tr>
+<tr>
+<td>官方基准</td>
+<td><a href="https://openhack.com/benchmarks">https://openhack.com/benchmarks</a> （注意：基准脚本未随引擎开源，外部无法复现）</td>
+</tr>
+<tr>
+<td>外部深度评测</td>
+<td><a href="https://theterminal.space/security/openhack-pentest-harness-33-percent-own-benchmark">The Terminal 的批评</a> · <a href="https://starlog.is/articles/cybersecurity/openhackai-openhack">Starlog 的架构分析</a> · <a href="https://cn-sec.com/archives/5687161.html">cn-sec 的实操复现</a></td>
+</tr>
+</tbody>
+</table>
+
+<hr/>
+
+<p><em>分析方式：三阶段 repo-miner（网络 / 元 / 内容），全部结论基于 v2.1.1（commit 2789ead）的源码与 git 历史；竞品数据与基准数字来自官方与第三方来源，已在文中标注来源与可比性限制。</em></p>
+
+</body>
+</html>
