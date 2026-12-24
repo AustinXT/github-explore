@@ -1220,6 +1220,8 @@ entries:
   hindsightai_hindsight:
   - ai-agent
   - rag-search
+  hiveforensics-ai_knolo-core:
+  - ai-agent
   hkuds_ai-trader:
   - ai-agent
   - llm-framework
@@ -2122,6 +2124,8 @@ entries:
   - uncategorized
   openemr_openemr:
   - uncategorized
+  openhackai_openhack:
+  - security
   openhands_openhands:
   - ai-agent
   - llm-inference
@@ -2452,6 +2456,9 @@ entries:
   - model-foundation
   - devtools
   - web-framework
+  scenario-labs_skills:
+  - ai-agent
+  - workflow-automation
   schollz_croc:
   - devtools
   - protocol-spec

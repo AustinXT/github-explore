@@ -470,6 +470,16 @@
     "trending_days": 20
   },
   {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "language": "Go",
+    "stars": 60286,
+    "forks": 4674,
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "last_seen": "2026-12-23",
+    "trending_days": 19
+  },
+  {
     "name": "codecrafters-io/build-your-own-x",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "language": "Markdown",
@@ -507,16 +517,6 @@
     "forks": 5121,
     "description": "GitNexus: The Zero-Server Code Intelligence Engine - GitNexus is a client-side knowledge graph creator that runs entirely in your browser. Drop in a git repository (Github, Gitlab, Azure, Local) or ZIP file, and get an interactive knowledge graph with a built in Graph RAG Agent. Perfect for code exploration",
     "last_seen": "2026-08-30",
-    "trending_days": 18
-  },
-  {
-    "name": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "language": "Go",
-    "stars": 59902,
-    "forks": 4648,
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "last_seen": "2026-12-22",
     "trending_days": 18
   },
   {
@@ -568,6 +568,16 @@
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "last_seen": "2026-12-03",
     "trending_days": 17
+  },
+  {
+    "name": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "language": "Rust",
+    "stars": 23913,
+    "forks": 2786,
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "last_seen": "2026-12-23",
+    "trending_days": 16
   },
   {
     "name": "asgeirtj/system_prompts_leaks",
@@ -628,16 +638,6 @@
     "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
     "last_seen": "2026-07-29",
     "trending_days": 16
-  },
-  {
-    "name": "1jehuang/jcode",
-    "url": "https://github.com/1jehuang/jcode",
-    "language": "Rust",
-    "stars": 23674,
-    "forks": 2774,
-    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "last_seen": "2026-12-22",
-    "trending_days": 15
   },
   {
     "name": "Alishahryar1/free-claude-code",
@@ -770,6 +770,16 @@
     "trending_days": 14
   },
   {
+    "name": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/hkuds/vibe-trading",
+    "language": "Python",
+    "stars": 43011,
+    "forks": 6785,
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "last_seen": "2026-12-23",
+    "trending_days": 14
+  },
+  {
     "name": "jamiepine/voicebox",
     "url": "https://github.com/jamiepine/voicebox",
     "language": "TypeScript",
@@ -887,16 +897,6 @@
     "forks": 6434,
     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
     "last_seen": "2026-10-31",
-    "trending_days": 13
-  },
-  {
-    "name": "HKUDS/Vibe-Trading",
-    "url": "https://github.com/hkuds/vibe-trading",
-    "language": "Python",
-    "stars": 42281,
-    "forks": 6743,
-    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "last_seen": "2026-12-22",
     "trending_days": 13
   },
   {
@@ -1190,6 +1190,26 @@
     "trending_days": 11
   },
   {
+    "name": "google/skills",
+    "url": "https://github.com/google/skills",
+    "language": "Python",
+    "stars": 27071,
+    "forks": 2254,
+    "description": "Agent Skills for Google products and technologies",
+    "last_seen": "2026-12-23",
+    "trending_days": 11
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "url": "https://github.com/hacksider/deep-live-cam",
+    "language": "Python",
+    "stars": 101358,
+    "forks": 14805,
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "last_seen": "2026-12-23",
+    "trending_days": 11
+  },
+  {
     "name": "iOfficeAI/AionUi",
     "url": "https://github.com/iofficeai/aionui",
     "language": "TypeScript",
@@ -1327,26 +1347,6 @@
     "forks": 20681,
     "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
     "last_seen": "2026-11-05",
-    "trending_days": 10
-  },
-  {
-    "name": "google/skills",
-    "url": "https://github.com/google/skills",
-    "language": "Python",
-    "stars": 26626,
-    "forks": 2229,
-    "description": "Agent Skills for Google products and technologies",
-    "last_seen": "2026-12-22",
-    "trending_days": 10
-  },
-  {
-    "name": "hacksider/Deep-Live-Cam",
-    "url": "https://github.com/hacksider/deep-live-cam",
-    "language": "Python",
-    "stars": 100494,
-    "forks": 14734,
-    "description": "real time face swap and one-click video deepfake with only a single image",
-    "last_seen": "2026-12-22",
     "trending_days": 10
   },
   {
@@ -2610,6 +2610,16 @@
     "trending_days": 6
   },
   {
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "language": "TypeScript",
+    "stars": 128884,
+    "forks": 16754,
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "last_seen": "2026-12-23",
+    "trending_days": 6
+  },
+  {
     "name": "earthtojake/text-to-cad",
     "url": "https://github.com/earthtojake/text-to-cad",
     "language": "Python",
@@ -2627,6 +2637,16 @@
     "forks": 2518,
     "description": "Run your own AI cluster at home with everyday devices 📱💻 🖥️⌚",
     "last_seen": "2025-12-23",
+    "trending_days": 6
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "language": "Rust",
+    "stars": 13697,
+    "forks": 1029,
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "last_seen": "2026-12-23",
     "trending_days": 6
   },
   {
@@ -2787,6 +2807,16 @@
     "forks": 8407,
     "description": "The best ChatGPT that $100 can buy.",
     "last_seen": "2026-11-02",
+    "trending_days": 6
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "url": "https://github.com/leonxlnx/cinetic",
+    "language": "TypeScript",
+    "stars": 11336,
+    "forks": 700,
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "last_seen": "2026-12-23",
     "trending_days": 6
   },
   {
@@ -3270,16 +3300,6 @@
     "trending_days": 5
   },
   {
-    "name": "earendil-works/pi",
-    "url": "https://github.com/earendil-works/pi",
-    "language": "TypeScript",
-    "stars": 128431,
-    "forks": 16700,
-    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "last_seen": "2026-12-22",
-    "trending_days": 5
-  },
-  {
     "name": "esengine/DeepSeek-Reasonix",
     "url": "https://github.com/esengine/deepseek-reasonix",
     "language": "Go",
@@ -3320,16 +3340,6 @@
     "trending_days": 5
   },
   {
-    "name": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "language": "Rust",
-    "stars": 13090,
-    "forks": 997,
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "last_seen": "2026-12-22",
-    "trending_days": 5
-  },
-  {
     "name": "github/gh-aw",
     "url": "https://github.com/github/gh-aw",
     "language": "Go",
@@ -3337,6 +3347,16 @@
     "forks": 182,
     "description": "GitHub Agentic Workflows",
     "last_seen": "2026-02-15",
+    "trending_days": 5
+  },
+  {
+    "name": "google/GNM",
+    "url": "https://github.com/google/gnm",
+    "language": "Python",
+    "stars": 8858,
+    "forks": 793,
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "last_seen": "2026-12-23",
     "trending_days": 5
   },
   {
@@ -3437,16 +3457,6 @@
     "forks": 19183,
     "description": "Production-ready platform for agentic workflow development.",
     "last_seen": "2025-12-26",
-    "trending_days": 5
-  },
-  {
-    "name": "Leonxlnx/cinetic",
-    "url": "https://github.com/leonxlnx/cinetic",
-    "language": "TypeScript",
-    "stars": 10174,
-    "forks": 629,
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "last_seen": "2026-12-22",
     "trending_days": 5
   },
   {
@@ -4330,16 +4340,6 @@
     "trending_days": 4
   },
   {
-    "name": "google/GNM",
-    "url": "https://github.com/google/gnm",
-    "language": "Python",
-    "stars": 8019,
-    "forks": 717,
-    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "last_seen": "2026-12-22",
-    "trending_days": 4
-  },
-  {
     "name": "GoogleCloudPlatform/generative-ai",
     "url": "https://github.com/googlecloudplatform/generative-ai",
     "language": "JupyterNotebook",
@@ -4787,6 +4787,16 @@
     "forks": 2747,
     "description": "The most popular open source electronic health records and medical practice management solution.",
     "last_seen": "2026-02-24",
+    "trending_days": 4
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "url": "https://github.com/openhackai/openhack",
+    "language": "TypeScript",
+    "stars": 5609,
+    "forks": 842,
+    "description": "The #1 Open Source Pentest Harness",
+    "last_seen": "2026-12-23",
     "trending_days": 4
   },
   {
@@ -5540,6 +5550,16 @@
     "trending_days": 3
   },
   {
+    "name": "deepseek-ai/3FS",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "language": "C++",
+    "stars": 12467,
+    "forks": 1310,
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "last_seen": "2026-12-23",
+    "trending_days": 3
+  },
+  {
     "name": "deepseek-ai/DeepGEMM",
     "url": "https://github.com/deepseek-ai/deepgemm",
     "language": "Cuda",
@@ -5777,6 +5797,16 @@
     "forks": 704,
     "description": "Skills for the Gemini API, SDK and model/agent interactions",
     "last_seen": "2026-12-19",
+    "trending_days": 3
+  },
+  {
+    "name": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "language": "Python",
+    "stars": 32938,
+    "forks": 3235,
+    "description": "None",
+    "last_seen": "2026-12-23",
     "trending_days": 3
   },
   {
@@ -6210,6 +6240,16 @@
     "trending_days": 3
   },
   {
+    "name": "MengTo/Skills",
+    "url": "https://github.com/mengto/skills",
+    "language": "HTML",
+    "stars": 13564,
+    "forks": 1415,
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "last_seen": "2026-12-23",
+    "trending_days": 3
+  },
+  {
     "name": "microsoft/agent-framework",
     "url": "https://github.com/microsoft/agent-framework",
     "language": "Python",
@@ -6340,6 +6380,16 @@
     "trending_days": 3
   },
   {
+    "name": "NVIDIA/garak",
+    "url": "https://github.com/nvidia/garak",
+    "language": "Python",
+    "stars": 12843,
+    "forks": 1896,
+    "description": "the LLM vulnerability scanner",
+    "last_seen": "2026-12-23",
+    "trending_days": 3
+  },
+  {
     "name": "NVIDIA/Model-Optimizer",
     "url": "https://github.com/nvidia/model-optimizer",
     "language": "Python",
@@ -6407,16 +6457,6 @@
     "forks": 187,
     "description": "Windows companion suite for OpenClaw - System Tray app, Shared library, Node, and PowerToys Command Palette extension",
     "last_seen": "2026-06-06",
-    "trending_days": 3
-  },
-  {
-    "name": "openhackai/OpenHack",
-    "url": "https://github.com/openhackai/openhack",
-    "language": "TypeScript",
-    "stars": 4757,
-    "forks": 742,
-    "description": "The #1 Open Source Pentest Harness",
-    "last_seen": "2026-12-22",
     "trending_days": 3
   },
   {
@@ -7880,16 +7920,6 @@
     "trending_days": 2
   },
   {
-    "name": "deepseek-ai/3FS",
-    "url": "https://github.com/deepseek-ai/3fs",
-    "language": "C++",
-    "stars": 12031,
-    "forks": 1289,
-    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "last_seen": "2026-12-22",
-    "trending_days": 2
-  },
-  {
     "name": "deepseek-ai/DeepEP",
     "url": "https://github.com/deepseek-ai/deepep",
     "language": "Cuda",
@@ -8330,16 +8360,6 @@
     "trending_days": 2
   },
   {
-    "name": "google-research/harness2",
-    "url": "https://github.com/google-research/harness2",
-    "language": "Python",
-    "stars": 32151,
-    "forks": 3187,
-    "description": "None",
-    "last_seen": "2026-12-22",
-    "trending_days": 2
-  },
-  {
     "name": "google/A2UI",
     "url": "https://github.com/google/a2ui",
     "language": "TypeScript",
@@ -8557,6 +8577,16 @@
     "forks": 647,
     "description": "Introduction to Autonomous Robots",
     "last_seen": "2026-06-15",
+    "trending_days": 2
+  },
+  {
+    "name": "Jakubantalik/transitions.dev",
+    "url": "https://github.com/jakubantalik/transitions.dev",
+    "language": "HTML",
+    "stars": 7821,
+    "forks": 367,
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "last_seen": "2026-12-23",
     "trending_days": 2
   },
   {
@@ -9030,16 +9060,6 @@
     "trending_days": 2
   },
   {
-    "name": "MengTo/Skills",
-    "url": "https://github.com/mengto/skills",
-    "language": "HTML",
-    "stars": 13012,
-    "forks": 1388,
-    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "last_seen": "2026-12-22",
-    "trending_days": 2
-  },
-  {
     "name": "MervinPraison/PraisonAI",
     "url": "https://github.com/mervinpraison/praisonai",
     "language": "Python",
@@ -9270,6 +9290,16 @@
     "trending_days": 2
   },
   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "stars": 168267,
+    "forks": 17580,
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "last_seen": "2026-12-23",
+    "trending_days": 2
+  },
+  {
     "name": "Niko1221/Strata",
     "url": "https://github.com/niko1221/strata",
     "language": "C++",
@@ -9350,13 +9380,13 @@
     "trending_days": 2
   },
   {
-    "name": "NVIDIA/garak",
-    "url": "https://github.com/nvidia/garak",
+    "name": "NVIDIA/NOCA",
+    "url": "https://github.com/nvidia/noca",
     "language": "Python",
-    "stars": 12400,
-    "forks": 1869,
-    "description": "the LLM vulnerability scanner",
-    "last_seen": "2026-12-22",
+    "stars": 10716,
+    "forks": 891,
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "last_seen": "2026-12-23",
     "trending_days": 2
   },
   {
@@ -10160,6 +10190,16 @@
     "trending_days": 2
   },
   {
+    "name": "twbs/bootstrap",
+    "url": "https://github.com/twbs/bootstrap",
+    "language": "JavaScript",
+    "stars": 175598,
+    "forks": 78596,
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "last_seen": "2026-12-23",
+    "trending_days": 2
+  },
+  {
     "name": "uber/ADR",
     "url": "https://github.com/uber/adr",
     "language": "Python",
@@ -10217,6 +10257,16 @@
     "forks": 563,
     "description": "Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories",
     "last_seen": "2026-03-31",
+    "trending_days": 2
+  },
+  {
+    "name": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "language": "TypeScript",
+    "stars": 84984,
+    "forks": 9351,
+    "description": "Next generation frontend tooling. It's fast!",
+    "last_seen": "2026-12-23",
     "trending_days": 2
   },
   {
@@ -12370,16 +12420,6 @@
     "trending_days": 1
   },
   {
-    "name": "Jakubantalik/transitions.dev",
-    "url": "https://github.com/jakubantalik/transitions.dev",
-    "language": "HTML",
-    "stars": 7339,
-    "forks": 353,
-    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "last_seen": "2026-12-22",
-    "trending_days": 1
-  },
-  {
     "name": "jamwithai/arxiv-paper-curator",
     "url": "https://github.com/jamwithai/arxiv-paper-curator",
     "language": "Python",
@@ -13340,16 +13380,6 @@
     "trending_days": 1
   },
   {
-    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "language": "Python",
-    "stars": 167037,
-    "forks": 17487,
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "last_seen": "2026-12-22",
-    "trending_days": 1
-  },
-  {
     "name": "NickvisionApps/Parabolic",
     "url": "https://github.com/nickvisionapps/parabolic",
     "language": "C++",
@@ -13437,16 +13467,6 @@
     "forks": 3624,
     "description": "Ongoing research training transformer models at scale",
     "last_seen": "2026-02-25",
-    "trending_days": 1
-  },
-  {
-    "name": "NVIDIA/NOCA",
-    "url": "https://github.com/nvidia/noca",
-    "language": "Python",
-    "stars": 8047,
-    "forks": 733,
-    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "last_seen": "2026-12-22",
     "trending_days": 1
   },
   {
@@ -14600,16 +14620,6 @@
     "trending_days": 1
   },
   {
-    "name": "twbs/bootstrap",
-    "url": "https://github.com/twbs/bootstrap",
-    "language": "JavaScript",
-    "stars": 175314,
-    "forks": 78671,
-    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "last_seen": "2026-12-22",
-    "trending_days": 1
-  },
-  {
     "name": "twitter/twemoji",
     "url": "https://github.com/twitter/twemoji",
     "language": "HTML",
@@ -14727,16 +14737,6 @@
     "forks": 127,
     "description": "[ICLR 26] Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
     "last_seen": "2026-02-01",
-    "trending_days": 1
-  },
-  {
-    "name": "vitejs/vite",
-    "url": "https://github.com/vitejs/vite",
-    "language": "TypeScript",
-    "stars": 84713,
-    "forks": 9470,
-    "description": "Next generation frontend tooling. It's fast!",
-    "last_seen": "2026-12-22",
     "trending_days": 1
   },
   {
