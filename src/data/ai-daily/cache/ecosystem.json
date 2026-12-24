@@ -1,57 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-23",
+    "last_run": "2026-12-24",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "hf:xingchen-agi/xing4.1-preview",
-      "canonical_url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
-      "event_date": "2026-11-22",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "github.com/huggingface/transformers",
-      "canonical_url": "https://github.com/huggingface/transformers",
-      "event_date": "2026-11-21",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "github.com/deepseek-ai/deepseek-harness",
-      "canonical_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "event_date": "2026-11-22",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "github.com/cline/cline",
-      "canonical_url": "https://github.com/cline/cline",
-      "event_date": "2026-11-21",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "github.com/shinmegamiboson/lookatmyquant",
-      "canonical_url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "event_date": "2026-11-22",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "github.com/muruhq/muru",
-      "canonical_url": "https://github.com/muruhq/muru",
-      "event_date": "2026-11-21",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/significant-gravitas_autogpt",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/significant-gravitas_autogpt",
-      "event_date": "2026-11-23",
-      "date_seen": "2026-11-23"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/openclaw_openclaw",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/openclaw_openclaw",
-      "event_date": "2026-11-23",
-      "date_seen": "2026-11-23"
-    },
     {
       "key": "hf:baidu/ernie-5.5-flash-preview",
       "canonical_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
@@ -2211,6 +2163,60 @@
       "canonical_url": "https://nightvoyager.top/github-explore/reports/tensorflow_tensorflow",
       "event_date": "2026-12-23",
       "date_seen": "2026-12-23"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/google_gnm",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/google_gnm/",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/openhackai_openhack",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/openhackai_openhack/",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "github.com/erfanzar/inferrax",
+      "canonical_url": "https://github.com/erfanzar/inferrax",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "github.com/quanliew28/baremetal.llm",
+      "canonical_url": "https://github.com/quanliew28/baremetal.llm",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "github.com/houlong-xiong/harmonic-reasoning",
+      "canonical_url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "github.com/aktor-lab/weight-xray",
+      "canonical_url": "https://github.com/aktor-lab/weight-xray",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "github.com/manurueda/dardo",
+      "canonical_url": "https://github.com/manurueda/dardo",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/openclaw_openclaw",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/openclaw_openclaw/",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/significant-gravitas_autogpt",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/significant-gravitas_autogpt/",
+      "event_date": "2026-12-24",
+      "date_seen": "2026-12-24"
     }
   ]
 }
