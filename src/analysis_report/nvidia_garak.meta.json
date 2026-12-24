@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：NVIDIA 的 garak：报出 492 个漏洞，真的只有 1 个",
+  "digest": "NVIDIA 开源的 LLM 漏洞扫描器 garak：229 个探针覆盖 OWASP 全十类，唯一被大规模生产集成。但独立评测打脸——报出 492 个 FAIL，真实泄密只有 1 个，约三分之二是误报：它该当体检第一枪，不是唯一防线。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
