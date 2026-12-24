@@ -462,3 +462,4 @@
 {"recorded_at": "2026-12-23T08:32:20.004998+00:00", "slug": "openhackai_openhack", "title": null, "state": "published", "published_at": "2026-12-23", "reason": "自动生成", "ci_run_id": "51281717290"}
 {"recorded_at": "2026-12-23T16:26:49.743905+00:00", "slug": "hiveforensics-ai_knolo-core", "title": null, "state": "published", "published_at": "2026-12-23", "reason": "自动生成", "ci_run_id": "51377012143"}
 {"recorded_at": "2026-12-24T02:27:07.677275+00:00", "slug": "google-research_harness2", "title": null, "state": "published", "published_at": "2026-12-24", "reason": "自动生成", "ci_run_id": "51487787188"}
+{"recorded_at": "2026-12-24T10:06:25.298472+00:00", "slug": "mengto_skills", "title": null, "state": "published", "published_at": "2026-12-24", "reason": "自动生成", "ci_run_id": "51557296366"}

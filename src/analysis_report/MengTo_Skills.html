@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 行内代码 / 强调 / 链接 */
+code { background: #f4f4f4 !important; color: #c7254e !important; padding: 2px 4px !important;
+    border-radius: 3px !important; font-size: 90% !important; }
+pre code { background: transparent !important; color: inherit !important; padding: 0 !important; }
+strong { font-weight: bold !important; color: #3e3e3e !important; }
+a { color: rgb(0,122,170) !important; text-decoration: none !important; }
+
+/* 图片 */
+img { max-width: 100% !important; height: auto !important; display: block !important;
+    margin: 1em auto !important; border-radius: 4px !important; }
+
+/* 表格 */
+table { border-collapse: collapse !important; width: 100% !important; margin: 1em 0 !important;
+    font-size: 14px !important; }
+th, td { border: 1px solid #ddd !important; padding: 6px 10px !important; text-align: left !important; }
+th { background: #f4f4f4 !important; font-weight: bold !important; }
+
+/* 图注 */
+em { font-style: normal !important; color: #888 !important; font-size: 13px !important; }
+
+hr { border: none !important; border-top: 1px solid #ddd !important; margin: 1.5em 0 !important; }
+</style>
+</head>
+<body>
+<blockquote><p>GitHub: <a href="https://github.com/mengto/skills">https://github.com/mengto/skills</a></p></blockquote>
+<h2>一句话总结</h2>
+<p>DesignCode 创始人把 310 个「AI 时代的设计 SOP」写成 Agent 可执行的技能包，每个技能都带可运行 demo、精确复现 prompt 和<strong>带具体数值的验收标准</strong>——它不是 prompt 集合，而是「从模糊审美到可运行成品」的中间层。</p>
+<h2>值得关注的理由</h2>
+<ol>
+<li><strong>Agent Skills 生态里唯一覆盖「可执行实现层」的项目</strong>：anthropics/skills 只有 18 个文档处理技能，ui-ux-pro-max 是 BM25 查表（产出文字建议），impeccable 是反 AI 味检测器（产出判定）。只有它同时做 3D 场景、浏览器游戏、程序化电影、落地页动效这四类<strong>可运行实现配方</strong>，且每个配方配 demo + 复现 prompt。</li>
+<li><strong>把「手感」翻译成可回归的数值契约</strong>：一个 Boss 投链被拆成 <code>windup: 0.98 / tracking: 0.39 / swing: 0.78 / hitAt: 0.23 / distance: 6.5</code>，全部派生自 <code>tickAt(seconds) = ceil(seconds*60)</code>，并由 <code>replay-rain-hollow.mjs</code> 断言三种防御的命中 tick 全部收敛于 <strong>tick 73</strong>。这是 prompt 工程做不到的事。</li>
+<li><strong>全仓最高工程含量的部分藏在 scripts/（2587 行 Node）</strong>：第三方 HTML 导入管线做了完整 SSRF/XSS 防线——IP 段黑名单、DNS 解析后校验、magic bytes 校验、14 条 CSP、<code>sandbox="allow-scripts"</code> 且刻意不给 <code>allow-same-origin</code>。这份「agent 时代内容导入安全规范」参考实现可能比技能本身活得久。</li>
+</ol>
+<h2>项目展示</h2>
+<p><img alt="Exuvia 雨中机身 + Folvra 硬币交接 + Saltmere 海岸地图 + Cloud Pass 摩托骑行" src="https://raw.githubusercontent.com/MengTo/Skills/main/assets/landing-page-skills.gif"/></p>
+<p><em>README 首图：四个旗舰项目的成品合集（Three.js 场景 / 3D 交互 / 落地页动效）</em></p>
+<p><img alt="Aura Build superprompt 流程演示" src="https://raw.githubusercontent.com/MengTo/Skills/main/assets/aura-build-superprompt.gif"/></p>
+<p><em>「Video to Super Prompt」工作流：从一段视频反推出可复用的生成 prompt</em></p>
+<p><img alt="SCREENSHOTS 画廊封面" src="https://raw.githubusercontent.com/MengTo/Skills/main/SCREENSHOTS-preview.jpg"/></p>
+<p><em>160 个 demo 的缩略图墙入口（零构建、零 CDN，全部可本地跑）</em></p>
+<p><img alt="The Keywarden&#x27;s hook against five defenses and distances" src="https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/game-bosses/assets/answers.svg"/></p>
+<p><em>最关键的一张图：五种防御 × 距离的<strong>量化答案表</strong>——把「手感」写成了规格</em></p>
+<p><img alt="Five poses and the correspondence between source frames and playable seconds" src="https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/game-development/video-to-animations/assets/retiming.svg"/></p>
+<p><em>源视频帧 → 可玩秒数的重定时对照表，解释「为什么不能整体等比加速」</em></p>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/mengto/skills">https://github.com/mengto/skills</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>13,806 / 1,436（watcher 55）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>126,833 行（JavaScript 52.0%、CSS 12.8%、HTML 11.7%、JSON 7.8%、Python 6.9%、SVG 6.6%）+ 62,233 行 Markdown</td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>10.7 个月（2026-02-03 创建，首个提交 2026-02-01）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>密集开发（270 commits，近 30 天 87 次，近 90 天 139 次）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>独立开发（主作者两个 Git 身份合计 99.2%，外部贡献仅 codex 2 commits）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>大众热门（曾登顶 GitHub Trending HTML 类目 daily + monthly 双榜）</td>
+</tr>
+<tr>
+<td>许可证</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码[优秀] 文档[优秀] 测试[不足]</td>
+</tr>
+</tbody>
+</table>
+<blockquote><p>注：GitHub 官方语言统计显示 HTML 83.4%（被 <code>SCREENSHOTS.html</code> 284KB 与 160 个 demo 的 <code>index.html</code> 撑起），按行数计（tokei）实为 JavaScript 52.0% 主导。技能正文本身是 Markdown——<strong>接近一半的代码行是自然语言指令</strong>，这是「AI 技能内容仓库」而非应用工程的直接指纹。</p></blockquote>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>Meng To，DesignCode 创始人与首席讲师（85 门课、122,975 学员），15.3 年 GitHub 账号历史，29 个公开仓库。仓库矩阵高度一致：Skills（13,806★）、threeui（7,897★）、complete-shelf（734★）、sylva（371★）、towers、sublevel-studio、seijaku——<strong>清一色 HTML / Three.js / GSAP</strong>。bio、company、location 全空，签名式地「只交付作品不写履历」。</p>
+<p>这条路径决定了他的设计选择：他是<strong>从「我刚做完的项目」里反向提取技能</strong>的。README 的组织方式本身就是证据——每个技能都挂在具体作品名下（「Exuvia 的五个技能」「Rain Hollow 的三个技能」「Saltmere」），而不是挂在抽象分类下。技能来源是「我做的项目」，不是「我想象的技能」。</p>
+<h3>问题判断</h3>
+<p>作者判断的核心矛盾是：<strong>AI 编程工具能写出「像样」的页面，但写不出「好」的设计与交互。</strong></p>
+<p>好设计存在于设计师脑中的隐性知识——是 0.7s 还是 0.9s 的动效时长、追踪截断在 39% 还是 50%、钩索射程 6.5m 还是 5m。这些数字无法用提示词表达，模型只能给出「做得高级一点」这种<strong>无法验收</strong>的描述。</p>
+<p>时机是 2026 年初，<strong>三个条件同时成立</strong>：（1） 编码 agent 已能稳定产出可运行前端；（2） 模型不再需要被教怎么写代码，只缺「写什么」——作者自建 <code>codex/html-to-interaction-prompts</code> 把「已有 HTML 拆成可复用交互 prompt」，说明这阶段已经过了「教语法」；（3） 已有 DesignCode 付费闭环 + 122,975 学员池，技能库是课程的前置免费层。</p>
+<h3>解法哲学</h3>
+<p>README 明写四条 Philosophy，每一条都是<strong>排他性选择</strong>——每个都对应着一条竞品路线，作者主动拒绝了：</p>
+<table>
+<thead>
+<tr>
+<th>Philosophy</th>
+<th>含义</th>
+<th>明确不做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prompts are assets</td>
+<td>提示词要像代码一样被版本化、分发</td>
+<td>不做一次性 chat 答案</td>
+</tr>
+<tr>
+<td>Specs beat vibes</td>
+<td>用具体数值替代形容词</td>
+<td>不做风格推荐/查表（拒 ui-ux-pro-max 路线）</td>
+</tr>
+<tr>
+<td>References beat paragraphs</td>
+<td>长解释外流，SKILL.md 只留可执行步骤</td>
+<td>不写百科全书式技能</td>
+</tr>
+<tr>
+<td>Skills are operating procedures</td>
+<td>技能是 SOP（何时用/先做什么/默认参数/常见坑/验收检查）</td>
+<td>不做检测器（拒 impeccable 路线）</td>
+</tr>
+</tbody>
+</table>
+<p>关键判断在于他选了「做」而非「查」或「判」。理由很硬：查表和检测的产出都是<strong>描述性</strong>的——「用冷暖对比」没法变成代码；而他的产出是<strong>参数化配方</strong>（<code>yPercent: 110 → 0</code>、<code>duration 0.7s–0.9s</code>、<code>stagger 0.025s–0.045s</code>），可以直接粘进 agent。</p>
+<p>另一个值得学的取舍是<strong>Token 分层协议</strong>：<code>SKILL.md</code> 均值 93 行，只留可执行步骤；长文外流到 <code>ARTICLE.md</code>（仅 3 个）或 <code>references/</code>；<code>REFERENCES.md</code> 强制 links-only 且带验证日期戳（「Checked 29 Nov 2026.」）。牺牲自包含性，换来 SKILL.md 能直接进任何 agent 的 prompt 窗口而不被截断。</p>
+<h3>战略意图</h3>
+<p><strong>开源即课程引流，是漏斗的最上层。</strong> README 开篇即「At DesignCode, I teach courses on using AI tools to build apps and games」，末尾 commit 直接加课程链接。链条是：技能库 → 学员用 Codex 做项目 → 课程教授完整工作流 → 需要时回技能库查配方。</p>
+<p>MIT license + 183 个 <code>agents/openai.yaml</code>（含 <code>default_prompt</code> 直接写「Use $rain-on-controls to...」）说明目标是<strong>被 Codex 插件市场/CLI 自动发现</strong>，而不是靠人读 README。</p>
+<p>目前是 genuinely open（MIT、完整内容、无付费墙），但 Issue #14「官方 Claude Code / Codex plugin」暴露了商业化意图——作者想做官方 plugin 入口。而 superpowers、impeccable、ui-ux-pro-max 全都抢占了 plugin marketplace，<strong>#14 是这个项目最紧迫的战略缺口</strong>。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<p>按新颖度 × 实用性排序：</p>
+<ol>
+<li><strong>时序契约的可执行化</strong>（新颖度 5/5，实用性 4/5，可迁移性 4/5）<br/>把「投链手感」拆成三层可验证的定量契约：（a） 追踪只锁前摇的 39%（0.98s），之后玩家可跨越判定线——即「commit 早于 contact」的游戏数值原则；（b） 源视频 frame 60@24fps = 2.5s，若压到攻击长度接触点会晚 17 帧，正确做法是先钉住关键 pose（0.98 + 0.23 = 1.21s）再让前摇与回弹各自变速；（c） 三种防御（5m / 6.5m / 2m）但<strong>命中 tick 全部收敛于 73</strong>。<code>replay-rain-hollow.mjs</code> 用 hold/step/gate 三种输入跑同一场景并断言三种 outcome。README 里那句「A passing example is evidence about the example. Verify the real encounter separately.」是全仓最诚实的一句话。</li>
+<li><strong>像素级锚点 rubric + 消融实验的审美 CI 闸门</strong>（新颖度 5/5，实用性 3/5，可迁移性 4/5）<br/><code>3d-wood-lighting-scorecard</code> 定义 8 个评分项 × 26 个<strong>带三点锚点的子指标</strong>（<code>grainContrast: 0.006 / 0.022 / 0.05</code> = 3 分/6 分/9 分，线性插值 + clamp）；<code>scorecard.mjs</code> 用 playwright-core headless 截图 → <code>metrics.js</code> 像素分析 → <strong>消融实验</strong>（<code>setAll(false)</code> 测 flat baseline，再逐层打开测 drop，drop &lt; 0.5 的层不标记为 hurt）→ 低于 <code>--target</code> 则 exit 1。把「这个技能真的能被复现」变成客观判据。</li>
+<li><strong>第三方 HTML 的沙箱化导入管线</strong>（新颖度 4/5，实用性 5/5，可迁移性 5/5）<br/><code>sync-neuform-skill-demos.mjs</code>（944 行）从第三方站点批量抓 HTML 导入为 demo——这是把不受信任的外部内容直接送进 agent 上下文并提交进仓库。四层硬化：<code>isBlockedIp()</code> 拦 127/10/192.168/169.254 元数据端点/::1/fd00::；<code>assertSafeRemoteUrl</code> 强制 HTTPS + DNS 解析后校验 IP + host 白名单；<code>manifestUrl()</code> 剥离 query/fragment 防 token 泄漏；<code>hasExpectedMagic()</code> 校验 magic bytes 防扩展名伪装；<code>hardenImportedHtml()</code> 剥 <code>&lt;base&gt;</code>/<code>&lt;iframe&gt;</code>/<code>javascript:</code> 并注入 14 条 CSP；<code>buildSandboxedDemo()</code> 用 <code>&lt;iframe sandbox="allow-scripts"&gt;</code> + srcdoc 且<strong>刻意不含 <code>allow-same-origin</code></strong>；资产经 <code>postMessage</code> + base64 → Blob → createObjectURL 注入并在 <code>pagehide</code> 回收；<code>source.json</code> 存 provider/ranking/html sha256/security_profile。</li>
+<li><strong>内容寻址的 vendored runtime 去重</strong>（新颖度 4/5，实用性 4/5，可迁移性 5/5）<br/>runtime 文件名是 <code>runtime-${sha256(url).slice(0,12)}-${name}.js</code>——<strong>哈希的是 URL 不是内容</strong>，因此同一 CDN URL 在全仓只落地一份（实测 9 个 runtime 文件服务 38 个 demo，同一 three-min.js 被 24 个技能共享）；manifest 内另存 <code>sha256(bytes)</code> 做内容完整性。「用 URL 哈希做去重、用内容哈希做完整性」是通用 vendor 策略。</li>
+<li><strong>PROMPT.md 三段式复现契约</strong>（新颖度 3/5，实用性 5/5，可迁移性 5/5）<br/>172 个 demo 统一 <code>## Minimal prompt</code> / <code>## Recreate the demo</code> / <code>## Remix prompt</code> 三段结构；校验器断言 prompt ≥120 词、必须含 <code>$&lt;slug&gt;</code> 触发词、三个标题齐全。自由格式的 prompt 无法自动校验，模板化才有可机器消费的复现资产。</li>
+<li><strong>程序化生成的拓扑验证 + 验证器自测</strong>（新颖度 3/5，实用性 4/5，可迁移性 5/5）<br/><code>floor.test.mjs</code> 对 5 主题 × 8–42 房间 × 4 seed 序列做属性测试（700 个生成楼层），且<strong>故意注入缺陷</strong>（孤立 tile、窄化路径、断裂采样、重复边、坏房间）验证 verifier 确实会抛错——即测试 validator 本身。</li>
+<li><strong>两套互斥的可验证性范式并存</strong>（新颖度 4/5，实用性 4/5，可迁移性 4/5）<br/>同一仓库按领域选验证策略而非强行统一：web-design（117 技能 / 100 demo）走「浏览器成品 + 截图 + 复现 prompt」；game-development（52 技能 / <strong>1</strong> demo）走「纯 Node 逻辑模型 + <code>node --test</code>」；illustration（15 技能）走 <code>lint.mjs</code> SVG 契约校验；procedural-film / video-editing / workflow（29 技能）<strong>零验证</strong>。</li>
+</ol>
+<h3>可复用的模式与技巧</h3>
+<ol>
+<li><strong>Prompt 分层外流协议</strong> — SKILL.md 只留可执行步骤 + 长文外流 + REFERENCES 强制 links-only + 验证日期戳 → 适用：任何需要控制 token 预算的 agent 知识库</li>
+<li><strong>零构建零 CDN 单文件 demo 作为测试夹具</strong> — HTML 全内联 + 零外部引用（实测 153/160）+ 本地引用存在性校验 + 逃逸目录检测 → 适用：需要确定性验证的 agent 产出回归</li>
+<li><strong>URL 哈希去重 + 内容哈希校验的 vendor 策略</strong> → 适用：vendored 第三方依赖</li>
+<li><strong>第三方内容导入前的四层硬化</strong>（URL 白名单 + IP 段黑名单 + magic bytes + CSP/sandbox/剥离）→ 适用：任何 agent 抓取网页 → 转为仓库产物的流程</li>
+<li><strong>领域参数冻结为常量 + 固定步长模拟 + 输入表驱动断言</strong> — <code>Object.freeze</code> 参数集 + <code>tickAt()</code> 派生时钟 + hold/step/gate 三输入 → 适用：时序敏感的动画/战斗/音视频</li>
+<li><strong>三点锚点 rubric + 消融实验的客观评分</strong> — <code>[v@3, v@6, v@9]</code> 线性插值 + 逐层 ablation 测 drop → 适用：视觉/渲染/音频质量的 CI 化</li>
+<li><strong>手写二进制头解析替代第三方依赖</strong> — 20 行 JPEG SOF 解析器替代 image-size 库 → 适用：零依赖工具链</li>
+<li><strong>规格即提交信息</strong> — commit message 写成规格变更陈述（如「Protect shifted dialogue and route each proposed cut as a single decision」）而非「fix bug」→ 适用：内容/规则型仓库，可让 git log 直接当 changelog</li>
+<li><strong>生成器 + 校验器配对的自验证测试</strong> — 故意注入缺陷断言 verifier 抛错 → 适用：任何程序化内容生成器（地图/关卡/UI 布局）</li>
+<li><strong>软契约 + 可选载荷的资产单元</strong> — 必需文件极少，可选载荷按需挂载 → 适用：大规模资产库（但要接受 39 种目录变体的治理成本）</li>
+</ol>
+<h3>关键设计决策</h3>
+<ol>
+<li><strong>决策：demo 即测试夹具（零构建 + 零 CDN + 单文件）</strong><ul>
+<li>问题：agent 的产出是代码，代码需要回归；但 demo 一旦依赖 npm/CDN 就无法被确定性验证</li>
+<li>方案：每个 demo 是单文件 HTML，CSS/JS 全内联，无框架无构建无 node_modules；实测 160 个中 153 个零外部引用、<strong>0 个带远程 <code>&lt;script src&gt;</code></strong>；<code>validate-skill-demos.mjs</code> 用 Node 内置 <code>vm.Script</code> 做语法检查，用正则做语义检查（doctype/viewport/恰好一个 h1/main landmark/reduced-motion 回退），并断言所有本地引用目标真实存在且不逃逸 demo 目录</li>
+<li>Trade-off：单文件限制了大 demo 的可维护性（最大 demo 达 2.4MB）；换来的「确定性」是<strong>静态确定性</strong>（不执行浏览器），运行时正确性靠不上它</li>
+<li>可迁移性：<strong>高</strong></li>
+</ul></li>
+<li><strong>决策：preview.jpg 作为「视觉一致性闸门」</strong><ul>
+<li>问题：demo 能跑不代表截图与设计意图一致</li>
+<li>方案：校验器<strong>手写 JPEG SOF 解析器</strong>（<code>readJpegDimensions</code>，零图像库依赖）读取尺寸，强制 ≥1200×700、≤2MB，且与全仓首个 preview 的宽高<strong>漂移不得超过 2%</strong></li>
+<li>Trade-off：2% 阈值意味着不同浏览器/DPR 下重截会误报（实测 3 个 threejs-* demo 因 2400×1371 失败）；换来批量视觉产物的一致性</li>
+<li>可迁移性：<strong>中高</strong></li>
+</ul></li>
+<li><strong>决策：导入即加固（供应链安全管线）</strong><ul>
+<li>问题：从第三方站点批量导入 HTML 是把不受信任内容直接送进 agent 上下文</li>
+<li>方案：见上文创新点 3 的完整四层防线 + sha256 溯源清单</li>
+<li>Trade-off：沙箱化改变了原页面语义（部分第三方页面在 sandbox 下行为不同）；换来导入的第三方 HTML 可以安全进入 agent 上下文</li>
+<li>可迁移性：<strong>高</strong></li>
+</ul></li>
+<li><strong>决策：数值契约替代形容词</strong><ul>
+<li>问题：「手感好」无法验收，agent 也不知道是否达标</li>
+<li>方案：见上文创新点 1</li>
+<li>Trade-off：这些数字是从作者自己的游戏里提取的，<strong>换场景必须重标定</strong>；换来可被 replay 脚本复现的时序契约</li>
+<li>可迁移性：<strong>高</strong></li>
+</ul></li>
+<li><strong>决策：软契约而非强制模板（39 种目录组成）</strong><ul>
+<li>问题：310 个技能 × 强制统一模板 = 巨大维护面；模板化又容易诱导灌水</li>
+<li>方案：契约只写在 <code>CLAUDE.md</code> 的「Folder contract」，硬性要求极少——<code>SKILL.md</code> 必需（310/310，frontmatter 仅 name + description，license 只有 5 个）；<code>agents/openai.yaml</code> 183/310；<code>demo/</code> 160；<code>references/</code> 87；<code>scripts/</code> 79；<code>assets/</code> 133；<code>style.json</code> 14；<code>ARTICLE.md</code> 仅 3</li>
+<li>Trade-off：结果是一软契约 + 310 种退化实现，<strong>39 种不同的目录组成</strong>，无法用统一 lint 覆盖；换来内容多样性不被模板压死</li>
+<li>可迁移性：<strong>中</strong></li>
+</ul></li>
+<li><strong>决策：按领域选验证范式，而非统一测试</strong><ul>
+<li>问题：浏览器 demo 和纯逻辑模型无法用同一套测试表达</li>
+<li>方案：web-design 用「看得见的成品」，game-development 用「跑得通的模型」，illustration 用 lint 契约</li>
+<li>Trade-off：<code>validate-skill-demos.mjs</code> 只索引 <code>demo/index.html</code> 存在的技能——<strong>52 个 game-development 技能完全在质量闸门视野之外</strong>；换来的是每个领域都能有真正贴身的验证</li>
+<li>可迁移性：<strong>中高</strong></li>
+</ul></li>
+</ol>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>MengTo/Skills</th>
+<th>anthropics/skills</th>
+<th>ui-ux-pro-max-skill</th>
+<th>pbakaus/impeccable</th>
+<th>obra/superpowers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stars</td>
+<td>13,806</td>
+<td>211,470</td>
+<td>169,044</td>
+<td>130,364</td>
+<td>343,084</td>
+</tr>
+<tr>
+<td>核心形态</td>
+<td>可执行实现配方库</td>
+<td>格式标准 + 插件入口</td>
+<td>BM25 检索引擎</td>
+<td>反 slop 检测器</td>
+<td>工程方法论框架</td>
+</tr>
+<tr>
+<td>产出形态</td>
+<td>可运行代码 + demo</td>
+<td>指令 / 文档处理</td>
+<td>风格建议文字</td>
+<td>判定结果</td>
+<td>工作流框架</td>
+</tr>
+<tr>
+<td>覆盖领域</td>
+<td>3D / 游戏 / 程序化电影 / 落地页动效</td>
+<td>pdf/docx/pptx</td>
+<td>通用 UI 情报</td>
+<td>通用前端</td>
+<td>通用软件工程</td>
+</tr>
+<tr>
+<td>验证机制</td>
+<td>demo + 复现 prompt + 数值契约 + 像素 rubric</td>
+<td>无</td>
+<td>无</td>
+<td>61 条确定性检测器</td>
+<td>无</td>
+</tr>
+<tr>
+<td>依赖形态</td>
+<td>零构建零 CDN，全本地 vendored</td>
+<td>依赖多</td>
+<td>纯 Python stdlib</td>
+<td>Node 22.18+ native binary</td>
+<td>Node plugin</td>
+</tr>
+<tr>
+<td>License</td>
+<td>MIT</td>
+<td>混合（各 skill 多为 Apache-2.0）</td>
+<td>MIT</td>
+<td>MIT</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>分发入口</td>
+<td><code>npx skills add</code>（<strong>无 plugin，#14 未实现</strong>）</td>
+<td>官方 plugin marketplace</td>
+<td>有 plugin</td>
+<td>有 plugin</td>
+<td>有 plugin</td>
+</tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<ul>
+<li><strong>技术护城河（最强）</strong>：「定量契约 + replay 断言」「像素 rubric 消融验证」「导入硬化管线」三样竞品都没有，且都不是靠写 prompt 能补的——需要真实工程项目能力。<strong>导入硬化管线尤其稀缺</strong>：它把「从外部站点批量导入 HTML」这个高危操作做成了可审计流程。</li>
+<li><strong>内容护城河</strong>：310 个技能来自作者的<strong>真实商业项目</strong>（threeui.com 六个作品 + DesignCode 课程），每条配方都有真实落地背书，不是凭空编的 prompt。</li>
+<li><strong>生态护城河（弱）</strong>：几乎没有。#14 官方 plugin 未实现，无 marketplace 入口，无签名/校验机制，310 技能 × 各自依赖 = 无版本管理的维护债。</li>
+<li><strong>信任护城河（弱-中）</strong>：MIT + 内容寻址 runtime + sha256 溯源清单 + sandbox 导入是加分项，但整体<strong>无 CI、无版本锁定、无 skill 签名</strong>，无法像官方仓库那样被放心批量安装。</li>
+</ul>
+<h3>竞争风险</h3>
+<ol>
+<li><strong>最可能被替代的是「提示词质量」这一维度</strong>——一旦模型本身在视觉实现上大幅提升（视频到页面的直出质量），「写配方」的价值会被压缩。此时本库剩下的护城河<strong>只有 demo + 数值契约 + 安全管线</strong>。</li>
+<li><strong>最可能的替代者是 Anthropic 官方</strong>——如果官方把 plugin marketplace 做起来并纳入视觉/3D 技能，格式标准 + 入口 + 背书三重优势会直接压制本库。#14 的紧迫性正来自此。</li>
+<li><strong>内部风险是维护债</strong>——Issue #17 演示了一个依赖漂移就静默失效的模式（cobe 0.6 API 在 2.x 上 <code>globe.toggle is not a function</code>）。310 技能各带依赖且无 lock file，规模再涨一倍时质量闸门（本来就已有 47 个失败）会先崩。</li>
+</ol>
+<h3>生态定位</h3>
+<p><strong>「设计-前端垂直领域的可执行配方市场 + agent 时代的内容供应链样板」</strong>。</p>
+<p>它在生态中的独特位置是<strong>内容生产者而非工具开发者</strong>——不提供检索引擎、不提供检测器、不提供方法论框架，而是提供「从模糊审美到可运行成品」的中间层。同时 <code>sync-neuform-skill-demos.mjs</code> 事实上是一份<strong>「agent 时代内容导入安全规范」的参考实现</strong>，这个副产品可能比技能本身活得久。</p>
+<h3>生态网络：上游与反向依赖</h3>
+<ul>
+<li><strong>上游</strong>：Anthropic Agent Skills 标准（<code>agentskills.io</code> 跨 agent 格式）之下游，是被消费方；向下依赖 Claude Code / Codex / Cursor / Gemini CLI 作为宿主；底层依赖 Three.js / GSAP / ScrollTrigger / Iconify（以 <code>assets/runtime/*.min.js</code> 本地 vendored 方式内嵌）。</li>
+<li><strong>反向依赖（信号）</strong>：Firecrawl 团队主动来提 PR（#13）为其技能加参考站抓取步骤——说明这些 SKILL.md 已经具备被外部 SaaS 当作<strong>集成契约</strong>的规格质量。</li>
+</ul>
+<h2>套利机会分析</h2>
+<ul>
+<li><strong>信息差</strong>：<strong>总体未被低估</strong>（13.8K star + Trending 双榜 + 第三方统计 450K+ 安装量，热度已充分定价），但<strong>内部存在结构性低估</strong>。多数人只把本库看成「又一个 prompt 集合」，忽略了三件很少被同时做到的事：可运行 demo + 精确复现 prompt 的闭环、定量验收标准（tick 73 / 39% tracking / 0.98s 前摇 / 6.5m 距离）、以及长解释外流到 <code>ARTICLE.md</code> 的 token 分层设计。第三方普遍只统计到 118→157→217→296→310 的技能数口径漂移，说明<strong>内容深度被 star 数掩盖</strong>。</li>
+<li><strong>技术借鉴</strong>：<code>scripts/</code> 2587 行是最值得抄的部分——尤其 <code>sync-neuform-skill-demos.mjs</code> 的 SSRF/XSS 硬化管线（任何 agent 消费网页内容并生成可提交产物的流程都该抄）、<code>validate-skill-demos.mjs</code> 的零依赖契约校验思路、<code>encounter.mjs</code> 的「参数冻结 + 固定步长 + 表驱动断言」范式、<code>scorecard.mjs</code> 的锚点 rubric + 消融验证。</li>
+<li><strong>生态位</strong>：填补了「Agent Skills 生态只有查表和判定、没有可执行实现层」的空白。3D / 浏览器游戏 / 程序化电影这个象限几乎无人占——所有竞品都在做设计品味判定、检索数据库或工程方法论。</li>
+<li><strong>趋势判断</strong>：增长确定（10.7 个月从 0 到 13,806，12 月中下旬连续跳档）。后发优势在于它把「demo + 复现 prompt + 数值验收」做成了<strong>可被脚本消费的资产形态</strong>，这在模型能力继续提升后仍然有效——模型再强，也需要知道「这个 boss 的命中窗口是 tick 73」。但<strong>没有 plugin 入口 = 没有分发复利</strong>，这是最需要补的短板。</li>
+</ul>
+<h2>风险与不足</h2>
+<ol>
+<li><strong>无 CI 是最严重的问题</strong>：<code>.github/</code> 目录<strong>不存在</strong>，没有任何 workflow。直接后果是自建质量闸门在 HEAD 上报 <strong>47 个违规</strong>（remote URL / missing main landmark / missing reduced-motion / preview 尺寸漂移 / 引用逃逸 demo 目录）而无人拦截；<code>test-sync-neuform-security.mjs</code> 也是手动跑。</li>
+<li><strong>依赖版本完全失控</strong>：无 package.json、无 lock file。Issue #17 直接演示了 cobe 0.6 → 2.x 的崩溃；Issue #16 演示了 CSS <code>transform: translateY(110%)</code> 被 GSAP 解析成像素 y 值、tween 结束后文字仍卡在遮罩下方——<strong>技能写了步骤但没有端到端跑通验收</strong>，说明 README 里的「acceptance checks」目前更多是约定而非强制。</li>
+<li><strong>分发入口缺失</strong>：#14 未实现，13806 star 的转化率天花板压在「手工复制文件夹」上，而 superpowers / impeccable / ui-ux-pro-max 全都抢占了 plugin marketplace。</li>
+<li><strong>供应链暴露无缓解</strong>：技能文本可指挥 agent 行为，仓库无签名、无校验、无版本锁定。第三方分析（explainx.ai）明确指出应 pin 版本 + 限制写权限；头像/声音克隆类工作流还带来同意与身份安全问题。</li>
+<li><strong>质量不均</strong>：52 个 game-development 技能完全不在 demo 质量闸门视野内；procedural-film / video-editing / workflow 共 29 个技能零验证载体。</li>
+<li><strong>作者硬编码本地路径</strong>：<code>CLAUDE.md</code> 里写着 <code>/Users/mengto/clawd/...</code>，暴露内部工作流结构。</li>
+<li><strong>口径漂移</strong>：README 自称 310 个技能，但分类统计和为 300（外部分析已指出）——说明索引维护也是手工的。</li>
+<li><strong>单人主导 + 极长尾</strong>：主作者两个 Git 身份合计 99.2% 提交，外部贡献仅 2 commits。310 个技能 × 各自依赖的长尾维护，对单人项目是结构性风险。</li>
+<li><strong>无评测证明有效性</strong>：没有 eval / benchmark 证明「模型真的遵守了这些技能」。作者自述「原型 30 分钟、成品四天约 20 小时 agent 时间」属单方报告——若这个 80 倍效率差是真的，是最有说服力的价值证据；但目前无人复现。</li>
+</ol>
+<h2>行动建议</h2>
+<ul>
+<li><strong>如果你要用它</strong>：<strong>别整库加载</strong>。用 <code>npx skills add MengTo/Skills --skill &lt;slug&gt;</code> 精确选装，先拿 2-4 个窄技能读透。优先 web-design 的动效类（<code>yPercent</code> / <code>stagger</code> / <code>duration</code> 参数直接可抄）和 game-development 的数值型规格类（<code>game-bosses</code> 的 <code>encounter.mjs</code> 是全仓最硬的一份资产）。<strong>动手前先跑一遍 <code>node scripts/validate-skill-demos.mjs</code></strong> 看你要用的技能是否在 47 个违规名单里；用之前 pin commit 而不是追 main。</li>
+<li><strong>如果你要学它</strong>：重点四个文件——<code>scripts/sync-neuform-skill-demos.mjs</code>（944 行，工程含量最高，SSRF/XSS 硬化管线）；<code>scripts/validate-skill-demos.mjs</code>（零依赖契约校验 + 手写 JPEG SOF 解析器）；<code>agent-skills/game-development/game-bosses/scripts/encounter.mjs</code>（冻结常量 + <code>tickAt()</code> 派生时钟）；<code>agent-skills/3d/3d-wood-lighting-scorecard/references/{rubric.md, scorecard.mjs}</code>（锚点 rubric + 消融实验）。再加一份 <code>RAIN-HOLLOW.md</code>——它是「一份设计的完整定量契约长什么样」的范本。</li>
+<li><strong>如果你要 fork 它</strong>：按 ROI 排序补三件事：(1) <strong>加一个 GitHub Actions workflow</strong> 跑 <code>validate-skill-demos.mjs</code> + <code>test-sync-neuform-security.mjs</code> + <code>node --test</code>——这会立刻暴露并冻结当前 47 个违规，把「闸门」从意图变成事实；(2) <strong>给技能引入依赖版本声明</strong>（哪怕 SKILL.md frontmatter 加一个 <code>deps:</code> 字段），直接回应 #17 的漂移问题；(3) <strong>实现 #14 的官方 plugin 分发</strong>，这是唯一能把 13.8K star 转成安装量的杠杆。另外值得补的是 <code>no-ai-design-slop</code> 技能 + impeccable 的判定器对接——前者有「怎么做好」，后者有「怎么判定不差」，组合起来是完整的质量闭环。</li>
+</ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td>未确认收录（deepwiki.com 返回 429，无法验证）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td>未收录（返回 403 Cloudflare 拦截）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td>无（最近邻：<a href="https://arxiv.org/abs/2603.18743">Memento-Skills (arXiv:2603.18743)</a>，同为 SKILL.md-as-procedure 范式但走 agent 自演化路线）</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>仓库内 160 个 <code>demo/index.html</code>（零构建零 CDN，本地 <code>python3 -m http.server 4173 -d agent-skills/&lt;category&gt;/&lt;skill&gt;/demo</code> 即可运行）；<a href="https://github.com/MengTo/Skills/blob/main/SCREENSHOTS.html">SCREENSHOTS.html 画廊</a>；线上成品 <a href="https://threeui.com">threeui.com</a>（/exuvia、/folvra、/saltmere、/cloud-pass、/cinder-flight）、<a href="https://mengto.com/">mengto.com</a>（Room 07 互动 3D 房间）</td>
+</tr>
+<tr>
+<td>作者课程</td>
+<td><a href="https://designcode.io">designcode.io</a></td>
+</tr>
+<tr>
+<td>安装方式</td>
+<td><code>npx skills add MengTo/Skills --skill &lt;slug&gt;</code></td>
+</tr>
+<tr>
+<td>外部深度视角</td>
+<td><a href="https://explainx.ai/blog/mengto-skills-github-trending-310-agent-skills-three-js-games-landing-pages-codex-claude-cursor-december-2026">MengTo/Skills: 310 Agent Skills for 3D Sites, Games and Video</a> — 指出数量口径矛盾、供应链暴露、身份安全风险；<a href="https://www.xmsumi.com/detail/4862">Skills：给 AI 编码 Agent 的设计百科全书</a> — 强调五件套结构，建议精确选装而非整库加载</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
