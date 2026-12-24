@@ -1,0 +1,6 @@
+{
+  "title": "33K 星的 Google Harness²：不用标准答案改写 agent 的 prompt",
+  "digest": "Google 开源 Harness²：冻结模型权重，只优化 harness 本身。prompt、guardrails、memory、skills 等 8 个组件变成可搜索空间，用执行行为差异代替正确率——无标签也能优化 agent。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
