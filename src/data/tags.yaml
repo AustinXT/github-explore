@@ -1110,6 +1110,9 @@ entries:
   - ai-coding
   - devtools
   - protocol-spec
+  google-research_harness2:
+  - ai-agent
+  - llm-framework
   google-research_paper-orchestra:
   - ai-agent
   - data-pipeline
@@ -1721,6 +1724,8 @@ entries:
   - rag-search
   - database
   - video-audio
+  mengto_skills:
+  - ai-agent
   meshery_meshery:
   - uncategorized
   meta-llama_llama3:
@@ -2001,6 +2006,8 @@ entries:
   - education
   - video-audio
   - media-generation
+  nvidia_garak:
+  - security
   nvidia_model-optimizer:
   - llm-inference
   - rag-search

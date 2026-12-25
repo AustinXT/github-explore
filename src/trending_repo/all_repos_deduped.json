@@ -410,6 +410,16 @@
     "trending_days": 21
   },
   {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "language": "Go",
+    "stars": 60741,
+    "forks": 4697,
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "last_seen": "2026-12-24",
+    "trending_days": 20
+  },
+  {
     "name": "GibsonAI/Memori",
     "url": "https://github.com/gibsonai/memori",
     "language": "Python",
@@ -468,16 +478,6 @@
     "description": "An AI Hedge Fund Team",
     "last_seen": "2026-07-14",
     "trending_days": 20
-  },
-  {
-    "name": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "language": "Go",
-    "stars": 60286,
-    "forks": 4674,
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "last_seen": "2026-12-23",
-    "trending_days": 19
   },
   {
     "name": "codecrafters-io/build-your-own-x",
@@ -580,6 +580,16 @@
     "trending_days": 16
   },
   {
+    "name": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "language": "Python",
+    "stars": 211705,
+    "forks": 24690,
+    "description": "Public repository for Agent Skills",
+    "last_seen": "2026-12-24",
+    "trending_days": 16
+  },
+  {
     "name": "asgeirtj/system_prompts_leaks",
     "url": "https://github.com/asgeirtj/system_prompts_leaks",
     "language": "JavaScript",
@@ -647,16 +657,6 @@
     "forks": 12459,
     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
     "last_seen": "2026-12-15",
-    "trending_days": 15
-  },
-  {
-    "name": "anthropics/skills",
-    "url": "https://github.com/anthropics/skills",
-    "language": "Python",
-    "stars": 192078,
-    "forks": 22618,
-    "description": "Public repository for Agent Skills",
-    "last_seen": "2026-11-10",
     "trending_days": 15
   },
   {
@@ -840,6 +840,16 @@
     "trending_days": 14
   },
   {
+    "name": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code",
+    "language": "TypeScript",
+    "stars": 110668,
+    "forks": 18314,
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "last_seen": "2026-12-24",
+    "trending_days": 14
+  },
+  {
     "name": "shanraisshan/claude-code-best-practice",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "language": "HTML",
@@ -940,16 +950,6 @@
     "trending_days": 13
   },
   {
-    "name": "pingdotgg/t3code",
-    "url": "https://github.com/pingdotgg/t3code",
-    "language": "TypeScript",
-    "stars": 41450,
-    "forks": 9070,
-    "description": "None",
-    "last_seen": "2026-11-02",
-    "trending_days": 13
-  },
-  {
     "name": "twentyhq/twenty",
     "url": "https://github.com/twentyhq/twenty",
     "language": "TypeScript",
@@ -987,6 +987,26 @@
     "forks": 2537,
     "description": "None",
     "last_seen": "2026-09-12",
+    "trending_days": 12
+  },
+  {
+    "name": "google/skills",
+    "url": "https://github.com/google/skills",
+    "language": "Python",
+    "stars": 27321,
+    "forks": 2267,
+    "description": "Agent Skills for Google products and technologies",
+    "last_seen": "2026-12-24",
+    "trending_days": 12
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "url": "https://github.com/hacksider/deep-live-cam",
+    "language": "Python",
+    "stars": 101744,
+    "forks": 14834,
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "last_seen": "2026-12-24",
     "trending_days": 12
   },
   {
@@ -1187,26 +1207,6 @@
     "forks": 2061,
     "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
     "last_seen": "2026-02-12",
-    "trending_days": 11
-  },
-  {
-    "name": "google/skills",
-    "url": "https://github.com/google/skills",
-    "language": "Python",
-    "stars": 27071,
-    "forks": 2254,
-    "description": "Agent Skills for Google products and technologies",
-    "last_seen": "2026-12-23",
-    "trending_days": 11
-  },
-  {
-    "name": "hacksider/Deep-Live-Cam",
-    "url": "https://github.com/hacksider/deep-live-cam",
-    "language": "Python",
-    "stars": 101358,
-    "forks": 14805,
-    "description": "real time face swap and one-click video deepfake with only a single image",
-    "last_seen": "2026-12-23",
     "trending_days": 11
   },
   {
@@ -1700,6 +1700,16 @@
     "trending_days": 9
   },
   {
+    "name": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "language": "TypeScript",
+    "stars": 210349,
+    "forks": 13655,
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "last_seen": "2026-12-24",
+    "trending_days": 9
+  },
+  {
     "name": "TheAlgorithms/Python",
     "url": "https://github.com/thealgorithms/python",
     "language": "Python",
@@ -1970,16 +1980,6 @@
     "trending_days": 8
   },
   {
-    "name": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca",
-    "language": "TypeScript",
-    "stars": 100798,
-    "forks": 6372,
-    "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
-    "last_seen": "2026-10-21",
-    "trending_days": 8
-  },
-  {
     "name": "TencentCloud/TencentDB-Agent-Memory",
     "url": "https://github.com/tencentcloud/tencentdb-agent-memory",
     "language": "TypeScript",
@@ -2077,6 +2077,26 @@
     "forks": 320,
     "description": "Repository for skills to assist AI coding agents with .NET and C#",
     "last_seen": "2026-07-07",
+    "trending_days": 7
+  },
+  {
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "language": "TypeScript",
+    "stars": 129299,
+    "forks": 16801,
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "last_seen": "2026-12-24",
+    "trending_days": 7
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "language": "Rust",
+    "stars": 14030,
+    "forks": 1046,
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "last_seen": "2026-12-24",
     "trending_days": 7
   },
   {
@@ -2610,16 +2630,6 @@
     "trending_days": 6
   },
   {
-    "name": "earendil-works/pi",
-    "url": "https://github.com/earendil-works/pi",
-    "language": "TypeScript",
-    "stars": 128884,
-    "forks": 16754,
-    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "last_seen": "2026-12-23",
-    "trending_days": 6
-  },
-  {
     "name": "earthtojake/text-to-cad",
     "url": "https://github.com/earthtojake/text-to-cad",
     "language": "Python",
@@ -2640,13 +2650,13 @@
     "trending_days": 6
   },
   {
-    "name": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "language": "Rust",
-    "stars": 13697,
-    "forks": 1029,
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "last_seen": "2026-12-23",
+    "name": "f/prompts.chat",
+    "url": "https://github.com/f/prompts.chat",
+    "language": "MDX",
+    "stars": 180927,
+    "forks": 22917,
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "last_seen": "2026-12-24",
     "trending_days": 6
   },
   {
@@ -3327,16 +3337,6 @@
     "forks": 1883,
     "description": "Open source alternative to Semrush and Ahrefs",
     "last_seen": "2026-08-31",
-    "trending_days": 5
-  },
-  {
-    "name": "f/prompts.chat",
-    "url": "https://github.com/f/prompts.chat",
-    "language": "HTML",
-    "stars": 168787,
-    "forks": 21750,
-    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-    "last_seen": "2026-09-03",
     "trending_days": 5
   },
   {
@@ -5370,6 +5370,16 @@
     "trending_days": 3
   },
   {
+    "name": "BerriAI/litellm",
+    "url": "https://github.com/berriai/litellm",
+    "language": "Python",
+    "stars": 65734,
+    "forks": 14375,
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "last_seen": "2026-12-24",
+    "trending_days": 3
+  },
+  {
     "name": "bitcoin/bitcoin",
     "url": "https://github.com/bitcoin/bitcoin",
     "language": "C++",
@@ -6340,6 +6350,16 @@
     "trending_days": 3
   },
   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "stars": 169616,
+    "forks": 17686,
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "last_seen": "2026-12-24",
+    "trending_days": 3
+  },
+  {
     "name": "nitrojs/nitro",
     "url": "https://github.com/nitrojs/nitro",
     "language": "TypeScript",
@@ -6397,6 +6417,16 @@
     "forks": 660,
     "description": "A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep learning models for downstream deployment frameworks like TensorRT-LLM, TensorRT, vLLM, etc. to optimize inference speed.",
     "last_seen": "2026-09-26",
+    "trending_days": 3
+  },
+  {
+    "name": "NVIDIA/NOCA",
+    "url": "https://github.com/nvidia/noca",
+    "language": "Python",
+    "stars": 12014,
+    "forks": 1002,
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "last_seen": "2026-12-24",
     "trending_days": 3
   },
   {
@@ -6577,6 +6607,16 @@
     "forks": 775,
     "description": "The visual editor for React",
     "last_seen": "2026-01-17",
+    "trending_days": 3
+  },
+  {
+    "name": "pydantic/monty",
+    "url": "https://github.com/pydantic/monty",
+    "language": "Rust",
+    "stars": 9802,
+    "forks": 580,
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "last_seen": "2026-12-24",
     "trending_days": 3
   },
   {
@@ -7537,16 +7577,6 @@
     "forks": 591,
     "description": "PC Software for BambuLab and other 3D printers",
     "last_seen": "2026-01-29",
-    "trending_days": 2
-  },
-  {
-    "name": "BerriAI/litellm",
-    "url": "https://github.com/berriai/litellm",
-    "language": "Python",
-    "stars": 60544,
-    "forks": 12178,
-    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "last_seen": "2026-10-09",
     "trending_days": 2
   },
   {
@@ -8680,6 +8710,16 @@
     "trending_days": 2
   },
   {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "language": "Python",
+    "stars": 9653,
+    "forks": 908,
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "last_seen": "2026-12-24",
+    "trending_days": 2
+  },
+  {
     "name": "karpathy/micrograd",
     "url": "https://github.com/karpathy/micrograd",
     "language": "JupyterNotebook",
@@ -9290,16 +9330,6 @@
     "trending_days": 2
   },
   {
-    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "language": "Python",
-    "stars": 168267,
-    "forks": 17580,
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "last_seen": "2026-12-23",
-    "trending_days": 2
-  },
-  {
     "name": "Niko1221/Strata",
     "url": "https://github.com/niko1221/strata",
     "language": "C++",
@@ -9377,16 +9407,6 @@
     "forks": 49,
     "description": "cuTile is a programming model for writing parallel kernels for NVIDIA GPUs",
     "last_seen": "2025-12-09",
-    "trending_days": 2
-  },
-  {
-    "name": "NVIDIA/NOCA",
-    "url": "https://github.com/nvidia/noca",
-    "language": "Python",
-    "stars": 10716,
-    "forks": 891,
-    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "last_seen": "2026-12-23",
     "trending_days": 2
   },
   {
@@ -9717,16 +9737,6 @@
     "forks": 1076,
     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "last_seen": "2026-12-11",
-    "trending_days": 2
-  },
-  {
-    "name": "pydantic/monty",
-    "url": "https://github.com/pydantic/monty",
-    "language": "Rust",
-    "stars": 4300,
-    "forks": 156,
-    "description": "A minimal, secure Python interpreter written in Rust for use by AI",
-    "last_seen": "2026-02-10",
     "trending_days": 2
   },
   {
@@ -10087,6 +10097,16 @@
     "forks": 538,
     "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
     "last_seen": "2025-10-19",
+    "trending_days": 2
+  },
+  {
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/thysrael/horizon",
+    "language": "Python",
+    "stars": 16770,
+    "forks": 2446,
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "last_seen": "2026-12-24",
     "trending_days": 2
   },
   {
@@ -10827,6 +10847,16 @@
     "forks": 478,
     "description": "None",
     "last_seen": "2026-07-17",
+    "trending_days": 1
+  },
+  {
+    "name": "anthropics/sandbox-runtime",
+    "url": "https://github.com/anthropics/sandbox-runtime",
+    "language": "TypeScript",
+    "stars": 8268,
+    "forks": 747,
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "last_seen": "2026-12-24",
     "trending_days": 1
   },
   {
@@ -11990,6 +12020,16 @@
     "trending_days": 1
   },
   {
+    "name": "google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "language": "JavaScript",
+    "stars": 9208,
+    "forks": 583,
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "last_seen": "2026-12-24",
+    "trending_days": 1
+  },
+  {
     "name": "google/adk-docs",
     "url": "https://github.com/google/adk-docs",
     "language": "HTML",
@@ -12617,16 +12657,6 @@
     "forks": 595,
     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "last_seen": "2026-11-16",
-    "trending_days": 1
-  },
-  {
-    "name": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "language": "Python",
-    "stars": 7397,
-    "forks": 755,
-    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "last_seen": "2026-12-22",
     "trending_days": 1
   },
   {
@@ -14500,16 +14530,6 @@
     "trending_days": 1
   },
   {
-    "name": "Thysrael/Horizon",
-    "url": "https://github.com/thysrael/horizon",
-    "language": "Python",
-    "stars": 12408,
-    "forks": 1814,
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "last_seen": "2026-11-04",
-    "trending_days": 1
-  },
-  {
     "name": "tile-ai/tilelang",
     "url": "https://github.com/tile-ai/tilelang",
     "language": "Python",
@@ -14837,6 +14857,16 @@
     "forks": 353,
     "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
     "last_seen": "2026-09-05",
+    "trending_days": 1
+  },
+  {
+    "name": "x119/OpenIHU",
+    "url": "https://github.com/x119/openihu",
+    "language": "Python",
+    "stars": 204,
+    "forks": 50,
+    "description": "Take control of your Volvo.",
+    "last_seen": "2026-12-24",
     "trending_days": 1
   },
   {
