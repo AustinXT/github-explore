@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：Claude Code 沙箱开源：8.4K star，不用容器把权限弹窗换成边界",
+  "digest": "Anthropic 开源 Claude Code 沙箱：Seatbelt、bubblewrap+seccomp、Job Object 三套 OS 原语套上文件与网络边界，不用容器也不用 microVM。隔离强度最低，但策略最好写、启动最快。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
