@@ -5,48 +5,6 @@
   },
   "entries": [
     {
-      "key": "hf:baidu/ernie-5.5-flash-preview",
-      "canonical_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "event_date": "2026-11-23",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "hf:inclusionai/ling-3.2-air",
-      "canonical_url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-      "event_date": "2026-11-23",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "hf:tencent/omnievie-4b",
-      "canonical_url": "https://huggingface.co/tencent/OmniEVIE-4B",
-      "event_date": "2026-11-24",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "github.com/unslothai/unsloth",
-      "canonical_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta",
-      "event_date": "2026-11-23",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "github.com/hkuds/nanobot",
-      "canonical_url": "https://github.com/HKUDS/nanobot",
-      "event_date": "2026-11-24",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "github.com/aden-hive/hive",
-      "canonical_url": "https://github.com/aden-hive/hive",
-      "event_date": "2026-11-24",
-      "date_seen": "2026-11-24"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/automatic1111_stable-diffusion-webui",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/automatic1111_stable-diffusion-webui",
-      "event_date": "2026-11-24",
-      "date_seen": "2026-11-24"
-    },
-    {
       "key": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
       "canonical_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "event_date": "2026-11-24",
