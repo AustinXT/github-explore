@@ -1,0 +1,6 @@
+{
+  "title": "GitHub推荐：12.8K Star 的 3FS：把 WEKA 开源，也把 RDMA 变成硬门槛",
+  "digest": "DeepSeek 开源自建万卡集群的存储底座 3FS：71 万行 C++/Rust、MIT 许可，用解耦架构 + CRAQ 强一致 + KVCache 一等公民对标六位数年费的 WEKA。代价是 RDMA 是硬门槛，至今零 release。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
