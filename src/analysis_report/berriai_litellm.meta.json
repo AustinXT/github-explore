@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：6.6 万 star 的 LiteLLM：把 OpenAI 格式变成内部契约",
+  "digest": "LiteLLM 把 OpenAI 格式当成系统内部契约而非兼容层：140+ provider 单向翻译进这套契约，Proxy 只做鉴权与记账，再用 27 个特性标记驱动 Python→Rust 渐进迁移——一份罕见的架构纪律样本。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
