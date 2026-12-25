@@ -272,6 +272,10 @@ entries:
   - devtools
   anthropics_prompt-eng-interactive-tutorial:
   - education
+  anthropics_sandbox-runtime:
+  - ai-agent
+  - ai-coding
+  - security
   anthropics_skills:
   - ai-agent
   - ai-coding
@@ -375,6 +379,8 @@ entries:
   - ai-coding
   - devtools
   - protocol-spec
+  berriai_litellm:
+  - llm-framework
   better-auth_better-auth:
   - ai-agent
   - protocol-spec
@@ -723,6 +729,8 @@ entries:
   - ai-coding
   - devtools
   - protocol-spec
+  deepseek-ai_3fs:
+  - model-foundation
   deepseek-ai_deepgemm:
   - model-foundation
   deepseek-ai_deepseek-v3:
@@ -1958,6 +1966,9 @@ entries:
   nextcloud_server:
   - llm-framework
   - protocol-spec
+  nextlevelbuilder_ui-ux-pro-max-skill:
+  - ai-agent
+  - database
   nginx_nginx:
   - ai-agent
   - protocol-spec
