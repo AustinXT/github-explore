@@ -469,3 +469,4 @@
 {"recorded_at": "2026-12-25T16:38:21.988462+00:00", "slug": "berriai_litellm", "title": null, "state": "published", "published_at": "2026-12-25", "reason": "自动生成", "ci_run_id": "51811682674"}
 {"recorded_at": "2026-12-25T22:12:17.630715+00:00", "slug": "deepseek-ai_3fs", "title": null, "state": "published", "published_at": "2026-12-25", "reason": "自动生成", "ci_run_id": "51852469026"}
 {"recorded_at": "2026-12-26T02:19:10.197945+00:00", "slug": "nvidia_noca", "title": null, "state": "published", "published_at": "2026-12-26", "reason": "自动生成", "ci_run_id": "51880382425"}
+{"recorded_at": "2026-12-26T08:16:00.420800+00:00", "slug": "kalil0321_reverse-api-engineer", "title": null, "state": "published", "published_at": "2026-12-26", "reason": "自动生成", "ci_run_id": "51918511008"}
