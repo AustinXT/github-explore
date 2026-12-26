@@ -300,6 +300,16 @@
     "trending_days": 23
   },
   {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "language": "Go",
+    "stars": 61705,
+    "forks": 4781,
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "last_seen": "2026-12-26",
+    "trending_days": 22
+  },
+  {
     "name": "anthropics/claude-plugins-official",
     "url": "https://github.com/anthropics/claude-plugins-official",
     "language": "Python",
@@ -388,16 +398,6 @@
     "description": "Frame profiler",
     "last_seen": "2025-12-04",
     "trending_days": 22
-  },
-  {
-    "name": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "language": "Go",
-    "stars": 61178,
-    "forks": 4734,
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "last_seen": "2026-12-25",
-    "trending_days": 21
   },
   {
     "name": "DietrichGebert/ponytail",
@@ -2210,6 +2210,16 @@
     "trending_days": 7
   },
   {
+    "name": "meta/astryx",
+    "url": "https://github.com/meta/astryx",
+    "language": "TypeScript",
+    "stars": 37716,
+    "forks": 2865,
+    "description": "An open source design system that's fully customizable and agent ready",
+    "last_seen": "2026-12-26",
+    "trending_days": 7
+  },
+  {
     "name": "microsoft/AI-For-Beginners",
     "url": "https://github.com/microsoft/ai-for-beginners",
     "language": "JupyterNotebook",
@@ -2850,16 +2860,6 @@
     "trending_days": 6
   },
   {
-    "name": "meta/astryx",
-    "url": "https://github.com/meta/astryx",
-    "language": "TypeScript",
-    "stars": 26294,
-    "forks": 2037,
-    "description": "An open source design system that's fully customizable and agent ready",
-    "last_seen": "2026-11-12",
-    "trending_days": 6
-  },
-  {
     "name": "microsoft/generative-ai-for-beginners",
     "url": "https://github.com/microsoft/generative-ai-for-beginners",
     "language": "JupyterNotebook",
@@ -2907,6 +2907,16 @@
     "forks": 733,
     "description": "agent multiplexer that lives in your terminal.",
     "last_seen": "2026-07-06",
+    "trending_days": 6
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/mineru",
+    "language": "Python",
+    "stars": 86031,
+    "forks": 7054,
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "last_seen": "2026-12-26",
     "trending_days": 6
   },
   {
@@ -3007,6 +3017,16 @@
     "forks": 3927,
     "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
     "last_seen": "2026-10-13",
+    "trending_days": 6
+  },
+  {
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "language": "TypeScript",
+    "stars": 26563,
+    "forks": 1742,
+    "description": "The Open Standard for Generative UI",
+    "last_seen": "2026-12-26",
     "trending_days": 6
   },
   {
@@ -3560,6 +3580,16 @@
     "trending_days": 5
   },
   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "stars": 172632,
+    "forks": 17926,
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "last_seen": "2026-12-26",
+    "trending_days": 5
+  },
+  {
     "name": "NVIDIA/SkillSpector",
     "url": "https://github.com/nvidia/skillspector",
     "language": "Python",
@@ -3597,16 +3627,6 @@
     "forks": 3984,
     "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
     "last_seen": "2026-03-31",
-    "trending_days": 5
-  },
-  {
-    "name": "opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/mineru",
-    "language": "Python",
-    "stars": 71218,
-    "forks": 5989,
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "last_seen": "2026-06-28",
     "trending_days": 5
   },
   {
@@ -3817,16 +3837,6 @@
     "forks": 734,
     "description": "A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience.",
     "last_seen": "2026-04-09",
-    "trending_days": 5
-  },
-  {
-    "name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "language": "TypeScript",
-    "stars": 25753,
-    "forks": 1694,
-    "description": "The Open Standard for Generative UI",
-    "last_seen": "2026-12-25",
     "trending_days": 5
   },
   {
@@ -4520,6 +4530,16 @@
     "trending_days": 4
   },
   {
+    "name": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "language": "Python",
+    "stars": 12466,
+    "forks": 1149,
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "last_seen": "2026-12-26",
+    "trending_days": 4
+  },
+  {
     "name": "karpathy/nanoGPT",
     "url": "https://github.com/karpathy/nanogpt",
     "language": "Python",
@@ -4747,16 +4767,6 @@
     "forks": 4539,
     "description": "☁️ Nextcloud server, a safe home for all your data",
     "last_seen": "2025-10-03",
-    "trending_days": 4
-  },
-  {
-    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "language": "Python",
-    "stars": 171424,
-    "forks": 17842,
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "last_seen": "2026-12-25",
     "trending_days": 4
   },
   {
@@ -5820,6 +5830,16 @@
     "trending_days": 3
   },
   {
+    "name": "google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "language": "JavaScript",
+    "stars": 10632,
+    "forks": 658,
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "last_seen": "2026-12-26",
+    "trending_days": 3
+  },
+  {
     "name": "google-gemini/gemini-skills",
     "url": "https://github.com/google-gemini/gemini-skills",
     "language": "Python",
@@ -6097,16 +6117,6 @@
     "forks": 104,
     "description": "General purpose 3D and 2D game engine using Go (golang) and Vulkan with built in editor",
     "last_seen": "2025-12-11",
-    "trending_days": 3
-  },
-  {
-    "name": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "language": "Python",
-    "stars": 11165,
-    "forks": 1039,
-    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "last_seen": "2026-12-25",
     "trending_days": 3
   },
   {
@@ -6920,6 +6930,16 @@
     "trending_days": 3
   },
   {
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/thysrael/horizon",
+    "language": "Python",
+    "stars": 19198,
+    "forks": 2677,
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "last_seen": "2026-12-26",
+    "trending_days": 3
+  },
+  {
     "name": "tldraw/tldraw",
     "url": "https://github.com/tldraw/tldraw",
     "language": "TypeScript",
@@ -7210,6 +7230,16 @@
     "trending_days": 3
   },
   {
+    "name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "language": "Python",
+    "stars": 7851,
+    "forks": 755,
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "last_seen": "2026-12-26",
+    "trending_days": 2
+  },
+  {
     "name": "0xNyk/council-of-high-intelligence",
     "url": "https://github.com/0xnyk/council-of-high-intelligence",
     "language": "Shell",
@@ -7427,6 +7457,16 @@
     "forks": 58,
     "description": "None",
     "last_seen": "2026-01-31",
+    "trending_days": 2
+  },
+  {
+    "name": "anthropics/claude-code-action",
+    "url": "https://github.com/anthropics/claude-code-action",
+    "language": "TypeScript",
+    "stars": 10925,
+    "forks": 2414,
+    "description": "None",
+    "last_seen": "2026-12-26",
     "trending_days": 2
   },
   {
@@ -8387,16 +8427,6 @@
     "forks": 946,
     "description": "None",
     "last_seen": "2026-08-10",
-    "trending_days": 2
-  },
-  {
-    "name": "google-gemini/demolab",
-    "url": "https://github.com/google-gemini/demolab",
-    "language": "JavaScript",
-    "stars": 10010,
-    "forks": 629,
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "last_seen": "2026-12-25",
     "trending_days": 2
   },
   {
@@ -10110,16 +10140,6 @@
     "trending_days": 2
   },
   {
-    "name": "Thysrael/Horizon",
-    "url": "https://github.com/thysrael/horizon",
-    "language": "Python",
-    "stars": 16770,
-    "forks": 2446,
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "last_seen": "2026-12-24",
-    "trending_days": 2
-  },
-  {
     "name": "tigerbeetle/tigerbeetle",
     "url": "https://github.com/tigerbeetle/tigerbeetle",
     "language": "Zig",
@@ -10520,16 +10540,6 @@
     "trending_days": 2
   },
   {
-    "name": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "language": "Python",
-    "stars": 7307,
-    "forks": 727,
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "last_seen": "2026-12-25",
-    "trending_days": 1
-  },
-  {
     "name": "0x4m4/hexstrike-ai",
     "url": "https://github.com/0x4m4/hexstrike-ai",
     "language": "Python",
@@ -10847,16 +10857,6 @@
     "forks": 162,
     "description": "Open-source, ad-free Android multimedia recorder with background video recording, screen recording, live streaming, and remote camera control",
     "last_seen": "2026-05-12",
-    "trending_days": 1
-  },
-  {
-    "name": "anthropics/claude-code-action",
-    "url": "https://github.com/anthropics/claude-code-action",
-    "language": "TypeScript",
-    "stars": 9001,
-    "forks": 2158,
-    "description": "None",
-    "last_seen": "2026-09-26",
     "trending_days": 1
   },
   {
@@ -11900,6 +11900,16 @@
     "trending_days": 1
   },
   {
+    "name": "future-agi/future-agi",
+    "url": "https://github.com/future-agi/future-agi",
+    "language": "Python",
+    "stars": 6299,
+    "forks": 795,
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "last_seen": "2026-12-26",
+    "trending_days": 1
+  },
+  {
     "name": "FxEmbed/FxEmbed",
     "url": "https://github.com/fxembed/fxembed",
     "language": "TypeScript",
@@ -12127,6 +12137,16 @@
     "forks": 64,
     "description": "None",
     "last_seen": "2025-10-09",
+    "trending_days": 1
+  },
+  {
+    "name": "google/or-tools",
+    "url": "https://github.com/google/or-tools",
+    "language": "C++",
+    "stars": 15117,
+    "forks": 2662,
+    "description": "Google's Operations Research tools:",
+    "last_seen": "2026-12-26",
     "trending_days": 1
   },
   {
@@ -14150,6 +14170,16 @@
     "trending_days": 1
   },
   {
+    "name": "RxinnotRstar/Rxinns-video-museum",
+    "url": "https://github.com/rxinnotrstar/rxinns-video-museum",
+    "language": "JavaScript",
+    "stars": 6229,
+    "forks": 387,
+    "description": "收录某些奇怪的视频。",
+    "last_seen": "2026-12-26",
+    "trending_days": 1
+  },
+  {
     "name": "ryanmcdermott/clean-code-javascript",
     "url": "https://github.com/ryanmcdermott/clean-code-javascript",
     "language": "JavaScript",
@@ -14237,6 +14267,16 @@
     "forks": 379,
     "description": "IPED Digital Forensic Tool. It is an open source software that can be used to process and analyze digital evidence, often seized at crime scenes by law enforcement or in a corporate investigation by private examiners.",
     "last_seen": "2026-03-10",
+    "trending_days": 1
+  },
+  {
+    "name": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "language": "Python",
+    "stars": 7061,
+    "forks": 1109,
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "last_seen": "2026-12-26",
     "trending_days": 1
   },
   {
