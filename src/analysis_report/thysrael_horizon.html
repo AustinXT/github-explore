@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+/* 表格 */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 14px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px 12px !important;
+    text-align: left !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f5f5f5 !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+td {
+    color: #3e3e3e !important;
+}
+
+/* 图片 */
+img {
+    max-width: 100% !important;
+    display: block !important;
+    margin: 1em auto !important;
+}
+
+/* 链接 */
+a {
+    color: rgb(0, 122, 170) !important;
+    text-decoration: none !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote><p>GitHub: <a href="https://github.com/thysrael/horizon">https://github.com/thysrael/horizon</a></p></blockquote>
+<h2>一句话总结</h2>
+<p>一个<strong>把「编辑判断」从代码里彻底外置成四文件声明式契约</strong>（profile.json / match.md / analysis.md / enrichment.md）的自托管 AI 新闻雷达，用<strong>确定性 Python 包住每一个受限的 LLM 阶段</strong>，而不是把整篇日报的生成权交给一个大 prompt。</p>
+<h2>值得关注的理由</h2>
+<ol><li><strong>它是目前公开可见的、最完整的「LLM 打分 + 声明式编辑契约 + MCP/Agent 化」流水线实现</strong>：10 个月 19,765 star、2,723 fork，而同象限的 zenfeed 只有 1.7K、RSSBrew 只有 301。第三方代码级剖析（learn-llm.com）确认了「契约驱动 + 区块级 provenance + 反自我引用 BM25」三件套是真实工程实现而非宣传话术。</li><li><strong>「区块级工具隔离 + 引用门控」是一个可直接搬走的通用范式</strong>：每个输出块声明自己的工具白名单，Python 机械校验每个引用的 source_id 属于该块，非法引用只做一次确定性修复，最终 Markdown 由代码拼装而非 LLM 自由生成。这一条对任何「多段生成 + 外部检索」的系统都成立。</li><li><strong>作者的安全/系统背景带来了同类项目普遍缺失的硬功夫</strong>：SSRF 防护、bidi 控制符与零宽字符黑名单、Markdown 注入免疫、CJK 无空格分词、RTL 排版隔离——新闻聚合器天然要把不可信内容喂进 LLM prompt 并渲染给读者，这些防护在同类项目中几乎看不到。</li></ol>
+<h2>项目展示</h2>
+<p><img src="https://raw.githubusercontent.com/thysrael/horizon/main/docs/assets/architecture.svg" alt="Horizon 架构图"/><br/>十类信息源经 profile 驱动流水线（含 history_search 与 web_search 工具）输出到 Markdown / Pages / 邮件 / 微信 / Webhook</p>
+<p><img src="https://raw.githubusercontent.com/thysrael/horizon/main/docs/assets/overview_en.png" alt="Ranked Daily Briefing"/><br/>排名式日报首页：每条内容带 0–10 分评分与来源链接</p>
+<p><img src="https://raw.githubusercontent.com/thysrael/horizon/main/docs/assets/one_news_en.png" alt="单条新闻详情"/><br/>单条新闻详情页：背景 / 摘要 / 社区讨论分块呈现，引用可点击溯源</p>
+<p><img src="https://raw.githubusercontent.com/thysrael/horizon/main/docs/assets/terminal_log.png" alt="终端输出"/><br/>终端运行输出：批量任务的实时进度与耗时</p>
+<p><img src="https://raw.githubusercontent.com/thysrael/horizon/main/docs/assets/wechat.jpg" alt="微信投递效果"/><br/>微信投递效果：页眉 / 概览 / 详情三层卡片</p>
+<blockquote><p>在线示例站：<a href="https://thysrael.github.io/Horizon/">https://thysrael.github.io/Horizon/</a>（中英双语，含 feed-zh.xml / feed-en.xml 订阅源）｜官网：<a href="https://www.horizon1123.top">https://www.horizon1123.top</a> ｜文档站：<a href="https://www.horizon1123.top/docs/quick_start">https://www.horizon1123.top/docs/quick_start</a></p></blockquote>
+<h2>项目画像</h2>
+<table>
+<thead><tr><th>维度</th><th>数据</th></tr></thead>
+<tbody>
+<tr><td>GitHub</td><td><a href="https://github.com/thysrael/horizon">https://github.com/thysrael/horizon</a></td></tr>
+<tr><td>Star / Fork</td><td>19,765 / 2,723（fork/star = 13.8%）</td></tr>
+<tr><td>代码行数</td><td>33,178 行（Python 91.1%、SVG 3.7%、JSON 3.1%），242 文件，注释率 11.8%</td></tr>
+<tr><td>许可证</td><td>MIT</td></tr>
+<tr><td>项目年龄</td><td>10.2 个月（2026-02-20 首次提交，2026-12-27 最近推送）</td></tr>
+<tr><td>开发阶段</td><td>密集开发（近 30 天 148 commit，近 90 天 268 commit，占历史 49.8%）</td></tr>
+<tr><td>贡献模式</td><td>独立开发者主导 + 社区 PR 合流（84 位 API 贡献者，主作者占 63.4%）</td></tr>
+<tr><td>热度定位</td><td>大众热门 × 细分赛道领跑者</td></tr>
+<tr><td>质量评级</td><td>代码 优秀 / 文档 优秀 / 测试 充分（84 个测试文件）</td></tr>
+</tbody>
+</table>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p><strong>Sheng Qiang（thysrael）</strong>，个人 User 账号，无公司或组织背书，账号注册于 2020-10（6.2 年），有 57 个公开仓库、334 粉丝。个人博客 thysrael.github.io 上有 207 篇中文技术文章，横跨 TEE 可信执行环境（内存加密、硬件安全）、依赖管理的菱形依赖问题、编程语言语音学——典型的<strong>系统/安全方向研究型工程师 + 中文技术写作者</strong>组合。同时还维护 Emacs 相关项目（markdown-ts-appear、emacs.d、obsidian-quartz），技术栈偏个人效率工具与终端工作流。</p>
+<p>这套背景直接解释了 Horizon 的设计取舍：为什么把「自托管」「MCP」「Agent Skill」「配置体验」做成一等公民，为什么在<strong>渲染层花大力气做注入防护</strong>，为什么对多语言（中/英/日/法/俄/阿）支持得如此彻底。</p>
+<h3>问题判断</h3>
+<p><strong>这是纯 dogfooding 驱动的项目。</strong> 作者自建 thysrael.github.io/Horizon 站点每日发布，把自己的阅读需求当成产品需求：他的博客需要稳定的英文技术资讯输入，而通用 RSS 阅读器只做聚合不做判断，AI 摘要工具则把判断权交给一个不可拆解的通用 prompt。</p>
+<p><strong>时机为什么是现在？</strong> git 历史显示项目从 v1.0.0 到 v2.0.0 只有 10 个月，v2.0.0（2026-12-24）是一次 breaking 级的架构重写——把全局 <code>filtering</code> 段拆成 <code>collection</code>/<code>processing</code>/<code>digest</code>。真正的触发点是 <a href="https://github.com/Thysrael/Horizon/issues/133">issue #133</a>：用户要求把「影响（Impact）」与其它输出块解耦，作者由此意识到<strong>输出块本应是彼此独立、可各自授权工具与预算的单元</strong>，而旧设计把它们塞在一个 prompt 里。这一条 issue 直接催生了 v2.0 的 block-scoped 工具权限与引用门控机制——项目最核心的架构决策是被一条真实用户需求逼出来的，而不是设计出来的。</p>
+<h3>解法哲学</h3>
+<p>三条主张在代码里都能找到对应实现，是本项目最有辨识度的部分：</p>
+<ol><li><strong>先过滤再花钱</strong>（<code>src/processing/selection.py</code>）。阈值筛选、profile 内主题去重、配额平衡全部发生在增强与 web 检索之前。<code>orchestrator.py</code> 的顺序是 collect → analyze → select → enrich → publish，昂贵阶段排在最后。</li><li><strong>区块级工具隔离 + 引用门控</strong>（<code>src/ai/enricher.py</code>）。每个输出块声明自己能调哪些工具；Python 校验每个 <code>source_refs</code> 必须属于该块的允许来源；最终 Markdown 由代码拼装而非 LLM 自由生成。</li><li><strong>反自我引用</strong>（<code>src/processing/history.py</code>）。用纯标准库 Okapi BM25 在历史简报中检索，但刻意排除背景、历史回调、评论与引用列表——只索引标题（双倍加权）+ 首段摘要 + 标签。这条设计是为了让简报之间不互相引用、形成信息回音室。</li></ol>
+<p><strong>明确不做什么</strong>：竞品 auto-news 有源码阅读器 UI，RSSBrew 有完整 Django 界面，TrendRadar 有 10 种推送通道。Horizon 全部不做——<strong>没有阅读 UI，没有推荐反馈闭环</strong>。作者把复杂度全部压进「编辑契约的表达力」这一个维度。</p>
+<p><strong>生态策略</strong>：MIT 协议 + 12 个 MCP 工具 + 可安装的 Agent Skill + 可贡献的 profile，是开放的路线。但<strong>没有商业化动作</strong>——无 SaaS、无托管版、无 open-core 分层，README 里的赞助商位是社区支持而非商业化设计。</p>
+<h3>战略图景</h3>
+<p>Horizon 在作者的项目组合里是<strong>核心产品</strong>（57 个仓库中 star 最高、push 最新，19.7K vs 第二名 77 star，量级差 250 倍）。从 v2.0 的 MCP + Agent Skill + 可贡献 profile 三件事看，它正从「一个自用脚本」向「<strong>可被 Agent 编排的编辑基础设施</strong>」转型——第三方 companion 项目（MastHead 本地 Web 控制台、Hovq Android 客户端）与 issue #69（HTTP API）、#154（X 关键词搜索发现）都是这个方向的产物。</p>
+<p>技术上作者选了一条<strong>重资产但可控</strong>的路：20 个运行时依赖 + 4 组可选 extras（dev / openbb / twitter / litellm）、12 个 AI provider 适配层，换取「什么 provider 都能接、什么源都能加」。代价是维护债（见下文风险节）。</p>
+<blockquote><p>官方文档站没有独立博客，<strong>文档本身即架构说明书</strong>：<code>docs/profiles.md</code> 含完整 profile schema、路由规则、工具语义、内容采样与历史检索语义及已知限制，比多数第三方 wiki 更权威。</p></blockquote>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<ol><li><strong>「编辑契约」四文件目录——把 AI 行为从代码里彻底外置</strong>（新颖度 4/5，实用性 5/5，可迁移性 5/5）<br/><code>profiles/&lt;id&gt;/{profile.json, match.md, analysis.md, enrichment.md}</code>。路由规则、0–10 评分标准、写作指令、输出块结构全部是数据。<code>ProfileRegistry.load()</code>（<code>src/processing/profiles.py:118</code>）用 Pydantic <code>extra="forbid"</code> 校验 JSON，Markdown 直接作为 prompt 文本读入；未知 profile ID、重复块 ID、prompt 路径逃逸（<code>_read_prompt</code> 的 <code>is_relative_to</code> 检查）都在启动时失败。<br/>实际的 <code>tech-news</code> profile.json 片段：
+<pre><code>"blocks": [
+  { "id": "summary",           "type": "section", "tools": [],                    "primary": true },
+  { "id": "background",        "type": "section", "tools": ["history_search", "web_search"] },
+  { "id": "impact",            "type": "section", "tools": ["web_search"],        "optional": true },
+  { "id": "community_discussion","type": "section", "tools": [],                   "optional": true }
+]</code></pre>
+<p>改 Markdown 即可定制，无需改 Python。<strong>Trade-off</strong>：牺牲了组合性（不能用一个 profile 复用另一个 profile 的 rubric），换来极强的可读性与社区贡献门槛低——<code>docs/profiles.md</code> 专门给出了「贡献一个 profile」的检查清单。</p></li><li><strong>区块级工具隔离 + 引用门控</strong>（新颖度 5/5，实用性 4/5，可迁移性 5/5）<br/><code>ProfileBlock</code> 有 <code>id / type / tools / optional / primary</code> 五个字段。<code>ContentEnricher._plan_and_execute_tools</code>（<code>src/ai/enricher.py:270</code>）构造 <code>allowed = {block.id: set(block.tools)}</code>，工具计划校验时若 <code>request.tool not in allowed[request.block_id]</code> 直接抛错。<code>_validate_blocks</code>（<code>src/ai/enricher.py:348</code>）为每个块计算 <code>block_source_ids</code>，<code>unknown_refs = set(block.source_refs) - block_source_ids</code> 非空即判定失败。非法输出时 <code>_complete_model</code>（<code>src/ai/enricher.py:129</code>）把 pydantic 的验证错误原文拼回 user prompt 要求重出，<strong>最多一次</strong>，仍失败就抛异常。<br/><strong>Trade-off</strong>：只修一次意味着复杂的越界输出可能整条 item 失败（被排除出发布），换来的是<strong>永不发布带伪造引用的日报</strong>。</li><li><strong>反自我引用 BM25 + CJK 二元组分词（纯标准库）</strong>（新颖度 4/5，实用性 4/5，可迁移性 4/5）<br/><code>src/processing/history.py</code> 全文 198 行，其中 BM25 实现（<code>_rank</code>，k1=1.5、b=0.75）与分词（<code>_tokenize</code>）只用标准库。汉字/假名/谚文序列生成<strong>重叠二元组</strong>（<code>word[i:i+2]</code>），拉丁词按正则切分并去停用词。<code>_read_entries</code> 用两条启发式排除非正文段落（<code>summary.startswith(("#", "&lt;", "*"))</code> 或匹配 <code>^[a-z_]+ ·</code> 的来源行），索引词项为 <code>Counter(_tokenize(f"{title} {title} {summary} {tags}"))</code>——标题重复两次实现双倍权重。<br/><strong>Trade-off</strong>：纯词法匹配无法处理同义词与中英对应词（英文「inference」与中文「推理」无关联，代码自己也承认「不推断词形、同义词或跨语言等价」），换来零依赖、零嵌入调用、毫秒级本地检索。</li><li><strong>「一次确定性修复」的输出校验循环</strong>（新颖度 3/5，实用性 5/5，可迁移性 5/5）<br/>所有结构化 LLM 输出统一走「解析 → pydantic 校验 → 失败则把验证器错误原文回灌 → 重试一次 → 仍失败抛异常」。<strong>错误信息本身成为修复提示</strong>——这是所有需要结构化输出的 LLM 调用都能抄的模式。</li><li><strong>把 LLM 产物当作不可信输入的渲染层</strong>（新颖度 4/5，实用性 4/5，可迁移性 4/5）<br/><code>_escape_markdown</code>（<code>src/ai/summarizer.py:47</code>）转义 Markdown 特殊符；<code>_CODE_SPAN_UNSAFE</code>（第 36 行）用 <code>str.maketrans</code> 剔除反引号、方括号、<code>&lt;</code>/<code>&gt;</code> 变体、不可见标记与 Cc 控制字符，且<strong>循环清洗直到内容不再变化</strong>（应对双重转义——邮件渲染器会再解码一次）；<code>_INVISIBLE_MARKS</code> 枚举 bidi 控制符与零宽字符，阻断「用不可见字符重排标题伪造链接」的注入；<code>isolate_ltr</code>（<code>src/ai/localization.py:34</code>）为 RTL 段落套 Unicode isolate。</li><li><strong>能力探测式 provider 适配（运行时学习而非静态表）</strong>（新颖度 3/5，实用性 5/5，可迁移性 5/5）<br/>o1/o3/gpt-5 系拒收 <code>max_tokens</code> 要求 <code>max_completion_tokens</code>，部分模型拒收 <code>temperature</code>，MiniMax 需要 <code>response_format</code>——各家参数能力差异巨大。作者的解法不是维护一张静态表，而是<strong>运行时学习</strong>：<code>_supports_temperature</code> 与 <code>_use_max_completion_tokens</code> 两个布尔在首次 400/422 后翻转并重试一次（<code>src/ai/client.py:250</code>）。<code>ChainedAIClient</code>（第 690 行）做有序 fallback，状态码白名单 <code>{401,402,403,429}</code> + <code>&gt;=500</code> 判定可降级；客户端惰性构造（第 646 行），provider 链里第二个没配 key 也不阻塞启动。</li><li><strong>「全局信号量 + 每主机锁」的抓取并发模型</strong>（新颖度 3/5，实用性 5/5，可迁移性 5/5）<br/><code>src/scrapers/rss.py:153</code>——<code>asyncio.Semaphore</code> 全局配额 + <code>{source.url.host: asyncio.Lock()}</code> 每主机互斥。注释明确说明<strong>先等主机锁再占全局槽</strong>，这样排队中的同主机 feed 不会占死全局配额阻塞其它主机。429 时按 <code>Retry-After</code>（delta-seconds 与 HTTP-date 双格式）退避重试。</li></ol>
+<h3>可复用的模式与技巧</h3>
+<ol><li><strong>契约即配置（Contract-as-Config）</strong>：用声明式文件（JSON 结构 + Markdown 语义）描述 AI 系统的全部可变策略，代码只做加载与校验 — 适用场景：可定制 AI 产品、插件化 prompt 系统、社区可贡献的策略包</li><li><strong>区块级权限与引用门控</strong>：每个生成区块独立声明工具白名单，引用 ID 由代码机械校验，非法输出走一次自我修复 — 适用场景：研究型生成、多段落报告、引用型摘要</li><li><strong>一次确定性修复</strong>：结构化输出校验失败时把验证器错误原文回灌给模型重试一次，不做无限重试也不静默降级 — 适用场景：所有 Pydantic/Zod 约束的 LLM 输出</li><li><strong>纯标准库 BM25 + CJK 二元组</strong>：无依赖本地检索，标题双倍权重，刻意排除次要段落 — 适用场景：归档检索、反回音室、零成本历史上下文</li><li><strong>能力探测式多 provider 适配</strong>：首次失败学习参数能力 + 状态码白名单降级链 + 惰性客户端构造 — 适用场景：模型网关、多租户 AI 服务</li><li><strong>降级优先于失败（Degrade, don't fail）</strong>：每个采集源失败隔离成命名诊断（<code>FetchResult.collect</code>），只有全源失败才终止；AI 去重失败返回原列表而非抛错 — 适用场景：长跑批处理、多源聚合</li><li><strong>主机锁 + 全局信号量的抓取并发</strong>：同源串行、跨源并行，先锁后槽避免饥饿 — 适用场景：对源站友好的爬虫、RSS 聚合</li><li><strong>前缀缓存友好的提示词分层</strong>：契约进 system prompt、文章/评论/工具结果构成 user message 前缀、语言后缀置末 — 适用场景：多语言输出、批量变体生成（多语言边际成本远低于线性）</li><li><strong>并查集校验 LLM 返回的分组索引</strong>：索引类型/范围/最小成员数逐条校验，重叠分组求传递闭包 — 适用场景：LLM 做聚类/去重时的结果清洗</li><li><strong><code>${VAR}</code> 双向展开/还原的配置</strong>：加载时递归展开密钥引用（未设置的变量保持原样，让下游报明确错误），保存时按「值未变」还原 — 适用场景：自托管工具、配置文件模板化</li><li><strong>LLM 产物当不可信输入渲染</strong>：Markdown 转义 + 不可见字符黑名单 + Unicode isolate + 循环清洗至稳定 — 适用场景：LLM 输出进邮件/IM/HTML</li></ol>
+<h3>关键设计决策</h3>
+<ol><li><strong>决策：输出块契约作为一等公民，工具权限与引用范围绑定在块上</strong>
+<ul><li>问题：issue #133 暴露了「影响」是跨块语义，但用户要它能被独立授权工具、独立控制引用范围。</li><li>方案：<code>ProfileBlock</code> 五字段 + <code>allowed = {block.id: set(block.tools)}</code> 的机械校验。</li><li>Trade-off：一个块只能用自己声明的工具，即使内容上相关也拿不到别的块的证据；换来工具授权<strong>可审计</strong>——每条外部事实的来源范围被代码限制住。</li><li>可迁移性：高。</li></ul></li><li><strong>决策：跨源去重用「URL 归一化键 + 路由键」复合分组</strong>
+<ul><li>问题：「同一件事的不同报道」需要语义判断，但 AI 返回的分组索引不可信。</li><li>方案：<code>deduplication_url_key</code>（<code>src/processing/deduplication.py:32</code>）剥掉 fragment 与 16 个已知追踪参数（<code>utm_*</code>/<code>_ga</code>/<code>dclid</code>/<code>fbclid</code>/<code>gclid</code>/<code>msclkid</code>/<code>twclid</code> 等），保留其余 query 的顺序；分组键是 <code>(url_key, profile_route_key)</code>——同 URL 但走不同 profile 路由的条目<strong>不合并</strong>。合并时正文按来源加分隔头追加，评论按 <code>(source_type, author, text)</code> 三元组去重。</li><li>Trade-off：多一次 LLM 调用（每 profile 一次），换来 URL 去重抓不到的语义级去重。</li><li>可迁移性：高。</li></ul></li><li><strong>决策：MCP 暴露为「阶段化 run store」而非一次性大工具</strong>
+<ul><li>问题：外部 Agent 需要介入流水线的中间步骤（只抓取、只打分、只生成），且要能断点续跑。</li><li>方案：<code>src/mcp/run_store.py</code> 定义 4 个阶段（raw/scored/filtered/enriched），每次保存 stage 时<strong>级联失效</strong>下游产物（第 82–100 行）。12 个 MCP 工具中 <code>hz_run_pipeline</code> 跑全流程，<code>hz_fetch_items</code>/<code>hz_score_items</code>/<code>hz_filter_items</code>/<code>hz_enrich_items</code>/<code>hz_generate_summary</code> 可单步调用。</li><li>Trade-off：状态落盘为 JSON 文件而非数据库，多用户并发写同一 run 会冲突；换来零基础设施、可 git 追踪、可审计。</li><li>可迁移性：高。</li></ul></li><li><strong>决策：提示词分「系统契约」与「用户内容前缀」两段，为供应商前缀缓存优化</strong>
+<ul><li>方案：<code>_enrich_item</code> 把 profile 契约 + grounding 规则放 system prompt；文章/评论/工具结果构成 user message 的<strong>前缀</strong>，只在末尾追加 <code># Target language</code> 后缀。工具计划<strong>每 item 一次、跨语言共享</strong>（在语言循环之外）。</li><li>Trade-off：依赖供应商的缓存行为（README 明说「cache hits and billing depend on the provider」）。</li><li>可迁移性：高。</li></ul></li><li><strong>决策：不引入 LangChain，手写 12 个 provider 适配层</strong>
+<ul><li>方案：<code>src/ai/client.py</code> 782 行胶水代码，<code>AIClient</code> ABC + <code>_OpenAIChatClient</code> 共享 chat 协议分层。</li><li>Trade-off：依赖树干净 + 完全掌控每家的参数差异 vs. 782 行胶水的维护成本。考虑到这是「多后端 provider 矩阵」被 issue #42/#70 抱怨最多的痛点区，这个取舍目前看是划算的。</li><li>可迁移性：中。</li></ul></li></ol>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead><tr><th>维度</th><th>Horizon</th><th>TrendRadar</th><th>zenfeed</th><th>RSSBrew</th><th>auto-news</th></tr></thead>
+<tbody>
+<tr><td>Star 数</td><td>19.7K</td><td>64.8K</td><td>1.7K</td><td>301</td><td>915</td></tr>
+<tr><td>协议</td><td>MIT</td><td>GPL-3.0</td><td>AGPL-3.0</td><td>AGPL-3.0</td><td>MIT</td></tr>
+<tr><td>编辑意图表达力</td><td>声明式四文件契约 + 区块级工具权限</td><td>词典规则（正则别名/必含词/排除词）</td><td>节点化 prompt 流水线</td><td>嵌套布尔过滤 + 单 prompt</td><td>单 prompt</td></tr>
+<tr><td>引用溯源</td><td>代码级门控，非法引用不发布</td><td>无</td><td>无</td><td>无</td><td>无</td></tr>
+<tr><td>历史检索</td><td>纯标准库 BM25 + 反自我引用</td><td>无</td><td>无（依赖 embedding）</td><td>无</td><td>无</td></tr>
+<tr><td>Agent 接口</td><td>12 个 MCP 工具 + Agent Skill</td><td>31 工具 MCP Server</td><td>Query API</td><td>无</td><td>无</td></tr>
+<tr><td>阅读 UI</td><td>无</td><td>推送为主</td><td>无</td><td>完整 Django UI</td><td>源码阅读器 UI</td></tr>
+<tr><td>推送通道</td><td>5（飞书/钉钉/Slack/Discord/微信+邮件）</td><td>10</td><td>webhook + RSS</td><td>邮件</td><td>Notion</td></tr>
+<tr><td>最近推送</td><td>2026-12-27</td><td>2026-12-18</td><td>停滞 30 天</td><td>2026-08-29</td><td>2026-08</td></tr>
+<tr><td>增量成本</td><td>每条多次 LLM 调用</td><td>词典匹配几乎零成本</td><td>本地免费（SiliconFlow）</td><td>低</td><td>中</td></tr>
+</tbody>
+</table>
+<h3>差异化护城河</h3>
+<p><strong>技术护城河（中等强度）</strong>：契约驱动的编辑流水线 + 区块级 provenance + 反自我引用 BM25 这三件套在公开实现中罕见——第三方代码级剖析确认这三点是真实工程实现。但护城河不是不可逾越的：一个认真的竞品花 3–6 个月可以复刻设计思路。</p>
+<p><strong>生态护城河（弱）</strong>：5 个内置 profile + 可贡献机制刚起步，社区规模远小于 TrendRadar。</p>
+<p><strong>信任护城河（中等）</strong>：19.7K star + HelloGitHub 推荐 + 12 月高频迭代 + 作者个人品牌（207 篇中文技术博客）建立了「这个人做得认真」的口碑。</p>
+<h3>竞争风险</h3>
+<p><strong>最可能替代它的是 TrendRadar</strong>——不是功能更匹配，而是分发能力强 3 倍、推送通道多一倍、词典规则成熟、中文用户基数更大。若 TrendRadar 补上「分块输出契约 + 引用溯源」，Horizon 的差异化会被大幅侵蚀。</p>
+<p><strong>RSSBrew 与 auto-news 威胁不大</strong>：规模、活跃度、方向都错位，且 RSSBrew 已停更约 4 个月。</p>
+<p><strong>真正的对手可能是 LLM 原生 RSS 阅读器</strong>（浏览器端 + 直接调 Claude API）——那会绕开整个「provider 适配 + 契约」层，把 Horizon 挤到自托管重型用户这一小格。</p>
+<p><strong>另一个被低估的风险</strong>：v2.0.0 的 breaking release（全局 <code>filtering</code> 段被拒、顶层 <code>version</code> 键被拒、随附的 <code>daily-summary.yml</code> 被改名为 <code>.disabled</code>）+ <strong>10 个月只有 2 个 tag、1 个 Release</strong>——功能交付与版本发布严重脱钩，自部署用户事实上被迫跑 main 分支。</p>
+<h3>生态定位</h3>
+<p>Horizon 是<strong>技术领域的编辑引擎 / 可编排的日报生成后端</strong>，位于「源聚合器（RSSHub 类）」之上、「阅读器应用」之下。它占据的位置是 TrendRadar（重推送）与 RSSBrew（重 UI）都不占的<strong>为 Agent 准备的内容生产基础设施</strong>——MCP + Agent Skill + 可贡献 profile 让外部 Agent 能把 Horizon 当作一个「懂编辑的子程序」来调用。</p>
+<h2>套利机会分析</h2>
+<ul><li><strong>信息差</strong>：不再是「低关注度高质量」的潜力股——19.7K star + 2026-12-26 登顶 GitHub Trending 日榜已是大众热门（stargazers 时间分布 API 因权限返回 403，star 增长曲线取自第三方 GitHub Trending 归档与 RepoRadar 日报）。但 fork/star = 13.8% 说明<strong>真实部署需求远大于 star 数所暗示的受众规模</strong>，属于「少部分人重度使用」的典型形态；也就是说，代码的实际使用者远多于 star 数的直觉印象。对内容分析而言，值得深挖的是 v2.0 的 Profile 机制而非 README 表面功能。</li><li><strong>技术借鉴</strong>：区块级工具隔离 + 引用门控、纯标准库 BM25 + CJK 二元组、一次确定性修复、能力探测式 provider 适配、主机锁 + 全局信号量并发、<code>${VAR}</code> 双向展开还原——这六条都可以直接搬到自己项目里，与本项目是否「新闻」毫无关系。</li><li><strong>生态位</strong>：填的是「让非工程师定制 AI 行为」这个空白。把输出结构、工具权限、输入预算、评分标准、写作指令打包成一份可 git 追踪的目录，<strong>这个抽象在同类项目里几乎没有第二份实现</strong>。</li><li><strong>趋势判断</strong>：处于增长期且符合趋势——MCP 协议与 Agent Skill 是当前 Agent 生态的显性方向，Horizon 已经占住了「MCP + 日报」的交叉位。但据第三方 Trending 归档实测，12 月下旬出现单日 +2,815 star 的爆发；<strong>这类爆发通常伴随 4–8 周回落</strong>，且 fix:feat ≈ 2:1 的维护债结构说明「热度高但留不住」的风险真实存在。</li></ul>
+<h2>风险与不足</h2>
+<ol><li><strong>维护债重于开发债</strong>：fix 类提交占 53.5%，是 feature（13.0%）的两倍。功能骨架在 2026-02 至 08 已搭完，此后进入「与真实世界搏斗」阶段——Twitter/Reddit/Bluesky 改版、Playwright 反爬对抗、RSS 编码乱码、各家 webhook 返回码差异。12 月的提交标题几乎可以当 bug 清单读。用户规模（19.7K star、2,723 fork、28 个待审 PR）已经把项目推到「必须不断打补丁才能维持可用」的位置——典型的<strong>star 涨得比维护能力快</strong>的高 star 项目困境。</li><li><strong>巴士因子 = 1</strong>：主作者贡献占比 63.4%（333/525），虽是 84 人协作，但外部贡献集中在 PR 层而非代码核心层。</li><li><strong>抓取源是结构性单点</strong>：<a href="https://github.com/Thysrael/Horizon/issues/89">issue #89</a>（18 条评论，最热）与 <a href="https://github.com/Thysrael/Horizon/issues/98">#98</a> 表明 10 类源中任何一家改接口都会打断流水线，只能靠提 issue 等作者修。项目因此只能承诺「日报级批处理」而非实时告警。</li><li><strong>配置即最大摩擦点</strong>：<a href="https://github.com/Thysrael/Horizon/issues/42">issue #42</a>（16 条评论）与 <a href="https://github.com/Thysrael/Horizon/issues/70">#70</a> 集中在 provider/model/api_key_env/base_url 四层组合与环境变量引用上——用户的主要摩擦不在架构而在配置 ergonomics。</li><li><strong>缺端到端成本/延迟基准</strong>（经核实成立）：<code>src/ai/tokens.py</code> 只统计 token 数量，不统计成本或墙钟耗时。而区块与语言隔离会放大调用量（双语言 tech-news 单条目即 7 次增强调用），成本随采集条数线性增长——缺量化数据，用户无法预判账单。</li><li><strong>BM25 的词法天花板</strong>：纯词法匹配无法处理同义词与中英对应词，中文场景下可能零结果；代码自身也承认「不推断词形、同义词或跨语言等价」。</li><li><strong>文档与代码不一致</strong>（经核实成立）：<code>docs/scoring.md</code> 末段称「The only built-in tool is <code>web_search</code>」，但 <code>ToolRegistry</code> 注册了两个工具（<code>web_search</code> + <code>history_search</code>），<code>docs/profiles.md</code> 描述正确。</li><li><strong>工程短板：无 linter/formatter 配置</strong>。<code>pyproject.toml</code> 只有 pytest 与 hatch 构建配置，CI 也不跑 linter，没有 pre-commit hook——这是同价位项目里唯一明显缺失的质量环节。</li><li><strong>没有阅读 UI 与反馈闭环</strong>：这是产品形态层面的短板（第三方实测的核心批评）。它是一条流水线，不是一个阅读器——只能手工调 prompt/profile/阈值。</li><li><strong>README 赞助商内容占比偏高</strong>：6 家 API 中转/云平台的折扣宣称未经验证，与功能文档应分开看待。</li></ol>
+<h2>行动建议</h2>
+<ul><li><strong>如果你要用它</strong>：适合「自托管 + 需要按内容形态定制编辑策略 + 想让 Agent 编排」的工程师与研究员。<strong>不适合</strong>想要开箱即用阅读界面、或不想处理 provider 配置的人。如果你要中文热榜舆情监控，TrendRadar 是更成熟的选择；如果你是 LLM 原生应用的开发者，直接调 API 写个 reader 可能比部署这条重流水线更划算。部署时务必用 <code>uv.lock</code> 固定依赖、优先选 Ollama/硅基流动等本地或低价后端（zenfeed 那种全本地路线在这点上做得更彻底），并预期每条内容 3–7 次 LLM 调用的成本。</li><li><strong>如果你要学它</strong>：按这个顺序读——
+<ol><li><code>src/processing/profiles.py</code> — 契约加载与 schema 校验</li><li><code>src/ai/enricher.py</code> — 引用门控与一次修复循环（<code>_complete_model</code> / <code>_expand_request_source_refs</code> / <code>_validate_blocks</code>）</li><li><code>src/processing/history.py</code> — 零依赖 BM25 + CJK 分词（全文 198 行，最值得抄的一个文件）</li><li><code>src/ai/client.py</code> — 多 provider 能力学习与降级链</li><li><code>src/scrapers/base.py</code> + <code>collector.py</code> — 降级而非失败的采集抽象</li><li><code>src/ai/summarizer.py</code> + <code>localization.py</code> — 渲染层安全与多语言</li><li><code>src/mcp/run_store.py</code> — 阶段化状态与级联失效</li></ol></li><li><strong>如果你要 fork 它</strong>：优先级最高的三件事——（a） 补 linter/formatter + pre-commit hook，把 <code>docs/scoring.md</code> 的工具列表与代码对齐；（b） 加成本与延迟基准（<code>src/ai/tokens.py</code> 已有一半基础），让用户能预判账单；（c） 引入 embedding 检索作为 BM25 的可选回退，解决同义词与中英对应词问题，但<strong>保持 BM25 为默认</strong>以维持零依赖零成本。发布纪律也值得改——10 个月 2 个 tag 对自托管用户不友好。</li></ul>
+<h3>知识入口</h3>
+<table>
+<thead><tr><th>资源</th><th>链接</th></tr></thead>
+<tbody>
+<tr><td>DeepWiki</td><td>未确认（<a href="https://deepwiki.com/thysrael/horizon">https://deepwiki.com/thysrael/horizon</a> 本次访问持续返回 HTTP 429 限流，不排除已收录）</td></tr>
+<tr><td>Zread.ai</td><td>未收录（<a href="https://zread.ai/thysrael/horizon">https://zread.ai/thysrael/horizon</a> 返回 HTTP 403 Forbidden）</td></tr>
+<tr><td>关联论文</td><td>无（该项目本身是 arXiv RSS 的聚合消费方，非研究工作）</td></tr>
+<tr><td>在线 Demo</td><td><a href="https://thysrael.github.io/Horizon/">https://thysrael.github.io/Horizon/</a>（中英双语日报实时示例，含 feed-zh.xml / feed-en.xml）</td></tr>
+<tr><td>官方文档站</td><td><a href="https://www.horizon1123.top/docs/quick_start">https://www.horizon1123.top/docs/quick_start</a> ｜<a href="https://thysrael.github.io/Horizon/configuration">https://thysrael.github.io/Horizon/configuration</a></td></tr>
+<tr><td>外部深度评测</td><td><a href="https://learn-llm.com/p/horizon-profile-driven-ai-news-radar">Inside Thysrael/Horizon（learn-llm 代码级剖析）</a> ｜ <a href="https://andrew.ooo/posts/horizon-review-self-hosted-ai-news-radar">Horizon Review（andrew.ooo 容器实测）</a></td></tr>
+</tbody>
+</table>
+</body>
+</html>

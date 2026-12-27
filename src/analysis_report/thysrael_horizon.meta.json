@@ -1,0 +1,6 @@
+{
+  "title": "1.97 万星的 Horizon：四文件契约驯服 LLM，引用由代码把关",
+  "digest": "Horizon 把编辑判断外置成 profile.json 等四个文件契约，用确定性 Python 校验引用归属——非法引用只修一次，仍失败就丢弃，绝不发布带伪造引用的日报。区块级工具隔离、纯标准库 BM25 反自我引用，可直接搬走。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
