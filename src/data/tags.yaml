@@ -1102,6 +1102,8 @@ entries:
   - education
   google-deepmind_mujoco:
   - uncategorized
+  google-gemini_demolab:
+  - ai-agent
   google-gemini_gemini-cli:
   - ai-agent
   - ai-coding
@@ -2732,6 +2734,10 @@ entries:
   - llm-inference
   - model-foundation
   - devtools
+  - protocol-spec
+  - security
+  thysrael_horizon:
+  - ai-agent
   - protocol-spec
   - security
   tibixdev_winboat:
