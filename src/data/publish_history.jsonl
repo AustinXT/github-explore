@@ -471,3 +471,4 @@
 {"recorded_at": "2026-12-26T02:19:10.197945+00:00", "slug": "nvidia_noca", "title": null, "state": "published", "published_at": "2026-12-26", "reason": "自动生成", "ci_run_id": "51880382425"}
 {"recorded_at": "2026-12-26T08:16:00.420800+00:00", "slug": "kalil0321_reverse-api-engineer", "title": null, "state": "published", "published_at": "2026-12-26", "reason": "自动生成", "ci_run_id": "51918511008"}
 {"recorded_at": "2026-12-27T03:44:51.608276+00:00", "slug": "thysrael_horizon", "title": null, "state": "published", "published_at": "2026-12-27", "reason": "自动生成", "ci_run_id": "52050257540"}
+{"recorded_at": "2026-12-27T11:03:45.000893+00:00", "slug": "google-gemini_demolab", "title": null, "state": "published", "published_at": "2026-12-27", "reason": "自动生成", "ci_run_id": "52097243208"}

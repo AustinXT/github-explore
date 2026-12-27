@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* ====== 微信公众号排版 CSS ====== */
+
+body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3e3e3e;
+    background: #fff;
+}
+
+/* 正文段落 */
+p {
+    font-size: 15px !important;
+    line-height: 2 !important;
+    margin: 0 !important;
+    padding-top: 0.5em !important;
+    padding-bottom: 0.5em !important;
+    padding-right: 1.2em !important;
+    padding-left: 1.2em !important;
+    text-align: justify !important;
+}
+p + p {
+    margin-top: 0 !important;
+}
+
+/* 标题 */
+h1 {
+    font-size: 20px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 16px 0 !important;
+    padding: 0 !important;
+}
+h2 {
+    font-size: 18px !important;
+    color: #e51f42 !important;
+    text-align: center !important;
+    margin: 24px 0 24px 0 !important;
+    padding: 0 !important;
+}
+h3 {
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+    text-align: left !important;
+    margin: 16px 0 16px 0 !important;
+    padding: 0 0 0 1.2em !important;
+}
+h4 {
+    font-size: 15px !important;
+    color: rgb(0, 122, 170) !important;
+    margin: 12px 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+/* 列表 */
+ul,
+ol {
+    padding-left: 2em !important;
+    margin: 1em 0 !important;
+    font-size: 15px !important;
+}
+li {
+    margin: 0.5em 0 !important;
+    line-height: 1.8em !important;
+    font-size: 15px !important;
+    color: #3e3e3e !important;
+}
+ul ul,
+ul ol,
+ol ul,
+ol ol {
+    margin: 0 !important;
+    padding-left: 1.2em !important;
+}
+
+/* 引用 */
+blockquote {
+    border-left: 4px solid #888 !important;
+    padding: 8px 16px !important;
+    margin: 1em 0 !important;
+    color: #666 !important;
+    background: #f9f9f9 !important;
+}
+blockquote > p {
+    margin: 0.5em 0 !important;
+    padding: 0 !important;
+}
+blockquote::before,
+blockquote::after {
+    content: none !important;
+}
+
+/* 代码块 */
+pre {
+    font-size: 14px !important;
+    line-height: 1.4em !important;
+    color: #3e3e3e !important;
+    background: #f8f8f8 !important;
+    padding: 12px 16px !important;
+    border-radius: 4px !important;
+    overflow: auto !important;
+    margin: 1em 0 !important;
+}
+
+/* 脚注 */
+.footnotes {
+    font-size: 11px !important;
+    color: #666 !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 0 0 !important;
+    padding: 4px 0 0 0 !important;
+    border-top: 1px solid #eee !important;
+}
+.footnotes p {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #666 !important;
+}
+
+/* 上标 */
+sup {
+    font-size: 0.75em !important;
+    vertical-align: super !important;
+    color: #e51f42 !important;
+    margin: 0 2px !important;
+}
+
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 1em 0 !important;
+    font-size: 14px !important;
+}
+th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px 12px !important;
+    text-align: left !important;
+    line-height: 1.6 !important;
+}
+th {
+    background: #f5f5f5 !important;
+    font-weight: bold !important;
+    color: #3e3e3e !important;
+}
+td {
+    color: #3e3e3e !important;
+}
+
+/* 图片 */
+img {
+    max-width: 100% !important;
+    display: block !important;
+    margin: 1em auto !important;
+}
+
+/* 链接 */
+a {
+    color: rgb(0, 122, 170) !important;
+    text-decoration: none !important;
+}
+</style>
+</head>
+<body>
+
+<blockquote>
+<p>GitHub: <a href="https://github.com/google-gemini/demolab">https://github.com/google-gemini/demolab</a><br/>社交卡片兜底：https://opengraph.githubassets.com/1/google-gemini/demolab</p>
+</blockquote>
+<h2>一句话总结</h2>
+<p>Google Gemini 团队开源的 Agent Skills 集合，用 4 个「提示词 + 少量确定性脚本」把模型的审美品味和研究方法论，压缩成<strong>可判定、可移植、附带公开盲测数据</strong>的硬约束——它不是软件，是一份把「不可言说的品味」翻译成可执行规则的范本。</p>
+<h2>值得关注的理由</h2>
+<ol>
+<li><strong>它是 2026 年 rare 的「敢公布评测口径」的官方仓库</strong>：README 直接写「40 选题 × 位置互换配对，78/80 胜（97.5%），互换对 38-0-2」「DeepSearchQA 5/5」「纯文本提示下 0 视觉输出（正确弃权）」——包括失败口径和弃权行为都披露。整个 Agent Skills 生态里，能写出这种数字的仓库凤毛麟角，其余大多只有 README 口号。</li>
+<li><strong>真正的技术含量在提示词工程，不在代码</strong>：2,272 行代码里 JSON 占一半（多平台插件清单），JS/Python 只占 1,130 行。真正的主体是 <strong>9,891 词 Markdown</strong>——四个 skill 用可计数的硬上限（≤2 字体家族、≤3 正文字号、3-5 子问题、8-12 次搜索、每节 ≤1 主 CTA）替代一切形容词。</li>
+<li><strong>「代码管文字精度，图像模型管视觉」的路由思想可迁移到任何 AI 出图场景</strong>：图像模型永远不接触文字、数字、箭头和刻度；定量图表一律 HTML/SVG 渲染。附带的 check-contrast 把 WCAG 对比度从单一比值扩展成<strong>五重统计判据</strong>（中位数 + 最差 15% 分位 + 3×2 空间子格 + 底部 30% 的 P20 + 背景亮度标准差），专治「人眼扫视会漏掉的小字号低对比度文本」——这是通用 skill 作者不会写的东西。</li>
+</ol>
+<h2>项目画像</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><a href="https://github.com/google-gemini/demolab">https://github.com/google-gemini/demolab</a></td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>10,984 / 679（watcher 33）</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>2,272（JSON 50.3% / JavaScript 43.5% / Python 6.2%）；<strong>真正的主体是 1,238 行 / 9,891 词 Markdown 提示词</strong></td>
+</tr>
+<tr>
+<td>项目年龄</td>
+<td>2.2 个月（2026-10-20 创建 → 2026-12-24 最后提交）</td>
+</tr>
+<tr>
+<td>开发阶段</td>
+<td>低维护（12 commits、近 30 天 8 个、最后提交在 3 天前；实为「刚起步的高频铺设期」）</td>
+</tr>
+<tr>
+<td>贡献模式</td>
+<td>核心少数 + 社区（3 名作者、4 名贡献者，Top 贡献者占 41.7%，<strong>bus factor 仅 2</strong>）</td>
+</tr>
+<tr>
+<td>热度定位</td>
+<td>大众热门（Agent Skills 赛道新晋爆款，star/代码行比约 4.8K per 1K 行）</td>
+</tr>
+<tr>
+<td>质量评级</td>
+<td>代码[良好] 文档[优秀] 测试[无] CI[无]</td>
+</tr>
+</tbody>
+</table>
+<h2>作者视角：为什么存在这个项目</h2>
+<h3>创始人/作者背景</h3>
+<p>主体是 Google 官方组织账号 google-gemini（创建于 2024-02，18,111 粉丝，52 个公开仓库），但实际拍板的只有两个人，且两人都是重量级 DevRel：</p>
+<ul>
+<li><strong>Philipp Schmid（philschmid）</strong>——Google DeepMind DevEx/DevRel Staff Engineer，此前是 Hugging Face 云与硬件合作的技术负责人（AWS ML Hero 出身，IGEL、deep-learning-pytorch-huggingface 的作者）。他的职业轨迹始终是「模型能力 → 可交付产物」之间的胶水层：不写模型，写「怎么把模型接到真实工作流里」。</li>
+<li><strong>Genevieve H（genevieve-h）</strong>——Google AI Studio / Gemini API DevRel，常驻伦敦，日常工作就是回答「为什么我调出来的 Gemini 前端页这么丑」。</li>
+</ul>
+<p>组织定位写在 README 第一行：<em>"Skills, prompts, and scripts used to build and reproduce Gemini model demos"</em>——<strong>一个做给开发者看的 Gemini 演示实验室</strong>。</p>
+<p>需要注意的免责声明：README 明写 <em>"This is not an officially supported Google product"</em>，且不入选 Google OSS 漏洞奖励计划。<strong>它是官方出品，但不是官方承诺 SLA 的产品</strong>——这个双重身份决定了它的全部定位。</p>
+<h3>问题判断</h3>
+<p>作者看到的是一个<strong>同时存在的三重缺口</strong>：</p>
+<ol>
+<li><strong>提示词工程的「全量注入」困境</strong>。要让模型输出好，必须挂一大段提示词；但挂着就会污染每一个无关任务，不挂就指望用户记得手动粘贴。</li>
+<li><strong>技能生态的「未测试 AI 产物」困境</strong>。2026 年 4 月一项针对 170,226 个 skill 的研究发现 3.1% 存在凭据泄露；绝大多数第三方 skill 是 AI 生成的、未经测试的、只靠 README 口号说服人。</li>
+<li><strong>品味不可迁移</strong>。Gemini 4 的设计偏好住在模型权重里，<strong>不可提取、不可导出</strong>。你想在 Claude Code 或 Cursor 里得到同样的审美，必须有人把这套偏好<strong>显式写出来</strong>。</li>
+</ol>
+<p>更关键的是<strong>时机判断</strong>：2026 年底是 Agent Skills 规范刚落地、厂商集体下场的窗口——Anthropic 定下 SKILL.md + YAML frontmatter + 渐进式披露的契约，Vercel skills.sh、Context7、Codex plugin、Cursor plugin 四五条分发通道同时成型。仓库里 6 份 manifest 文件精确对应这套多宿主分发契约。<strong>这是「规范刚定、抢生态位」的产品动作，不是学术产物。</strong></p>
+<h3>解法哲学</h3>
+<p>Google 没有写「让模型更有品味」，而是写了<strong>四条可执行的工程原则</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>原则</th>
+<th>具体化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>约束优先</strong></td>
+<td>所有形容词替换成可计数的硬上限：≤2 字体家族、≤3 正文字号、每节 ≤1 主 CTA、零 eyebrow、零装饰 chip、零 01/02 前缀、禁 transition: all、禁 &lt;13px 首屏文字、3-5 子问题、8-12 次搜索预算</td>
+</tr>
+<tr>
+<td><strong>职责分离</strong></td>
+<td><strong>代码管文字精度、图像模型管视觉</strong>。表格永远 native Markdown/HTML，绝不 PNG；定量图表永远 HTML/SVG 渲染，绝不交给图像模型；图像模型只负责插画、切面、地图、创意形态，且<strong>永不接触文字、数字、箭头、刻度</strong></td>
+</tr>
+<tr>
+<td><strong>异常可收敛</strong></td>
+<td>每条路径都有明确降级阶梯：deep-research 允许「返回部分已验证结果 + 剩余缺口」而非继续循环；research-visuals 的策略是「fix once → 退回 HTML/SVG → 干脆不做」；nano-banana-parallax 提供 --cover-allow-busy-bg 分级豁免。<strong>任何环节失败都有出路，不允许无限等待</strong></td>
+</tr>
+<tr>
+<td><strong>输出可验证</strong></td>
+<td>deep-research 强制 inline 一手引用 + 2 句摘要 + Unresolved 章节，明确「禁止把搜索摘要当证据」；gemini-frontend-design 有交付前 checklist；nano-banana-parallax 有 Playwright 像素级审计，<strong>失败即 process.exit(1)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>明确不做</strong>（这份「不做什么」清单比 feature 列表更有信息量）：不做框架、不做组件库、不做 CLI、不做模型评测框架、不做运行时抽象层、不做 skill 编排器、不做 API key 管理、不提供版本兼容矩阵。<strong>整个仓库没有一行是「产品代码」——只有提示词和少量确定性脚本。</strong></p>
+<h3>战略意图</h3>
+<p>README 主动把 API 用户分流到姊妹项目 google-gemini/gemini-skills（事实性文档：怎么调对 API），自己专注 <strong>craft</strong>（方法论与品味）。这个分工是刻意的，也解释了两者的评测口径不可比——<strong>一个测「品味」，一个测「API 正确率」</strong>。</p>
+<p>商业化意图：无。没有任何 skill 引导用户「用 Gemini API 写后端」。唯一的利益连接点是图像模型调用（gemini-nano-banana-3），但那本质是「该模型只有 Google 有」，而非刻意导流。</p>
+<p>一个耐人寻味的信号：<strong>Google 官方的 aistudio.google.com/docs/coding-agents 文档完全没有提到 demolab，只提 gemini-skills</strong>。这意味着 demolab 目前是<strong>尚未被官方文档化的实验性资产</strong>，随时可能被收编，也随时可能被弃置。</p>
+<h2>核心价值提炼</h2>
+<h3>创新之处</h3>
+<ol>
+<li><strong>可判定的反模式目录（Judgeable Anti-Pattern Catalog）</strong> — 新颖度 3/5 · 实用性 5/5 · 可迁移性 5/5<br/>gemini-frontend-design 的 245 行不是「skill」，而是一份<strong>带禁令清单的验收检查表</strong>：零 eyebrow/kicker、零装饰 chip/badge（胶囊形和方框形都禁）、零 01/02 编号前缀、零假 "LIVE" 点、每节最多 1 个主 CTA、零嵌套卡片、文案禁 em-dash、font-variant-numeric: tabular-nums 替代第三等宽字体。<strong>不是「要现代」，是「这 14 条一条都不能破」</strong>——这套清单可以直接当作 code review checklist 用，与 skill 格式无关。</li>
+<li><strong>「描述即路由协议」：description 内嵌反向触发条件</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5<br/>第三方复现（<a href="https://news.sulat.com/2026/11/28/gemini-deep-research-skill">Sulat, 2026-11-28</a>）实测：未点名时 10 次研究任务只加载 3 次、5 次简单查询 <strong>0 次</strong>；显式点名后 5/5 模型 10/10 全部加载。<strong>description 是唯一常驻字段，写不好等于没写。</strong> demolab 的应对是把「什么时候<strong>不要</strong>用我」写进 description：deep-research 写「Do not use for simple factual lookups」，research-visuals 写「skip visuals on text-only asks or when prose suffices」（gemini-frontend-design 和 nano-banana-parallax 未写反向条件，属部分应用）。</li>
+<li><strong>像素级 WCAG 审计的五重判据</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 4/5<br/>layer_pipeline.mjs 的 check-contrast 把 WCAG 的「单一对比度比」扩展成五个统计量的联合判据：① 中位比达标（正文 4.5:1 / 大字 3.0:1）；② <strong>worst-15% 分位 ≥ 阈值 × 0.85</strong>（容忍长文本中个别像素）；③ <strong>3×2 空间子格各自的中位数</strong>（捕捉「平均值不差但局部压线」）；④ <strong>底部 30% 区域的 P20</strong>（专治「最后一行文字撞上树线」）；⑤ <strong>背景亮度标准差 bg_std &gt; 0.2 即判定「文字横跨杂乱边缘」</strong>。另含半透明前景的<strong>中位背景重建</strong>，用来算出 alpha 混合后的真实字色。</li>
+<li><strong>「代码管文字精度，图像模型管视觉」的信息类型路由表</strong> — 新颖度 3/5 · 实用性 5/5 · 可迁移性 5/5<br/>research-visuals 按<strong>信息类型</strong>（表格 / 定量 / 布局 / 切面 / 地图 / 创意）而非视觉形式分六路路由。图像模型生成的「布局草稿」<strong>只作参考、不入稿</strong>，最终必须用 HTML/SVG 重建；透明切图配 HTML 引线标注，且明确「Never label over an opaque raster image」。</li>
+<li><strong>RGBA 前景的「锚定边缘」契约 + 积分图去噪</strong> — 新颖度 4/5 · 实用性 4/5 · 可迁移性 4/5<br/>inspect-alpha 把「前景切图必须锚定在画布外缘，否则视差时露缝」变成可执行断言：统计 4 条边的 4px 高 alpha 占比，&gt;6% 视为锚定，否则输出 floating island! 警告。clean-rgba 用 <strong>O(N) 积分图</strong>统计每像素的半透明邻居数，邻居数 &lt; 80 的孤立像素 alpha 归零（去碎片），全透明像素的 RGB 写成 --bleed 保护色防色度渗染。</li>
+<li><strong>确定性 QA 钩子：把 AI 生成的页面变成可自动化测试的产物</strong> — 新颖度 4/5 · 实用性 5/5 · 可迁移性 5/5<br/>生成的站点被要求暴露一组 URL 参数驱动的确定性状态入口：?p=0.42 精确设定滚动进度、?screenshot=1 关闭滚动平滑并隐藏 loader、在 document.fonts.ready + 2 个 rAF 后设置 document.body.id="screenshot-ready"、?reducedMotion=1 模拟减弱动效；页面还可主动填充 window.__QA_TEXT_BOXES__ 告诉 QA「哪些文本框该被审计」。</li>
+<li><strong>「固定预算 + 显式缺口披露」的研究收敛协议</strong> — 新颖度 3/5 · 实用性 5/5 · 可迁移性 5/5<br/>deep-research 只有 21 行，却把多代理研究的收敛写成了完整协议：窄题 ≤2 子代理、宽题 3-5 个不重叠子问题（<strong>慢模型/高思考模型降到 2-3 个</strong>）→ 每代理 8-12 步工具预算（<strong>工具缺失时直接自己跑</strong>）→ <strong>预算耗尽返回「部分已验证结果 + 剩余缺口」而非继续循环</strong> → <strong>大部分完成后单个轨道卡死就 cancel</strong>（straggler 剪枝）→ 仅高风险/数据密集报告才追加验证代理 → 输出必带 Unresolved 章节。</li>
+<li><strong>纯标准库 API 客户端作为 skill 的分发契约</strong> — 新颖度 3/5 · 实用性 4/5 · 可迁移性 5/5<br/>nb3.py 161 行、<strong>零第三方依赖</strong>，只用 urllib 直连 Gemini API，自己实现 HTTP 429/500/502/503/504 的指数退避重试（3 次，2**(attempt+1) 秒）、Api-Revision header、比例白名单校验、mask 双图协议。配合 references/nano-banana-3.md 给出<strong>四级降级阶梯</strong>（内置工具 → nb3.py → gemini-api CLI → curl）和全部 gotcha。</li>
+</ol>
+<h3>可复用的模式与技巧</h3>
+<ol>
+<li><strong>约束优先（Constraint-over-Description）</strong>：把模糊形容词换成可计数上限 — 适用场景：所有 prompt 设计、code review checklist</li>
+<li><strong>描述即路由协议（Description as Routing Contract）</strong>：元数据同时声明正向用途与反向排除条件 — 适用场景：skill 元数据、MCP 工具描述、工具选择分类器</li>
+<li><strong>渐进式披露三层（Contract / Instruction / Execution）</strong>：frontmatter 常驻 → SKILL.md 激活加载 → references/scripts 按需读 — 适用场景：上下文预算管理、大型 agent 知识库</li>
+<li><strong>降级阶梯（Graceful Degradation Ladder）</strong>：每条路径都有 fallback，最终兜底到纯代码渲染 — 适用场景：跨环境工具、需要 API key 的能力</li>
+<li><strong>预算化收敛（Budgeted Convergence）</strong>：硬预算 + 预算耗尽时的「部分交付 + 缺口声明」出口 — 适用场景：多代理编排、成本控制</li>
+<li><strong>缺口披露（Explicit Gap Disclosure）</strong>：报告必须有 Unresolved 章节，禁止把搜索摘要当证据 — 适用场景：研究、尽调、审计类输出</li>
+<li><strong>可判定反模式目录</strong>：用「零 X / 至少一个 Y」的禁令清单替代「要有 X 感」 — 适用场景：设计规范、内容规范、lint 规则</li>
+<li><strong>图像后处理即工程</strong>：把模型输出的噪点、光晕、碎片当成算法问题 — 适用场景：生成式图像管线、透明素材生产</li>
+<li><strong>像素级验收闭环</strong>：DOM 抽 bbox → 渲染截图 → 像素统计 → 多重判据 → exit(1) 进 CI — 适用场景：AI 生成 UI 验收、视觉回归、无障碍检查</li>
+<li><strong>确定性 QA 钩子</strong>：用查询参数把连续状态离散化，使截图可复现 — 适用场景：视觉回归、并行测试、CI 截图门禁</li>
+<li><strong>多宿主单内容源</strong>：一份 skills/，多份宿主 manifest 用 "skills": "./skills" 指向目录 — 适用场景：插件多平台分发</li>
+<li><strong>版本号即内容计数器</strong>：1.0.0 → 每加一个 skill minor +1，patch 从未动 — 适用场景：内容型仓库</li>
+</ol>
+<h3>关键设计决策</h3>
+<p><strong>决策 1：用 description 承载路由语义，而不是靠名字和标题</strong><br/>- 问题：skill 的触发率是价值的先决条件，而实测触发率极低<br/>- 方案：frontmatter description 同时写「做什么」和「什么时候不要用」，把召回率当第一性指标<br/>- Trade-off：牺牲描述简洁性（明显更长），换路由判定的确定性<br/>- 可迁移性：<strong>高</strong> — 任何 skill / 工具 / 子命令集合都适用</p>
+<p><strong>决策 2：21 行的 deep-research——用硬预算压缩一切冗余</strong><br/>- 问题：长提示词既贵又稀释注意力；模型的行为不确定性不能靠「请认真一点」掩盖<br/>- 方案：5 步 workflow，每步都带可执行上限与降级分支（见创新点 7）<br/>- Trade-off：<strong>牺牲研究广度</strong>（固定子问题数与搜索预算），明确允许带缺口交付；对「穷尽性调研」需求不合适，换来尾延迟可控、输出可预测、可审计<br/>- 可迁移性：<strong>高</strong> — 「预算 + 降级 + 缺口披露」三件套可直接搬到任何多代理编排场景</p>
+<p><strong>决策 3：gemini-frontend-design 的 245 行常驻是值得的</strong><br/>- 问题：模型的审美缺陷是系统性、可枚举的（「Models often reach automatically for warm beige or cream paired with rust/terracotta」）<br/>- 方案：5 章结构——视觉方向定向 → 开屏格式匹配（<strong>用页面类型白名单决定要不要 hero</strong>：news/blog/dashboard/docs/tool/resume 直接进内容，brand/product/storefront/event/portfolio 才用 hero）+ 4 种 hero 空间范式 → 图像与动效（140ms-240ms + cubic-bezier(0.22, 1, 0.36, 1) + 禁 ease-in）→ 反模式清单 → 交付前 checklist 与跨视口截图自检<br/>- Trade-off：245 行常驻是昂贵内容；但它只在被激活时加载，<strong>长度的代价被「按需加载」抵消</strong>——这正是 README 主打的 context economics<br/>- 可迁移性：<strong>高</strong> — 与 skill 格式无关，是纯文本规范</p>
+<p><strong>决策 4：research-visuals 的减法路由</strong><br/>- 问题：图像模型是<strong>低保真文字渲染器</strong>（拼写、单位、箭头方向、刻度会错）。让模型画定量图表 = 制造事实错误<br/>- 方案：六路信息类型路由，图像模型永不接触文字与几何；HTML 路径用google-chrome --headless=new --force-device-scale-factor=2 --window-size=960,640 --screenshot 做 2x 渲染，且<strong>这就是「没有图像工具或 API key 时的 fallback」</strong><br/>- Trade-off：牺牲「一键出图」的便利，需要写 HTML/SVG；换来每个数字都正确<br/>- 可迁移性：<strong>高</strong></p>
+<p><strong>决策 5：qa_capture.mjs 用 Playwright + DOM 抽取 + 像素审计做闭环</strong><br/>- 问题：对比度必须基于<strong>渲染后的真实像素</strong>，不是 CSS 里写的 color 值<br/>- 方案：三视口（1440×900 / 1366×768 / 390×844，<strong>只在两个桌面视口做对比度审计</strong>）→ 走 ?screenshot=1&amp;p=&lt;0..1&gt; 确定性滚动 → 等 #screenshot-ready + document.fonts.ready + 2 rAF → <strong>用 1×1 canvas 把任意 CSS 颜色（含 oklch() / lab() / color(display-p3 ...)）解析成 rgba</strong>（两次哨兵色绕过 canvas 对未知颜色语法的静默 fallback）→ 从 DOM 抽可见文本 bbox + computed color + fontSize + fontWeight → <strong>继承链上累积 opacity</strong> → 跳过 dialog:not([open]) 与 opacity &lt; 0.25 的元素 → 主动检测 broken visible image → 转场边界在 start-0.001 / start / 25% / 50% / 95% 采样以抓「边界前闪现」→ page.on('pageerror') 收集运行时错误 → 产出 qa_report.json，失败 exit(1)<br/>- Trade-off：强依赖 Playwright（需npx playwright install chromium）；换来「提示词写了要求」升级为「渲染结果被机器证明满足要求」<br/>- 可迁移性：<strong>中-高</strong></p>
+<p><strong>决策 6：6 份 manifest 手写同步版本号</strong><br/>- 问题：多宿主分发要求每个宿主各有清单<br/>- 方案：plugin.json / .claude-plugin/{plugin,marketplace}.json / .codex-plugin/plugin.json / .cursor-plugin/plugin.json / .agents/plugins/marketplace.json 各写一份 version: "1.3.0"<br/>- Trade-off：<strong>手工同步 = 必然漂移风险（无 CI 校验）</strong>，换来零构建步骤。.cursor-plugin/.codex-plugin 用 "skills": "./skills" 指向目录而非枚举，是正确的「新增 skill 自动生效」设计；但 keywords 数组是枚举式的，新 skill 需手动补 keyword——<strong>半自动</strong><br/>- 可迁移性：<strong>高</strong></p>
+<h2>竞品格局与定位</h2>
+<h3>竞品对比矩阵</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>demolab</th>
+<th>gemini-skills（同厂）</th>
+<th>anthropics/skills</th>
+<th>openai/plugins</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Star</td>
+<td>10,984</td>
+<td>~8,126</td>
+<td>~212,000</td>
+<td>~12,000</td>
+</tr>
+<tr>
+<td>核心内容</td>
+<td><strong>方法论与品味</strong>（研究、视觉、审美）</td>
+<td><strong>事实性文档</strong>（API 怎么调对）</td>
+<td>通用生产力工具箱（docx/pdf/pptx/xlsx）</td>
+<td>Codex 插件目录，文档/用法导向</td>
+</tr>
+<tr>
+<td>与规范的关系</td>
+<td><strong>采纳者</strong></td>
+<td>采纳者</td>
+<td><strong>制定者</strong>（SKILL.md + frontmatter + 渐进式披露）</td>
+<td>采纳者</td>
+</tr>
+<tr>
+<td>一手评测数据</td>
+<td><strong>有</strong>（78/80、38-0-2、5/5、&gt;90%、67%/75%）</td>
+<td>无（宣称 87%/96% API 正确率，指标不可比）</td>
+<td>无（212K star 但无需自证）</td>
+<td>无</td>
+</tr>
+<tr>
+<td>内容体量</td>
+<td>4 个垂直 skill，9,891 词</td>
+<td>4 个 API 面 skill</td>
+<td>数十个通用 skill + skill-creator / mcp-builder / webapp-testing</td>
+<td>数十个，含 trust tier 分层</td>
+</tr>
+<tr>
+<td>模型绑定</td>
+<td><strong>强</strong>（Gemini 4 / Nano Banana 3）</td>
+<td>强（Gemini API）</td>
+<td>弱（模型中立）</td>
+<td>中（Codex）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>补充：真正空的赛道是「<strong>有支付 rails 的 marketplace 层级</strong>」——Anthropic、OpenAI、Google、Vercel 全都不给创作者付费；真正的竞品因此是「另一个官方 skills 仓库」而非「另一个 skill 市场」。</p>
+</blockquote>
+<h3>差异化护城河</h3>
+<ol>
+<li><strong>一手、可复现的盲测数据（最强）</strong>——整个 skill 生态里最稀缺的东西。绝大多数仓库只有 README 口号，demolab 敢写「78/80 对比 38-0-2」「5/5」「0 视觉输出（正确弃权）」，<strong>包括失败口径和弃权行为都披露</strong>。</li>
+<li><strong>领域工艺的细度</strong>——RGBA 积分图去噪、WCAG 五重判据、边缘锚定检测、2x 无头浏览器渲染。这些通用 skill 作者不会写，也不值得写。</li>
+<li><strong>Google 官方出品的信任背书 + 5 宿主分发覆盖</strong>（Claude Code / Codex / Cursor / Antigravity / Context7）。</li>
+</ol>
+<h3>竞争风险</h3>
+<ol>
+<li><strong>生命周期风险最高</strong>——skill 是模型行为的快照，模型进步即 skill 贬值。维护者 Philipp Schmid 自己的原则是「模型进步后就退役 skill」，并主张 <strong>"don't ship a skill without evals"</strong>。这意味着 repo 里最值钱的内容<strong>可能恰恰是最短命的</strong>：deep-research 与 gemini-frontend-design 编码的是 Gemini 4 当期的具体怪癖（米色/赤陶配色偏好、霓虹紫倾向）。</li>
+<li><strong>模型绑定</strong>——gemini-frontend-design 是针对 Gemini 4 的定向矫正，在 Claude Code / Cursor 里效果打折，「跨运行时」叙事因此打了折扣。</li>
+<li><strong>触发率风险</strong>——第三方复现已证实 skill「很少自动触发」，而 demolab 除了 description 里的反向条件外没有任何机制解决它。</li>
+<li><strong>零散落、零评测基础设施</strong>——没有 eval 目录、没有 CI、没有 versioned eval 集，README 的数字全部是手工维护的叙述，<strong>无法复跑</strong>。且已被指出「75% 胜率无公开测试方法」（<a href="https://news.sulat.com/2026/11/25/gemini-frontend-design-skill">Sulat, 2026-11-25</a>）。</li>
+<li><strong>生态污染</strong>——ClawHub / skills.sh 上大量 AI 生成的未测试复刻（含 3.1% 凭据泄露风险）会稀释「官方 skill」的信号价值。</li>
+<li><strong>官方文档不承认它</strong>——coding-agents 文档只提 gemini-skills，意味着它随时可能被收编或弃置。</li>
+</ol>
+<h3>生态定位</h3>
+<p><strong>「厂商赞助的 craft 样板间」</strong>。它不是基础设施（不是规范、不是注册表、不是 marketplace），不是产品（没有 API、没有 SDK、没有运行时），而是<strong>「给你看专业工艺应该长什么样」的参考实现</strong>——用 4 个 skill 展示「约束优先 / 职责分离 / 异常可收敛 / 输出可验证」四种方法论，附带公开的效果数据。</p>
+<p>它的真正读者有两个：<strong>用 skill 的开发者</strong>（拿现成约束）和<strong>写 skill 的作者</strong>（拿范本）。其价值不完全在代码里，而在「<strong>把不可言说的品味写成可判定的规则</strong>」这个动作本身。</p>
+<h2>套利机会分析</h2>
+<ul>
+<li><strong>信息差</strong>：star 层面的套利空间<strong>基本消失</strong>——10.9K star / 2.2 个月，涨幅已发生且大部分被消化；且这是一次由官方账号 + 高影响力 DevRel 博主导流驱动的单次事件流量，不是自然口碑复利。<strong>但存在一个反向判断</strong>：deep-research 的方法论被大量中文技术博客独立拆解、翻译、再创作（如<a href="https://paooo.com/ai-tool/46165">这篇 97.5% 胜率的深度拆解</a>），说明<strong>「方法论复用价值」远大于「repo 本身的 star 价值」</strong>——想抄作业的人不会从 10.9K star 里退却。</li>
+<li><strong>技术借鉴</strong>：最值得抄的三样东西——① gemini-frontend-design 的反模式清单（可直接当团队前端评审 checklist）；② check-contrast 的五重判据（尤其「底部 30% 的 P20」和「bg_std」两条，通用 skill 作者写不出来）；③ description 内嵌反向触发条件（meta 层面的元数据设计法）。</li>
+<li><strong>生态位</strong>：填补的是「<strong>厂商模型品味的可移植封装</strong>」这块目前无人认真做的地——gemini-skills 管事实、anthropics/skills 管通用生产力，中间这块「让 Agent 有品味」是空的。</li>
+<li><strong>趋势判断</strong>：<strong>Agent Skills 规范刚刚落地、多宿主分发通道同时成型、模型能力逼近「不写提示词也能用」的分水岭</strong>——符合趋势。但 demolab 自身的护城河建立在「Gemini 4 的具体行为特征」上，<strong>后发优势有限</strong>：Gemini 5 发布时这些 skill 大概率要重写。它是「规范刚定」窗口的受益者，不是「模型换代」窗口的赢家。</li>
+</ul>
+<h2>风险与不足</h2>
+<ol>
+<li><strong>它不是软件，是提示词</strong>——没有搜索后端、没有爬虫、没有证据库、没有引用校验器。所有预算与取消指令都是<strong>建议性（advisory）</strong>的，模型未必遵守。所有性能数字衡量的是「评委更喜欢这个文本」，<strong>不是「事实更准确」</strong>。第三方复现明确指出：skill <strong>未提升简单事实准确率</strong>，反而出现遗漏（DeepSeek 的图表漏掉了 Carbon 后续涨价）。</li>
+<li><strong>并行 ≠ 独立</strong>——多条研究轨经常引用同一篇上游新闻稿，reviewer 反复指出这一点。<strong>这是 skill 方法论的结构性盲区</strong>：而 Gemini 官方托管的 Deep Research Agent（66.09% F1 on DeepSearchQA）走的正是相反路线——受控、串行、可验证。</li>
+<li><strong>零测试、零 CI</strong>——.github/ 下只有 CODEOWNERS（@philschmid @osanseviero @fofr @markmcd），<strong>没有 workflows 目录</strong>。check-contrast 的 WCAG 亮度 LUT、积分图去噪、alpha 混合重建都是纯函数、本可零成本测试，但 0 个 test/spec 文件。无 lint 配置、无 CHANGELOG、无 git tag（版本号只写在 manifest 里）、无 examples 目录（4 个 skill 均无 demo/复现入口）。</li>
+<li><strong>11 处版本号手工同步无校验</strong>——6 份 manifest 的 7 处 version 字段 + 4 个 skill 的 metadata.version，且语义不一致（manifest 版本是 skill 数量计数器，skill 版本恒为 "1.0.0" 从未随内容更新）。</li>
+<li><strong>README 未区分 skill 的依赖档位</strong>（正是开放 issue <a href="https://github.com/google-gemini/demolab/issues/14">#14</a> 指出的）：deep-research 零依赖；research-visuals 需 Python 3 + GEMINI_API_KEY；nano-banana-parallax 需 Node ≥ 22 + npm install + playwright install chromium + GEMINI_API_KEY + API 配额。<strong>「skill」这个统一抽象掩盖了从「零依赖提示词」到「需要 API key + 原生运行时 + 密钥」的全谱系依赖</strong>，而 Agent Skills 规范本身目前不表达依赖信息。</li>
+<li><strong>issue 维护力度与影响力严重不匹配</strong>——对 11K star 的仓库只有 3 个开放 issue，其中命名冲突的 <a href="https://github.com/google-gemini/demolab/issues/4">#4</a> 至今只有一条回复「OK」，无 label、无 milestone、无关联 PR。<strong>README 里的评测数据是精心维护的，issue 区是被冷落的。</strong></li>
+<li><strong>bus factor = 2</strong>，无 roadmap、无维护承诺文档、无 SECURITY.md（尽管声明「not eligible for Google OSS VRP」）。</li>
+<li><strong>有独立复核的反向证据</strong>——盲测基线只测了「纯 Mermaid 输出」，因此 78/80 证明的是「<strong>HTML/SVG + 无头浏览器 2x 渲染 + 透明图层</strong>的组合管线优于纯 Mermaid」，<strong>而非 Mermaid 普遍不行</strong>；且「100% 准确率」只对应 5 个样本，小样本满分不可外推。取消卡死任务能降低尾延迟，但也可能遗漏关键分支。</li>
+</ol>
+<h2>行动建议</h2>
+<ul>
+<li><strong>如果你要用它</strong>：<strong>只在你的主模型是 Gemini 4 时用 gemini-frontend-design</strong>（它的规范是针对 Gemini 4 的行为特征定向矫正出来的，在别的模型上会打折甚至负迁移——Genevieve H 公开表示「Gemini 4 不加流行第三方设计 skill 时反而比加了更好」）。<strong>deep-research 和 research-visuals 的方法论可以跨模型用</strong>，因为预算控制、一手信源优先、异常收敛、代码/图像职责分工这四条原则不依赖特定模型——但要接受「它改善的是结构化与引用，不是准确率」。<strong>务必在 description 里显式点名</strong>（「Use the deep-research skill」），否则大概率不会自动触发。</li>
+<li><strong>如果你要学它</strong>：重点看四个文件——① skills/gemini-frontend-design/SKILL.md（245 行反模式清单，可直接抄成团队规范）；② skills/nano-banana-parallax/scripts/layer_pipeline.mjs 的 check-contrast 与 clean-rgba（五重 WCAG 判据 + O(N) 积分图去噪，<strong>最硬的技术内容在这里</strong>）；③ skills/nano-banana-parallax/scripts/qa_capture.mjs（确定性 QA 钩子 + canvas 解析任意 CSS 颜色 + opacity 继承累积）；④ skills/research-visuals/scripts/nb3.py（零依赖 API 客户端 + 四级降级阶梯）。<strong>不要学它的 CI/测试缺失</strong>——check-contrast 的数学判据完全可测却零断言，是这个项目最可惜的地方。</li>
+<li><strong>如果你要 fork 它</strong>：<strong>先补三样东西</strong>——① 抽出 check-contrast / clean-rgba / nb3.py 的 payload 构造做单元测试（都是纯函数，成本极低，收益极高）；② 加一个 CI workflow 做三件事：校验 11 处版本号一致、校验 skill frontmatter schema（description 非空 + 含排除条件 + 长度上限）、校验 references/ 相对链接有效性；③ 把 README 的评测数字外置成 versioned eval 集 + 可复跑脚本，<strong>否则「78/80」会随时间变成无法验证的传说</strong>。更彻底的方案是把它改造成一个「skill 质量门禁」工具链，而不只是 skill 集合。</li>
+</ul>
+<h3>知识入口</h3>
+<table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepWiki</td>
+<td><a href="https://deepwiki.com/google-gemini/demolab">deepwiki.com/google-gemini/demolab</a>（访问返回 429，未确认收录）</td>
+</tr>
+<tr>
+<td>Zread.ai</td>
+<td><a href="https://zread.ai/google-gemini/demolab">zread.ai/google-gemini/demolab</a>（已收录，含贡献者传记页）</td>
+</tr>
+<tr>
+<td>关联论文</td>
+<td><a href="https://arxiv.org/abs/2601.20975">DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents</a>（Google DeepMind / Google Search / Kaggle，2026-01-28）——research-visuals README 直接引用其 5/5 子集成绩；该论文诊断的三种失败模式（定量估算误差、工具调用限制、<strong>停止条件判断失败</strong>）恰好一一对应 deep-research 的三个设计点</td>
+</tr>
+<tr>
+<td>在线 Demo</td>
+<td>无官方 playground。第三方免安装试用：Skillselion（claude mcp add --transport http skillselion https://mcp.skillselion.com/mcp）、<a href="https://skillsplayground.com">skillsplayground.com</a>、<a href="https://skills.sh/google-gemini/demolab/deep-research">skills.sh 页面</a>、npx skills use "https://github.com/google-gemini/demolab" --skill "deep-research"</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>安装提示</strong>（README 未写清，正是 issue #14）：deep-research 零依赖；research-visuals 需 Python 3 + GEMINI_API_KEY；nano-banana-parallax 需 Node ≥ 22 + npm install + npx playwright install chromium + GEMINI_API_KEY。</p>
+</blockquote>
+<hr/>
+<h3>参考来源</h3>
+<ul>
+<li><a href="https://zhidaily.com/en/issues/2026-12-26/8ce43c5a1e76">Google Gemini team open-sources DemoLab agent skills — Zhidaily</a></li>
+<li><a href="https://paooo.com/ai-tool/46165">盲测 40 个选题 97.5% 碾压 Mermaid！深拆 deep-research 与 research-visuals 工程架构</a></li>
+<li><a href="https://news.sulat.com/2026/11/28/gemini-deep-research-skill">Gemini's deep research skill gives coding agents a research team — Sulat</a></li>
+<li><a href="https://news.sulat.com/2026/11/25/gemini-frontend-design-skill">Google's Gemini frontend design skill dates from 10 November, and its 75% win rate has no published test — Sulat</a></li>
+<li><a href="https://aistudio.google.com/docs/coding-agents">Coding agents setup guide — Google AI Studio</a>（只提 gemini-skills，不提 demolab）</li>
+<li><a href="https://fuseintelligence.org/agent-skills-directory">Agent Skills Directory: Every 2026 Registry Compared</a></li>
+<li><a href="https://zread.ai/google-gemini/demolab/6-about-contributors">About Contributors — zread.ai/google-gemini/demolab</a></li>
+<li><a href="https://www.philschmid.de/philipp-schmid">Philipp Schmid — personal site</a></li>
+</ul>
+</body>
+</html>
