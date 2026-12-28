@@ -1,57 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-27",
+    "last_run": "2026-12-28",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/jundot/omlx",
-      "canonical_url": "https://github.com/jundot/omlx",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/anomalyco/opencode",
-      "canonical_url": "https://github.com/anomalyco/opencode",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/zhouxiaoka/autoclip",
-      "canonical_url": "https://github.com/zhouxiaoka/autoclip",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/significant-gravitas/autogpt",
-      "canonical_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/solidjs/solid",
-      "canonical_url": "https://github.com/solidjs/solid",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/longbridge/nsh",
-      "canonical_url": "https://github.com/longbridge/nsh",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "github.com/huacnlee/cargo",
-      "canonical_url": "https://github.com/huacnlee/cargo",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/browser-use_browser-use",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/browser-use_browser-use/",
-      "event_date": "2026-11-26",
-      "date_seen": "2026-11-27"
-    },
     {
       "key": "github.com/strands-agents/harness-sdk",
       "canonical_url": "https://github.com/strands-agents/harness-sdk",
@@ -2241,6 +2193,48 @@
       "canonical_url": "https://github.com/crewAIInc/crewAI",
       "event_date": "2026-12-26",
       "date_seen": "2026-12-27"
+    },
+    {
+      "key": "github.com/panniantong/agent-reach",
+      "canonical_url": "https://github.com/Panniantong/Agent-Reach",
+      "event_date": "2026-12-27",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/lusor-ai/lusor",
+      "canonical_url": "https://github.com/lusor-ai/lusor",
+      "event_date": "2026-12-27",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/nvidia/warp",
+      "canonical_url": "https://github.com/NVIDIA/warp",
+      "event_date": "2026-12-27",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/openai/whisper",
+      "canonical_url": "https://github.com/openai/whisper",
+      "event_date": "2026-12-27",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/modelcontextprotocol/servers",
+      "canonical_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "event_date": "2026-12-25",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/lobehub/lobehub",
+      "canonical_url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.12",
+      "event_date": "2026-12-26",
+      "date_seen": "2026-12-28"
+    },
+    {
+      "key": "github.com/modelscope/funasr",
+      "canonical_url": "https://github.com/modelscope/FunASR/releases/tag/v1.5.0",
+      "event_date": "2026-12-27",
+      "date_seen": "2026-12-28"
     }
   ]
 }
