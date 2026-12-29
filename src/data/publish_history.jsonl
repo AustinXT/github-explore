@@ -473,3 +473,4 @@
 {"recorded_at": "2026-12-27T03:44:51.608276+00:00", "slug": "thysrael_horizon", "title": null, "state": "published", "published_at": "2026-12-27", "reason": "自动生成", "ci_run_id": "52050257540"}
 {"recorded_at": "2026-12-27T11:03:45.000893+00:00", "slug": "google-gemini_demolab", "title": null, "state": "published", "published_at": "2026-12-27", "reason": "自动生成", "ci_run_id": "52097243208"}
 {"recorded_at": "2026-12-28T09:29:29.400881+00:00", "slug": "0x0funky_agent-sprite-forge", "title": null, "state": "published", "published_at": "2026-12-28", "reason": "自动生成", "ci_run_id": "52261641287"}
+{"recorded_at": "2026-12-29T03:46:45.142292+00:00", "slug": "vorssaint_vorssaint-utils", "title": null, "state": "published", "published_at": "2026-12-29", "reason": "自动生成", "ci_run_id": "52439860803"}
