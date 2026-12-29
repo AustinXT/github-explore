@@ -1,6 +1,10 @@
 # 自动生成 + 人工保护混合维护。要保护某条手工标注，把 slug 加入 manual 列表。
 manual: []
 entries:
+  0x0funky_agent-sprite-forge:
+  - ai-agent
+  - llm-inference
+  - trading-finance
   1jehuang_jcode:
   - ai-agent
   - ai-coding

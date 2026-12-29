@@ -650,6 +650,16 @@
     "trending_days": 16
   },
   {
+    "name": "Panniantong/Agent-Reach",
+    "url": "https://github.com/panniantong/agent-reach",
+    "language": "Python",
+    "stars": 128508,
+    "forks": 11594,
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "last_seen": "2026-12-28",
+    "trending_days": 16
+  },
+  {
     "name": "Alishahryar1/free-claude-code",
     "url": "https://github.com/alishahryar1/free-claude-code",
     "language": "Python",
@@ -677,16 +687,6 @@
     "forks": 4044,
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
     "last_seen": "2026-12-03",
-    "trending_days": 15
-  },
-  {
-    "name": "Panniantong/Agent-Reach",
-    "url": "https://github.com/panniantong/agent-reach",
-    "language": "Python",
-    "stars": 126280,
-    "forks": 11438,
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "last_seen": "2026-12-27",
     "trending_days": 15
   },
   {
@@ -1930,6 +1930,16 @@
     "trending_days": 8
   },
   {
+    "name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/mineru",
+    "language": "Python",
+    "stars": 88206,
+    "forks": 7154,
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "last_seen": "2026-12-28",
+    "trending_days": 8
+  },
+  {
     "name": "penpot/penpot",
     "url": "https://github.com/penpot/penpot",
     "language": "Clojure",
@@ -2300,16 +2310,6 @@
     "trending_days": 7
   },
   {
-    "name": "opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/mineru",
-    "language": "Python",
-    "stars": 86966,
-    "forks": 7096,
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "last_seen": "2026-12-27",
-    "trending_days": 7
-  },
-  {
     "name": "paperless-ngx/paperless-ngx",
     "url": "https://github.com/paperless-ngx/paperless-ngx",
     "language": "Python",
@@ -2517,6 +2517,16 @@
     "forks": 1259,
     "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
     "last_seen": "2026-06-25",
+    "trending_days": 6
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 27908,
+    "forks": 4900,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-28",
     "trending_days": 6
   },
   {
@@ -3230,16 +3240,6 @@
     "trending_days": 5
   },
   {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/bittersecurity/decepticon",
-    "language": "Python",
-    "stars": 18857,
-    "forks": 3212,
-    "description": "Autonomous Hacking Agent for Red Team",
-    "last_seen": "2026-12-17",
-    "trending_days": 5
-  },
-  {
     "name": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
     "language": "Python",
@@ -3850,6 +3850,16 @@
     "trending_days": 5
   },
   {
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/thysrael/horizon",
+    "language": "Python",
+    "stars": 22525,
+    "forks": 2954,
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "last_seen": "2026-12-28",
+    "trending_days": 5
+  },
+  {
     "name": "togg53192-cmd/jailbreaks",
     "url": "https://github.com/togg53192-cmd/jailbreaks",
     "language": "Unknown",
@@ -3928,6 +3938,16 @@
     "description": "Experimental menu for GTA 5: Enhanced",
     "last_seen": "2026-07-16",
     "trending_days": 5
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "language": "Python",
+    "stars": 10585,
+    "forks": 918,
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "last_seen": "2026-12-28",
+    "trending_days": 4
   },
   {
     "name": "aaif-goose/goose",
@@ -5070,16 +5090,6 @@
     "trending_days": 4
   },
   {
-    "name": "Thysrael/Horizon",
-    "url": "https://github.com/thysrael/horizon",
-    "language": "Python",
-    "stars": 20707,
-    "forks": 2809,
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "last_seen": "2026-12-27",
-    "trending_days": 4
-  },
-  {
     "name": "TibixDev/winboat",
     "url": "https://github.com/tibixdev/winboat",
     "language": "TypeScript",
@@ -5208,16 +5218,6 @@
     "description": "Practice English, one strike, one step forward; 练习英语，一次敲击，一点进步；",
     "last_seen": "2026-09-02",
     "trending_days": 4
-  },
-  {
-    "name": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "language": "Python",
-    "stars": 8755,
-    "forks": 816,
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "last_seen": "2026-12-27",
-    "trending_days": 3
   },
   {
     "name": "1Panel-dev/MaxKB",
@@ -5907,6 +5907,16 @@
     "forks": 821,
     "description": "Fast and accurate AI powered file content types detection",
     "last_seen": "2026-04-17",
+    "trending_days": 3
+  },
+  {
+    "name": "google/or-tools",
+    "url": "https://github.com/google/or-tools",
+    "language": "C++",
+    "stars": 16468,
+    "forks": 2794,
+    "description": "Google's Operations Research tools:",
+    "last_seen": "2026-12-28",
     "trending_days": 3
   },
   {
@@ -6787,6 +6797,16 @@
     "forks": 1470,
     "description": "Easily and securely send things from one computer to another 🐊 📦",
     "last_seen": "2026-07-22",
+    "trending_days": 3
+  },
+  {
+    "name": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "language": "Python",
+    "stars": 8845,
+    "forks": 1196,
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "last_seen": "2026-12-28",
     "trending_days": 3
   },
   {
@@ -8460,16 +8480,6 @@
     "trending_days": 2
   },
   {
-    "name": "google/or-tools",
-    "url": "https://github.com/google/or-tools",
-    "language": "C++",
-    "stars": 15823,
-    "forks": 2730,
-    "description": "Google's Operations Research tools:",
-    "last_seen": "2026-12-27",
-    "trending_days": 2
-  },
-  {
     "name": "GoogleCloudPlatform/agent-starter-pack",
     "url": "https://github.com/googlecloudplatform/agent-starter-pack",
     "language": "Python",
@@ -9070,6 +9080,16 @@
     "trending_days": 2
   },
   {
+    "name": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor",
+    "language": "TypeScript",
+    "stars": 2515,
+    "forks": 394,
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "last_seen": "2026-12-28",
+    "trending_days": 2
+  },
+  {
     "name": "lz4/lz4",
     "url": "https://github.com/lz4/lz4",
     "language": "C",
@@ -9467,6 +9487,16 @@
     "forks": 904,
     "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
     "last_seen": "2026-12-19",
+    "trending_days": 2
+  },
+  {
+    "name": "NVIDIA/warp",
+    "url": "https://github.com/nvidia/warp",
+    "language": "Python",
+    "stars": 8633,
+    "forks": 865,
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "last_seen": "2026-12-28",
     "trending_days": 2
   },
   {
@@ -9897,16 +9927,6 @@
     "forks": 607,
     "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
     "last_seen": "2026-02-17",
-    "trending_days": 2
-  },
-  {
-    "name": "sergebulaev/linkedin-skills",
-    "url": "https://github.com/sergebulaev/linkedin-skills",
-    "language": "Python",
-    "stars": 7818,
-    "forks": 1140,
-    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "last_seen": "2026-12-27",
     "trending_days": 2
   },
   {
@@ -12990,16 +13010,6 @@
     "trending_days": 1
   },
   {
-    "name": "lusor-ai/lusor",
-    "url": "https://github.com/lusor-ai/lusor",
-    "language": "TypeScript",
-    "stars": 1520,
-    "forks": 235,
-    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-    "last_seen": "2026-12-27",
-    "trending_days": 1
-  },
-  {
     "name": "lynx-family/lynx",
     "url": "https://github.com/lynx-family/lynx",
     "language": "C++",
@@ -13607,16 +13617,6 @@
     "forks": 3624,
     "description": "Ongoing research training transformer models at scale",
     "last_seen": "2026-02-25",
-    "trending_days": 1
-  },
-  {
-    "name": "NVIDIA/warp",
-    "url": "https://github.com/nvidia/warp",
-    "language": "Python",
-    "stars": 7927,
-    "forks": 824,
-    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "last_seen": "2026-12-27",
     "trending_days": 1
   },
   {
@@ -14660,6 +14660,16 @@
     "trending_days": 1
   },
   {
+    "name": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "language": "Rust",
+    "stars": 3398,
+    "forks": 1545,
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "last_seen": "2026-12-28",
+    "trending_days": 1
+  },
+  {
     "name": "THUDM/slime",
     "url": "https://github.com/thudm/slime",
     "language": "Python",
@@ -15077,6 +15087,16 @@
     "forks": 7310,
     "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、AI 大模型等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
     "last_seen": "2025-11-01",
+    "trending_days": 1
+  },
+  {
+    "name": "yushui2022/Moltskin-Browser",
+    "url": "https://github.com/yushui2022/moltskin-browser",
+    "language": "Python",
+    "stars": 1625,
+    "forks": 281,
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "last_seen": "2026-12-28",
     "trending_days": 1
   },
   {
