@@ -13,11 +13,11 @@
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 352760,
-    "forks": 29918,
+    "stars": 360529,
+    "forks": 30513,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-19",
-    "trending_days": 59
+    "last_seen": "2026-12-29",
+    "trending_days": 60
   },
   {
     "name": "affaan-m/ECC",
@@ -93,11 +93,11 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/nousresearch/hermes-agent",
     "language": "Python",
-    "stars": 272492,
-    "forks": 62477,
+    "stars": 277357,
+    "forks": 63794,
     "description": "The agent that grows with you",
-    "last_seen": "2026-12-15",
-    "trending_days": 35
+    "last_seen": "2026-12-29",
+    "trending_days": 36
   },
   {
     "name": "cathrynlavery/diagram-design",
@@ -360,6 +360,16 @@
     "trending_days": 22
   },
   {
+    "name": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "language": "Rust",
+    "stars": 132795,
+    "forks": 8140,
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "last_seen": "2026-12-29",
+    "trending_days": 22
+  },
+  {
     "name": "playcanvas/engine",
     "url": "https://github.com/playcanvas/engine",
     "language": "JavaScript",
@@ -407,16 +417,6 @@
     "forks": 12791,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "last_seen": "2026-12-14",
-    "trending_days": 21
-  },
-  {
-    "name": "pbakaus/impeccable",
-    "url": "https://github.com/pbakaus/impeccable",
-    "language": "Rust",
-    "stars": 97900,
-    "forks": 5774,
-    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "last_seen": "2026-10-31",
     "trending_days": 21
   },
   {
@@ -570,6 +570,16 @@
     "trending_days": 17
   },
   {
+    "name": "Panniantong/Agent-Reach",
+    "url": "https://github.com/panniantong/agent-reach",
+    "language": "Python",
+    "stars": 130012,
+    "forks": 11678,
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "last_seen": "2026-12-29",
+    "trending_days": 17
+  },
+  {
     "name": "1jehuang/jcode",
     "url": "https://github.com/1jehuang/jcode",
     "language": "Rust",
@@ -647,16 +657,6 @@
     "forks": 4468,
     "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
     "last_seen": "2026-07-29",
-    "trending_days": 16
-  },
-  {
-    "name": "Panniantong/Agent-Reach",
-    "url": "https://github.com/panniantong/agent-reach",
-    "language": "Python",
-    "stars": 128508,
-    "forks": 11594,
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "last_seen": "2026-12-28",
     "trending_days": 16
   },
   {
@@ -2030,6 +2030,16 @@
     "trending_days": 7
   },
   {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 29943,
+    "forks": 5284,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-29",
+    "trending_days": 7
+  },
+  {
     "name": "block/buzz",
     "url": "https://github.com/block/buzz",
     "language": "Rust",
@@ -2520,16 +2530,6 @@
     "trending_days": 6
   },
   {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/bittersecurity/decepticon",
-    "language": "Python",
-    "stars": 27908,
-    "forks": 4900,
-    "description": "Autonomous Hacking Agent for Red Team",
-    "last_seen": "2026-12-28",
-    "trending_days": 6
-  },
-  {
     "name": "blakeblackshear/frigate",
     "url": "https://github.com/blakeblackshear/frigate",
     "language": "TypeScript",
@@ -2767,6 +2767,16 @@
     "forks": 2244,
     "description": "Useful tool to track location or mobile number",
     "last_seen": "2026-10-01",
+    "trending_days": 6
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "language": "Go",
+    "stars": 96550,
+    "forks": 11841,
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "last_seen": "2026-12-29",
     "trending_days": 6
   },
   {
@@ -3040,6 +3050,16 @@
     "trending_days": 6
   },
   {
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/thysrael/horizon",
+    "language": "Python",
+    "stars": 23590,
+    "forks": 3055,
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "last_seen": "2026-12-29",
+    "trending_days": 6
+  },
+  {
     "name": "tursodatabase/turso",
     "url": "https://github.com/tursodatabase/turso",
     "language": "Rust",
@@ -3108,6 +3128,16 @@
     "description": "人人都能用英语",
     "last_seen": "2026-09-19",
     "trending_days": 6
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "language": "Python",
+    "stars": 12701,
+    "forks": 1054,
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "last_seen": "2026-12-29",
+    "trending_days": 5
   },
   {
     "name": "3b1b/manim",
@@ -3427,16 +3457,6 @@
     "forks": 364,
     "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
     "last_seen": "2025-09-29",
-    "trending_days": 5
-  },
-  {
-    "name": "infiniflow/ragflow",
-    "url": "https://github.com/infiniflow/ragflow",
-    "language": "Go",
-    "stars": 88273,
-    "forks": 10368,
-    "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-    "last_seen": "2026-08-14",
     "trending_days": 5
   },
   {
@@ -3850,16 +3870,6 @@
     "trending_days": 5
   },
   {
-    "name": "Thysrael/Horizon",
-    "url": "https://github.com/thysrael/horizon",
-    "language": "Python",
-    "stars": 22525,
-    "forks": 2954,
-    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "last_seen": "2026-12-28",
-    "trending_days": 5
-  },
-  {
     "name": "togg53192-cmd/jailbreaks",
     "url": "https://github.com/togg53192-cmd/jailbreaks",
     "language": "Unknown",
@@ -3938,16 +3948,6 @@
     "description": "Experimental menu for GTA 5: Enhanced",
     "last_seen": "2026-07-16",
     "trending_days": 5
-  },
-  {
-    "name": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "language": "Python",
-    "stars": 10585,
-    "forks": 918,
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "last_seen": "2026-12-28",
-    "trending_days": 4
   },
   {
     "name": "aaif-goose/goose",
@@ -8530,6 +8530,16 @@
     "trending_days": 2
   },
   {
+    "name": "HeyPuter/everything",
+    "url": "https://github.com/heyputer/everything",
+    "language": "JavaScript",
+    "stars": 17075,
+    "forks": 1659,
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "last_seen": "2026-12-29",
+    "trending_days": 2
+  },
+  {
     "name": "higgsfield-ai/higgsfield",
     "url": "https://github.com/higgsfield-ai/higgsfield",
     "language": "JupyterNotebook",
@@ -10177,6 +10187,16 @@
     "forks": 538,
     "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
     "last_seen": "2025-10-19",
+    "trending_days": 2
+  },
+  {
+    "name": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "language": "Rust",
+    "stars": 5035,
+    "forks": 2096,
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "last_seen": "2026-12-29",
     "trending_days": 2
   },
   {
@@ -12360,16 +12380,6 @@
     "trending_days": 1
   },
   {
-    "name": "HeyPuter/everything",
-    "url": "https://github.com/heyputer/everything",
-    "language": "JavaScript",
-    "stars": 13789,
-    "forks": 1438,
-    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-    "last_seen": "2026-12-27",
-    "trending_days": 1
-  },
-  {
     "name": "hiddify/hiddify-app",
     "url": "https://github.com/hiddify/hiddify-app",
     "language": "Dart",
@@ -14380,6 +14390,16 @@
     "trending_days": 1
   },
   {
+    "name": "shinyobjectz/raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "language": "TypeScript",
+    "stars": 7476,
+    "forks": 583,
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "last_seen": "2026-12-29",
+    "trending_days": 1
+  },
+  {
     "name": "shy3130/tick-stock-panel",
     "url": "https://github.com/shy3130/tick-stock-panel",
     "language": "Python",
@@ -14657,16 +14677,6 @@
     "forks": 5827,
     "description": "Open-source IoT Platform - Device management, data collection, processing and visualization.",
     "last_seen": "2025-10-08",
-    "trending_days": 1
-  },
-  {
-    "name": "thisnick/agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "language": "Rust",
-    "stars": 3398,
-    "forks": 1545,
-    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "last_seen": "2026-12-28",
     "trending_days": 1
   },
   {
