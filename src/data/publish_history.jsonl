@@ -476,3 +476,4 @@
 {"recorded_at": "2026-12-29T03:46:45.142292+00:00", "slug": "vorssaint_vorssaint-utils", "title": null, "state": "published", "published_at": "2026-12-29", "reason": "自动生成", "ci_run_id": "52439860803"}
 {"recorded_at": "2026-12-29T12:24:17.169615+00:00", "slug": "google_or-tools", "title": null, "state": "published", "published_at": "2026-12-29", "reason": "自动生成", "ci_run_id": "52514287664"}
 {"recorded_at": "2026-12-29T19:40:15.532178+00:00", "slug": "sergebulaev_linkedin-skills", "title": null, "state": "published", "published_at": "2026-12-29", "reason": "自动生成", "ci_run_id": "52595549921"}
+{"recorded_at": "2026-12-31T02:25:06.775960+00:00", "slug": "thisnick_agent-wechat", "title": null, "state": "published", "published_at": "2026-12-31", "reason": "自动生成", "ci_run_id": "52883007955"}
