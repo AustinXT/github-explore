@@ -3,21 +3,21 @@
     "name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 340261,
-    "forks": 30290,
+    "stars": 346085,
+    "forks": 30663,
     "description": "An agentic skills framework & software development methodology that works.",
-    "last_seen": "2026-12-18",
-    "trending_days": 117
+    "last_seen": "2026-12-30",
+    "trending_days": 118
   },
   {
     "name": "mattpocock/skills",
     "url": "https://github.com/mattpocock/skills",
     "language": "Shell",
-    "stars": 360529,
-    "forks": 30513,
+    "stars": 362331,
+    "forks": 30635,
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "last_seen": "2026-12-29",
-    "trending_days": 60
+    "last_seen": "2026-12-30",
+    "trending_days": 61
   },
   {
     "name": "affaan-m/ECC",
@@ -48,6 +48,16 @@
     "description": "所有小初高、大学PDF教材。",
     "last_seen": "2026-08-06",
     "trending_days": 39
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "url": "https://github.com/nousresearch/hermes-agent",
+    "language": "Python",
+    "stars": 278185,
+    "forks": 63947,
+    "description": "The agent that grows with you",
+    "last_seen": "2026-12-30",
+    "trending_days": 37
   },
   {
     "name": "thedotmack/claude-mem",
@@ -90,16 +100,6 @@
     "trending_days": 36
   },
   {
-    "name": "NousResearch/hermes-agent",
-    "url": "https://github.com/nousresearch/hermes-agent",
-    "language": "Python",
-    "stars": 277357,
-    "forks": 63794,
-    "description": "The agent that grows with you",
-    "last_seen": "2026-12-29",
-    "trending_days": 36
-  },
-  {
     "name": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
     "language": "HTML",
@@ -107,6 +107,16 @@
     "forks": 5444,
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "last_seen": "2026-12-03",
+    "trending_days": 32
+  },
+  {
+    "name": "cursor/plugins",
+    "url": "https://github.com/cursor/plugins",
+    "language": "TypeScript",
+    "stars": 32569,
+    "forks": 3442,
+    "description": "Cursor plugin specification and official plugins",
+    "last_seen": "2026-12-30",
     "trending_days": 32
   },
   {
@@ -118,16 +128,6 @@
     "description": "Collection of publicly available IPTV channels from all over the world",
     "last_seen": "2026-06-16",
     "trending_days": 32
-  },
-  {
-    "name": "cursor/plugins",
-    "url": "https://github.com/cursor/plugins",
-    "language": "TypeScript",
-    "stars": 21856,
-    "forks": 2722,
-    "description": "Cursor plugin specification and official plugins",
-    "last_seen": "2026-12-05",
-    "trending_days": 31
   },
   {
     "name": "msitarzewski/agency-agents",
@@ -280,6 +280,16 @@
     "trending_days": 23
   },
   {
+    "name": "pbakaus/impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "language": "Rust",
+    "stars": 133963,
+    "forks": 8201,
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "last_seen": "2026-12-30",
+    "trending_days": 23
+  },
+  {
     "name": "ruvnet/ruflo",
     "url": "https://github.com/ruvnet/ruflo",
     "language": "TypeScript",
@@ -357,16 +367,6 @@
     "forks": 2065,
     "description": "Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with Google Play Store (MindTheGapps) and/or Magisk or KernelSU (root solutions) built in.",
     "last_seen": "2025-12-04",
-    "trending_days": 22
-  },
-  {
-    "name": "pbakaus/impeccable",
-    "url": "https://github.com/pbakaus/impeccable",
-    "language": "Rust",
-    "stars": 132795,
-    "forks": 8140,
-    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "last_seen": "2026-12-29",
     "trending_days": 22
   },
   {
@@ -540,6 +540,16 @@
     "trending_days": 18
   },
   {
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "language": "TypeScript",
+    "stars": 226347,
+    "forks": 11802,
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "last_seen": "2026-12-30",
+    "trending_days": 18
+  },
+  {
     "name": "bytedance/deer-flow",
     "url": "https://github.com/bytedance/deer-flow",
     "language": "Python",
@@ -557,16 +567,6 @@
     "forks": 6392,
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "last_seen": "2026-12-14",
-    "trending_days": 17
-  },
-  {
-    "name": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "language": "TypeScript",
-    "stars": 215907,
-    "forks": 11511,
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "last_seen": "2026-12-03",
     "trending_days": 17
   },
   {
@@ -950,6 +950,16 @@
     "trending_days": 13
   },
   {
+    "name": "OpenBMB/VoxCPM",
+    "url": "https://github.com/openbmb/voxcpm",
+    "language": "Python",
+    "stars": 46660,
+    "forks": 5282,
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "last_seen": "2026-12-30",
+    "trending_days": 13
+  },
+  {
     "name": "twentyhq/twenty",
     "url": "https://github.com/twentyhq/twenty",
     "language": "TypeScript",
@@ -1037,16 +1047,6 @@
     "forks": 22452,
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
     "last_seen": "2026-10-26",
-    "trending_days": 12
-  },
-  {
-    "name": "OpenBMB/VoxCPM",
-    "url": "https://github.com/openbmb/voxcpm",
-    "language": "Python",
-    "stars": 40090,
-    "forks": 4559,
-    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-    "last_seen": "2026-10-23",
     "trending_days": 12
   },
   {
@@ -1330,6 +1330,16 @@
     "trending_days": 10
   },
   {
+    "name": "coreyhaines31/marketingskills",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "language": "JavaScript",
+    "stars": 69896,
+    "forks": 10481,
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "last_seen": "2026-12-30",
+    "trending_days": 10
+  },
+  {
     "name": "dyad-sh/dyad",
     "url": "https://github.com/dyad-sh/dyad",
     "language": "TypeScript",
@@ -1490,16 +1500,6 @@
     "trending_days": 9
   },
   {
-    "name": "coreyhaines31/marketingskills",
-    "url": "https://github.com/coreyhaines31/marketingskills",
-    "language": "JavaScript",
-    "stars": 52876,
-    "forks": 7913,
-    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-    "last_seen": "2026-10-04",
-    "trending_days": 9
-  },
-  {
     "name": "DeusData/codebase-memory-mcp",
     "url": "https://github.com/deusdata/codebase-memory-mcp",
     "language": "C",
@@ -1630,6 +1630,16 @@
     "trending_days": 9
   },
   {
+    "name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/mineru",
+    "language": "Python",
+    "stars": 89671,
+    "forks": 7225,
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "last_seen": "2026-12-30",
+    "trending_days": 9
+  },
+  {
     "name": "oven-sh/bun",
     "url": "https://github.com/oven-sh/bun",
     "language": "Rust",
@@ -1737,6 +1747,16 @@
     "forks": 3455,
     "description": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
     "last_seen": "2026-04-05",
+    "trending_days": 8
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/bittersecurity/decepticon",
+    "language": "Python",
+    "stars": 32017,
+    "forks": 5632,
+    "description": "Autonomous Hacking Agent for Red Team",
+    "last_seen": "2026-12-30",
     "trending_days": 8
   },
   {
@@ -1930,16 +1950,6 @@
     "trending_days": 8
   },
   {
-    "name": "opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/mineru",
-    "language": "Python",
-    "stars": 88206,
-    "forks": 7154,
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "last_seen": "2026-12-28",
-    "trending_days": 8
-  },
-  {
     "name": "penpot/penpot",
     "url": "https://github.com/penpot/penpot",
     "language": "Clojure",
@@ -2027,16 +2037,6 @@
     "forks": 3459,
     "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
     "last_seen": "2026-11-10",
-    "trending_days": 7
-  },
-  {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/bittersecurity/decepticon",
-    "language": "Python",
-    "stars": 29943,
-    "forks": 5284,
-    "description": "Autonomous Hacking Agent for Red Team",
-    "last_seen": "2026-12-29",
     "trending_days": 7
   },
   {
@@ -2217,6 +2217,16 @@
     "forks": 1929,
     "description": "An evolving how-to guide for securing a Linux server.",
     "last_seen": "2026-07-09",
+    "trending_days": 7
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "language": "Go",
+    "stars": 97185,
+    "forks": 11915,
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "last_seen": "2026-12-30",
     "trending_days": 7
   },
   {
@@ -2488,6 +2498,16 @@
     "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
     "last_seen": "2026-09-26",
     "trending_days": 7
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "language": "Python",
+    "stars": 14722,
+    "forks": 1187,
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "last_seen": "2026-12-30",
+    "trending_days": 6
   },
   {
     "name": "alibaba/OpenSandbox",
@@ -2767,16 +2787,6 @@
     "forks": 2244,
     "description": "Useful tool to track location or mobile number",
     "last_seen": "2026-10-01",
-    "trending_days": 6
-  },
-  {
-    "name": "infiniflow/ragflow",
-    "url": "https://github.com/infiniflow/ragflow",
-    "language": "Go",
-    "stars": 96550,
-    "forks": 11841,
-    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-    "last_seen": "2026-12-29",
     "trending_days": 6
   },
   {
@@ -3060,6 +3070,16 @@
     "trending_days": 6
   },
   {
+    "name": "togg53192-cmd/jailbreaks",
+    "url": "https://github.com/togg53192-cmd/jailbreaks",
+    "language": "Unknown",
+    "stars": 32891,
+    "forks": 6804,
+    "description": "LIST OF ALL MY JAILBREAKS",
+    "last_seen": "2026-12-30",
+    "trending_days": 6
+  },
+  {
     "name": "tursodatabase/turso",
     "url": "https://github.com/tursodatabase/turso",
     "language": "Rust",
@@ -3128,16 +3148,6 @@
     "description": "人人都能用英语",
     "last_seen": "2026-09-19",
     "trending_days": 6
-  },
-  {
-    "name": "0x0funky/agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "language": "Python",
-    "stars": 12701,
-    "forks": 1054,
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "last_seen": "2026-12-29",
-    "trending_days": 5
   },
   {
     "name": "3b1b/manim",
@@ -3867,16 +3877,6 @@
     "forks": 6506,
     "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
     "last_seen": "2026-10-31",
-    "trending_days": 5
-  },
-  {
-    "name": "togg53192-cmd/jailbreaks",
-    "url": "https://github.com/togg53192-cmd/jailbreaks",
-    "language": "Unknown",
-    "stars": 12737,
-    "forks": 1921,
-    "description": "LIST OF ALL MY JAILBREAKS",
-    "last_seen": "2026-11-01",
     "trending_days": 5
   },
   {
@@ -6967,6 +6967,16 @@
     "forks": 832,
     "description": "Build your autonomous hedge fund in minutes. AutoHedge harnesses the power of swarm intelligence and AI agents to automate market analysis, risk management, and trade execution.",
     "last_seen": "2026-09-08",
+    "trending_days": 3
+  },
+  {
+    "name": "thisnick/agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "language": "HTML",
+    "stars": 5770,
+    "forks": 2331,
+    "description": "Paused. Updates: thisnick.me/updates",
+    "last_seen": "2026-12-30",
     "trending_days": 3
   },
   {
@@ -10190,16 +10200,6 @@
     "trending_days": 2
   },
   {
-    "name": "thisnick/agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "language": "Rust",
-    "stars": 5035,
-    "forks": 2096,
-    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "last_seen": "2026-12-29",
-    "trending_days": 2
-  },
-  {
     "name": "tigerbeetle/tigerbeetle",
     "url": "https://github.com/tigerbeetle/tigerbeetle",
     "language": "Zig",
@@ -10547,6 +10547,16 @@
     "forks": 2023,
     "description": "Browse media content with your own rules on Android TV",
     "last_seen": "2026-09-13",
+    "trending_days": 2
+  },
+  {
+    "name": "yushui2022/Moltskin-Browser",
+    "url": "https://github.com/yushui2022/moltskin-browser",
+    "language": "Python",
+    "stars": 2792,
+    "forks": 425,
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "last_seen": "2026-12-30",
     "trending_days": 2
   },
   {
@@ -13900,6 +13910,16 @@
     "trending_days": 1
   },
   {
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "language": "Rust",
+    "stars": 5784,
+    "forks": 448,
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "last_seen": "2026-12-30",
+    "trending_days": 1
+  },
+  {
     "name": "pi-hole/pi-hole",
     "url": "https://github.com/pi-hole/pi-hole",
     "language": "Shell",
@@ -15097,16 +15117,6 @@
     "forks": 7310,
     "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、AI 大模型等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
     "last_seen": "2025-11-01",
-    "trending_days": 1
-  },
-  {
-    "name": "yushui2022/Moltskin-Browser",
-    "url": "https://github.com/yushui2022/moltskin-browser",
-    "language": "Python",
-    "stars": 1625,
-    "forks": 281,
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-    "last_seen": "2026-12-28",
     "trending_days": 1
   },
   {
