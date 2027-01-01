@@ -2726,6 +2726,10 @@ entries:
   - ai-coding
   - llm-training
   - education
+  thisnick_agent-wechat:
+  - ai-agent
+  - devtools
+  - protocol-spec
   thu-maic_openmaic:
   - ai-agent
   - database
