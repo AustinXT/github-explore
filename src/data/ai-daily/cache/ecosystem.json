@@ -1,75 +1,9 @@
 {
   "meta": {
-    "last_run": "2026-12-31",
+    "last_run": "2027-01-01",
     "window_days": 30
   },
   "entries": [
-    {
-      "key": "github.com/baidu/unlimited-svg",
-      "canonical_url": "https://github.com/baidu/Unlimited-SVG",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "hf:mistralai/mistral-multimodal-embed-1b",
-      "canonical_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "event_date": "2026-11-30",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "github.com/allenai/olmicro",
-      "canonical_url": "https://github.com/allenai/olmicro",
-      "event_date": "2026-11-30",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "hf:ibm-granite/granite-docling-v2-2b",
-      "canonical_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "event_date": "2026-11-30",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "hf:ibm-granite/granite-docling-v2-500m",
-      "canonical_url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
-      "event_date": "2026-11-30",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "github.com/nvidia/autofa",
-      "canonical_url": "https://github.com/NVIDIA/AutoFA",
-      "event_date": "2026-11-30",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "github.com/strands-agents/sdk-python",
-      "canonical_url": "https://github.com/strands-agents/sdk-python",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/karpathy_autoresearch",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/karpathy_autoresearch",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/mempalace_mempalace",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/mempalace_mempalace",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/openai_openai-cookbook",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/openai_openai-cookbook",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
-    {
-      "key": "https://nightvoyager.top/github-explore/reports/karpathy_nanogpt",
-      "canonical_url": "https://nightvoyager.top/github-explore/reports/karpathy_nanogpt",
-      "event_date": "2026-12-01",
-      "date_seen": "2026-12-01"
-    },
     {
       "key": "github.com/finiteloop/truss",
       "canonical_url": "https://github.com/finiteloop/truss",
@@ -2253,6 +2187,60 @@
       "canonical_url": "https://github.com/invoke-ai/InvokeAI",
       "event_date": "2026-12-30",
       "date_seen": "2026-12-31"
+    },
+    {
+      "key": "github.com/hatchet-dev/hatchet",
+      "canonical_url": "https://github.com/hatchet-dev/hatchet",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "github.com/bytedance/deer-flow",
+      "canonical_url": "https://github.com/bytedance/deer-flow",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "github.com/openbmb/minicpm-o",
+      "canonical_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "github.com/pithings/unkernel",
+      "canonical_url": "https://github.com/pithings/unkernel",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "github.com/njannasch/unkernel-rs",
+      "canonical_url": "https://github.com/NJannasch/unkernel-rs",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "github.com/unslothai/unsloth",
+      "canonical_url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/anthropics_sandbox-runtime",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/anthropics_sandbox-runtime/",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/google_ax",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/google_ax/",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
+    },
+    {
+      "key": "https://nightvoyager.top/github-explore/reports/ggml-org_llama.cpp",
+      "canonical_url": "https://nightvoyager.top/github-explore/reports/ggml-org_llama.cpp/",
+      "event_date": "2027-01-01",
+      "date_seen": "2027-01-01"
     }
   ]
 }
