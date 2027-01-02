@@ -2129,6 +2129,10 @@ entries:
   openbmb_chatdev:
   - ai-agent
   - devtools
+  openbmb_minicpm-o:
+  - ai-agent
+  - model-foundation
+  - video-audio
   openbmb_voxcpm:
   - llm-inference
   - trading-finance
