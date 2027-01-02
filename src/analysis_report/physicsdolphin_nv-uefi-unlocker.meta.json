@@ -1,0 +1,6 @@
+{
+  "title": "GitHub 推荐：抢回被老黄焊死的算力：10k star 的 UEFI 逆向工程",
+  "digest": "清华学生用 17.6 万行 Rust 在驱动加载前的 UEFI 阶段劫持原厂签名固件自己的指令，把 NVIDIA 焊死的 Tensor 算力与 SM 核心重新打开。稀缺的不是代码，而是零写负控、消融阶梯、复位域金丝雀这套方法论。",
+  "author": "NVoyager",
+  "theme": "stars,universe,dark"
+}
